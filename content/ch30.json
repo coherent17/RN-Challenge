@@ -17,19 +17,35 @@
    "points": [
     {
      "en": "Superficial inflammation of the epidermis; linked to family history, allergies, asthma, allergic rhinitis.",
-     "zh": "表皮淺層發炎；與家族史、過敏、氣喘、過敏性鼻炎有關。"
+     "zh": "表皮淺層發炎；與家族史、過敏、氣喘、過敏性鼻炎有關。",
+     "why": {
+      "en": "Eczema travels with the same allergic tendency as asthma and allergic rhinitis, so it's best understood as one feature of an atopic picture, not an isolated skin problem.",
+      "zh": "濕疹與氣喘、過敏性鼻炎同屬過敏體質的一環，因此最好把它理解為過敏體質的其中一種表現，而不是單獨的皮膚問題。"
+     }
     },
     {
      "en": "Signs: itching, redness, scaling, tiny papules and vesicles, weeping/oozing and crusting; typical on scalp, face, elbow/knee creases, neck, wrists, ankles; axilla, buttocks, groin uncommon.",
-     "zh": "症狀：搔癢、紅斑、脫屑、小丘疹與水泡、滲液結痂；好發頭皮、臉、肘膝彎處、頸、腕、踝；腋下、臀、鼠蹊少見。"
+     "zh": "症狀：搔癢、紅斑、脫屑、小丘疹與水泡、滲液結痂；好發頭皮、臉、肘膝彎處、頸、腕、踝；腋下、臀、鼠蹊少見。",
+     "why": {
+      "en": "The itch leads to scratching, and scratching is what actually produces the scaling, weeping, and crusting — the rash spreads where skin gets rubbed or flexed, which is why it clusters in creases.",
+      "zh": "搔癢會導致抓搔，而抓搔才是造成脫屑、滲液與結痂的真正原因；皮疹會出現在摩擦或彎曲的部位，所以好發於皮膚皺摺處。"
+     }
     },
     {
      "en": "Infantile form starts at 2-6 months and may remit by 3 years; childhood form 2-3 years; adolescent form from about 12 years onward.",
-     "zh": "嬰兒型 2–6 個月開始，3 歲前可能緩解；兒童型 2–3 歲；青少年型約 12 歲起。"
+     "zh": "嬰兒型 2–6 個月開始，3 歲前可能緩解；兒童型 2–3 歲；青少年型約 12 歲起。",
+     "why": {
+      "en": "Knowing the usual age of onset and course helps you recognize eczema versus another rash, and lets you reassure a family that the infantile form often resolves on its own.",
+      "zh": "了解好發年齡與病程有助於區分濕疹與其他皮疹，也能讓你安心地告訴家屬嬰兒型通常會自行緩解。"
+     }
     },
     {
      "en": "Goals: relieve itch, hydrate skin, reduce inflammation, prevent/control secondary infection.",
-     "zh": "目標：止癢、保濕、消炎、預防或控制續發感染。"
+     "zh": "目標：止癢、保濕、消炎、預防或控制續發感染。",
+     "why": {
+      "en": "All four goals target the same itch-scratch-break cycle: calm the itch and keep skin hydrated so it doesn't crack open, which is what would otherwise let bacteria in.",
+      "zh": "這四個目標都是針對同一個「搔癢-抓搔-破皮」循環：先止癢並保持皮膚濕潤，避免皮膚裂開，否則細菌就會趁虛而入。"
+     }
     }
    ],
    "pdf_pages": [
@@ -44,23 +60,43 @@
    "points": [
     {
      "en": "Short (5-10 min) lukewarm baths, oatmeal soothing; moisturize immediately with thick cream/ointment.",
-     "zh": "短時間（5–10 分鐘）微溫水浴，可用燕麥浴；浴後立即塗厚層乳霜或軟膏。"
+     "zh": "短時間（5–10 分鐘）微溫水浴，可用燕麥浴；浴後立即塗厚層乳霜或軟膏。",
+     "why": {
+      "en": "Short, lukewarm (not hot) baths avoid stripping more moisture from already-dry skin, and moisturizing right after traps the water the bath just added before it evaporates.",
+      "zh": "短時間、溫水（而非熱水）沐浴可避免讓原本乾燥的皮膚流失更多水分，沐浴後立即保濕則能在水分蒸發前把它鎖在皮膚裡。"
+     }
     },
     {
      "en": "Topical medication goes on within 3 minutes after the bath, before the moisturizer; corticosteroids in a thin layer rubbed in well.",
-     "zh": "外用藥於浴後 3 分鐘內先塗，再塗保濕劑；類固醇薄塗並充分推開。"
+     "zh": "外用藥於浴後 3 分鐘內先塗，再塗保濕劑；類固醇薄塗並充分推開。",
+     "why": {
+      "en": "Medication applied to still-damp skin absorbs into it, rather than sitting on top of a thicker moisturizer barrier applied first.",
+      "zh": "藥物塗抹在仍濕潤的皮膚上才能被吸收，若先擦較厚的保濕霜形成屏障，藥效就會被阻隔在外。"
+     }
     },
     {
      "en": "Avoid irritants: harsh soaps, detergents, fabric softeners, wipes, powder, wool, latex, heat, wet diapers.",
-     "zh": "避免刺激物：刺激性肥皂、洗衣精、柔軟精、濕紙巾、爽身粉、羊毛、乳膠、高溫、濕尿布。"
+     "zh": "避免刺激物：刺激性肥皂、洗衣精、柔軟精、濕紙巾、爽身粉、羊毛、乳膠、高溫、濕尿布。",
+     "why": {
+      "en": "Each of these is a common trigger that can restart the inflammation cycle, so avoiding them matters as much as treating a flare that's already happening.",
+      "zh": "這些都是常見的誘發因子，可能重新引發發炎循環，因此避免接觸和治療當下的發作同樣重要。"
+     }
     },
     {
      "en": "Keep nails short, cover hands with gloves/cotton socks; cool wet compresses for itch.",
-     "zh": "指甲剪短，手戴手套或棉襪；冷濕敷止癢。"
+     "zh": "指甲剪短，手戴手套或棉襪；冷濕敷止癢。",
+     "why": {
+      "en": "These all reduce the mechanical damage from scratching — the actual act that breaks the skin and lets infection take hold.",
+      "zh": "這些措施都能減少抓搔造成的機械性傷害——而抓搔正是真正造成皮膚破損、讓感染有機可乘的原因。"
+     }
     },
     {
      "en": "Honey-colored crusts with surrounding redness means secondary infection: seek care promptly.",
-     "zh": "蜜黃色痂皮伴周圍紅斑代表續發感染，應立即就醫。"
+     "zh": "蜜黃色痂皮伴周圍紅斑代表續發感染，應立即就醫。",
+     "why": {
+      "en": "This is the skin's warning sign that scratched-open eczema has let bacteria in — the same broken-skin mechanism that causes impetigo (next section).",
+      "zh": "這是皮膚發出的警訊，表示抓破的濕疹已讓細菌入侵——這和下一節會談到的膿痂疹，是同一種「皮膚破損」機轉。"
+     }
     }
    ],
    "pdf_pages": [
@@ -76,15 +112,27 @@
    "points": [
     {
      "en": "Contagious skin infection by group A strep and Staphylococcus aureus; more common in hot, humid months, often at insect bites or damaged skin.",
-     "zh": "由 A 群鏈球菌與金黃色葡萄球菌引起的傳染性皮膚感染；炎熱潮濕季節多見，常發生於蚊蟲叮咬或受損皮膚。"
+     "zh": "由 A 群鏈球菌與金黃色葡萄球菌引起的傳染性皮膚感染；炎熱潮濕季節多見，常發生於蚊蟲叮咬或受損皮膚。",
+     "why": {
+      "en": "Impetigo needs a break in the skin barrier to take hold — an insect bite or an existing rash like eczema is a typical entry point, and warm, humid weather favors bacterial growth.",
+      "zh": "膿痂疹需要皮膚屏障有破損才能入侵——蟲咬傷口或原本的皮疹（如濕疹）就是常見的入口，溫暖潮濕的天氣則有利細菌生長。"
+     }
     },
     {
      "en": "Most common on face around mouth/nose, then hands, neck, extremities; vesicles/pustules rupture leaving honey-colored crusts.",
-     "zh": "好發於口鼻周圍，其次手、頸、四肢；水泡/膿疱破裂後留下蜜黃色痂皮。"
+     "zh": "好發於口鼻周圍，其次手、頸、四肢；水泡/膿疱破裂後留下蜜黃色痂皮。",
+     "why": {
+      "en": "The honey color comes from the vesicle fluid turning cloudy and purulent as it dries after the lesion ruptures — that color is the hallmark that makes impetigo recognizable at a glance.",
+      "zh": "蜂蜜色是因為水泡液在病灶破裂後變混濁、化膿並乾燥而形成——這個顏色正是辨識膿痂疹最明顯的特徵。"
+     }
     },
     {
      "en": "Contact isolation plus standard precautions; contagious until 24 hours after antibiotics started.",
-     "zh": "接觸隔離加標準防護；開始抗生素後 24 小時內仍具傳染性。"
+     "zh": "接觸隔離加標準防護；開始抗生素後 24 小時內仍具傳染性。",
+     "why": {
+      "en": "Strict hygiene and contact precautions matter because impetigo is highly contagious through direct contact with the lesion fluid, not just casual proximity.",
+      "zh": "嚴格的衛生措施與接觸隔離很重要，因為膿痂疹主要透過直接接觸病灶滲液傳染，而非僅是近距離接觸。"
+     }
     },
     {
      "en": "Cover lesions, warm compresses 2-3 times daily to soften crusts, topical or oral antibiotics; finish the full course (risk of glomerulonephritis with strep).",
@@ -92,7 +140,11 @@
     },
     {
      "en": "Separate towels, linens, utensils; hot-water wash of linens; bleach the tub; short nails; careful handwashing.",
-     "zh": "毛巾、床單、餐具分開；寢具以熱水清洗；浴缸以漂白水清潔；指甲剪短；勤洗手。"
+     "zh": "毛巾、床單、餐具分開；寢具以熱水清洗；浴缸以漂白水清潔；指甲剪短；勤洗手。",
+     "why": {
+      "en": "The infectious fluid can transfer through shared fabric and surfaces just as easily as through skin contact, so these items need the same precautions as the child.",
+      "zh": "具傳染性的滲液一樣可能透過共用的布料與物品表面傳播，所以這些物品也需要和病童本身一樣小心處理。"
+     }
     }
    ],
    "pdf_pages": [
@@ -107,11 +159,19 @@
    "points": [
     {
      "en": "Lice infest hair/scalp, mostly occipital area and behind ears; nits are glued to the hair shaft near the scalp and do not flake off like dandruff.",
-     "zh": "蝨子寄生頭髮與頭皮，多在枕部與耳後；蟲卵（蝨卵）牢固黏於近頭皮髮幹，不像頭皮屑易掉落。"
+     "zh": "蝨子寄生頭髮與頭皮，多在枕部與耳後；蟲卵（蝨卵）牢固黏於近頭皮髮幹，不像頭皮屑易掉落。",
+     "why": {
+      "en": "Nits are cemented firmly to the hair shaft close to the scalp — that firm attachment is exactly what distinguishes them from dandruff or lint, which simply brushes away.",
+      "zh": "蝨卵牢牢黏附在靠近頭皮的髮幹上——這種緊密附著正是和頭皮屑或棉絮不同之處，後者輕易就能撥掉。"
+     }
     },
     {
      "en": "Spread by direct/indirect contact (brushes, hats, towels, bedding); lice live about 48 hours off the host; nits hatch in 7-10 days.",
-     "zh": "經直接或間接接觸（梳子、帽子、毛巾、寢具）傳播；離開宿主約存活 48 小時；卵 7–10 天孵化。"
+     "zh": "經直接或間接接觸（梳子、帽子、毛巾、寢具）傳播；離開宿主約存活 48 小時；卵 7–10 天孵化。",
+     "why": {
+      "en": "Because adult lice only survive about 48 hours away from a scalp, and nits take 7-10 days to hatch, laundering and storage times for treating the environment are set well beyond those windows.",
+      "zh": "由於成蝨離開頭皮後只能存活約48小時，蝨卵則需7到10天孵化，因此環境處理（清洗、封存）的時間都特意設定得比這些存活期更長。"
+     }
     },
     {
      "en": "Use pediculicide as prescribed; most not for infants under 6 months; lindane not for under 2 years (neurotoxicity, seizures).",
@@ -119,11 +179,19 @@
     },
     {
      "en": "Daily nit removal with fine metal comb (wear gloves); examine and treat contacts as needed.",
-     "zh": "每日以細齒金屬梳除卵（戴手套）；檢查並視需要治療接觸者。"
+     "zh": "每日以細齒金屬梳除卵（戴手套）；檢查並視需要治療接觸者。",
+     "why": {
+      "en": "A pediculicide kills live lice but doesn't always loosen nits already cemented to the hair, so combing them out by hand is still needed; contacts are treated too because lice spread through shared brushes, hats, and bedding.",
+      "zh": "除蝨藥劑能殺死活蝨，但不一定能鬆開已黏牢的蝨卵，因此仍需用手將其梳除；接觸者也需一併治療，因為蝨子會透過共用的梳子、帽子與寢具傳播。"
+     }
     },
     {
      "en": "Launder clothing/bedding from previous 2 days in hot water and hot dryer 20 min; seal nonwashables in plastic bag 2 weeks; vacuum and discard bag; soak combs in boiling water 10 min.",
-     "zh": "洗滌前 2 天衣物寢具用熱水並熱烘 20 分鐘；不可洗物品密封塑膠袋 2 週；吸塵並丟棄集塵袋；梳子以沸水浸泡 10 分鐘。"
+     "zh": "洗滌前 2 天衣物寢具用熱水並熱烘 20 分鐘；不可洗物品密封塑膠袋 2 週；吸塵並丟棄集塵袋；梳子以沸水浸泡 10 分鐘。",
+     "why": {
+      "en": "These specific durations line up with how long lice survive off the host and how long nits take to hatch, so anything left on untreated fabric dies out before it can re-infest the child.",
+      "zh": "這些特定的時間長度是依據蝨子離開宿主後的存活期與蝨卵孵化所需時間而定，確保任何殘留在未處理物品上的蝨蟲都會死亡，而不會讓孩子重新感染。"
+     }
     }
    ],
    "pdf_pages": [
@@ -139,23 +207,43 @@
    "points": [
     {
      "en": "Caused by the itch mite Sarcoptes scabiei; spread by close contact; infectious throughout the infestation.",
-     "zh": "由疥蟲引起；經密切接觸傳染；整個感染期皆具傳染性。"
+     "zh": "由疥蟲引起；經密切接觸傳染；整個感染期皆具傳染性。",
+     "why": {
+      "en": "Unlike impetigo's short infectious window, scabies stays contagious for the entire infestation — that's exactly why every household member and close contact is treated at the same time, not just the child with symptoms.",
+      "zh": "與膿痂疹較短的傳染期不同，疥瘡在整個感染期間都具有傳染性——這正是為什麼所有家庭成員與密切接觸者都需同時治療，而不只是有症狀的孩子。"
+     }
     },
     {
      "en": "Findings: pruritic papular rash and burrows (fine grayish-red threadlike lines).",
-     "zh": "表現：搔癢丘疹與皮膚隧道（細灰紅色線狀）。"
+     "zh": "表現：搔癢丘疹與皮膚隧道（細灰紅色線狀）。",
+     "why": {
+      "en": "Burrows are literally the mite's tunnel under the skin — seeing one is direct evidence of where the mite is living, which is what sets scabies apart from a generic itchy rash.",
+      "zh": "疥瘡隧道其實就是疥蟎在皮膚下挖掘的通道——看到隧道就是疥蟎所在位置的直接證據，這也是疥瘡與一般癢疹不同之處。"
+     }
     },
     {
      "en": "Permethrin: apply to cool, dry skin at least 30 min after bath, over all skin surfaces, head to soles per this chapter (scabicides in general: neck down, not face; follow product label), leave 8-14 hours, then wash off; repeat if needed.",
-     "zh": "Permethrin：於沐浴後至少 30 分鐘、皮膚涼且乾時塗抹，全身皮膚（非僅皮疹處；本章述及頭至腳底，一般殺疥劑為頸部以下、避開臉，依產品說明）塗抹，停留 8–14 小時後洗去；必要時重複。"
+     "zh": "Permethrin：於沐浴後至少 30 分鐘、皮膚涼且乾時塗抹，全身皮膚（非僅皮疹處；本章述及頭至腳底，一般殺疥劑為頸部以下、避開臉，依產品說明）塗抹，停留 8–14 小時後洗去；必要時重複。",
+     "why": {
+      "en": "The medication is left on for hours, and may need a repeat dose, because it needs enough contact time to kill the mites through their whole life cycle, including eggs that hatch after the first application.",
+      "zh": "藥物需要留置數小時，有時還需重複治療，因為必須有足夠的接觸時間才能殺死整個生命週期的疥蟎，包括第一次用藥後才孵化的蟲卵。"
+     }
     },
     {
      "en": "Treat all household members and contacts simultaneously.",
-     "zh": "所有同住者與接觸者須同時治療。"
+     "zh": "所有同住者與接觸者須同時治療。",
+     "why": {
+      "en": "Since scabies stays contagious for the whole infestation, skipping even one household member leaves a source that can simply re-infest the child right after treatment.",
+      "zh": "由於疥瘡在整個感染期間都具傳染性，只要漏掉一位家庭成員未治療，就會留下傳染源，治療後孩子可能立刻再次被感染。"
+     }
     },
     {
      "en": "Change and hot-wash linens daily for at least 1 week; seal nonwashables in bags at least 4 days.",
-     "zh": "每日更換並熱水清洗寢具至少 1 週；不可洗物品密封至少 4 天。"
+     "zh": "每日更換並熱水清洗寢具至少 1 週；不可洗物品密封至少 4 天。",
+     "why": {
+      "en": "Mites can't survive long once off the skin, so these laundering and bagging times just need to outlast that short survival window on fabric.",
+      "zh": "疥蟎離開皮膚後存活時間不長，因此清洗與封存衣物寢具的時間只需超過牠們在布料上能存活的這段時間即可。"
+     }
     }
    ],
    "pdf_pages": [
@@ -179,23 +267,43 @@
     },
     {
      "en": "Greater risk of fluid and heat loss, dehydration, metabolic acidosis, protein-calorie deficiency, infection, severe scarring, body image problems and growth delay.",
-     "zh": "較易發生水分與熱量散失、脫水、代謝性酸中毒、蛋白質熱量不足、感染、嚴重疤痕、身體心像問題與生長遲緩。"
+     "zh": "較易發生水分與熱量散失、脫水、代謝性酸中毒、蛋白質熱量不足、感染、嚴重疤痕、身體心像問題與生長遲緩。",
+     "why": {
+      "en": "Much of this traces back to a child's larger body-surface-area-to-mass ratio and smaller fluid/fat/protein reserves — the same burn draws down proportionally more of those reserves than it would in an adult.",
+      "zh": "這些風險大多源自兒童體表面積相對於體重的比例較大，且體液、脂肪與蛋白質儲備較少——同樣的燒傷在兒童身上會消耗掉比例更高的儲備。"
+     }
     },
     {
      "en": "Do not use the rule of nines; use age-related charts (Lund-Browder type, Fig 30.3) for %TBSA.",
-     "zh": "勿用九分法；以依年齡之圖表（圖 30.3）估算燒傷面積百分比。"
+     "zh": "勿用九分法；以依年齡之圖表（圖 30.3）估算燒傷面積百分比。",
+     "why": {
+      "en": "The rule of nines assumes adult body proportions (for example, the head as about 9% of surface area); a child's head is proportionally much larger and the legs proportionally smaller, so applying the adult rule would miscalculate %TBSA and the fluid volume based on it.",
+      "zh": "九分法是以成人的身體比例為基礎（例如頭部約佔體表面積9%）；兒童的頭部比例大得多、下肢比例較小，若套用成人公式會算錯體表面積燒傷百分比，連帶影響依此計算的輸液量。"
+     }
     },
     {
      "en": "Burns >10% TBSA need fluid resuscitation during the first 24 hours; crystalloids first, colloids to maintain volume.",
-     "zh": "燒傷 >10% TBSA 需於前 24 小時液體復甦；先給晶體液，膠體液維持血容量。"
+     "zh": "燒傷 >10% TBSA 需於前 24 小時液體復甦；先給晶體液，膠體液維持血容量。",
+     "why": {
+      "en": "Burned capillaries leak fluid into surrounding tissue for about the first 24 hours, so crystalloids are matched to replacing that fluid shift before colloids are added to help hold volume in the vessels.",
+      "zh": "燒傷後的微血管約在最初24小時內會讓體液滲漏到周圍組織，因此先以晶體溶液補充這部分流失的體液，之後再視需要加入膠體溶液以維持血管內的容積。"
+     }
     },
     {
      "en": "Adequacy of resuscitation: heart rate, urine output, capillary refill, sensorium.",
-     "zh": "復甦是否足夠：心跳、尿量、微血管再充填、意識狀態。"
+     "zh": "復甦是否足夠：心跳、尿量、微血管再充填、意識狀態。",
+     "why": {
+      "en": "None of these directly measure blood volume, but together they're the best indirect window into whether circulation and organ perfusion are adequate.",
+      "zh": "這些指標都無法直接測量血液容積，但合併觀察時，是判斷循環與器官灌流是否足夠最好的間接依據。"
+     }
     },
     {
      "en": "First aid: stop burning, check airway, CAB if needed, remove burned clothing not stuck, cool (not cold) running water, cover clean, keep warm, call EMS.",
-     "zh": "急救：停止燒灼、確認呼吸道、必要時 CAB、移除未黏著衣物、以涼（非冰）流水沖、乾淨布覆蓋、保暖、呼叫 EMS。"
+     "zh": "急救：停止燒灼、確認呼吸道、必要時 CAB、移除未黏著衣物、以涼（非冰）流水沖、乾淨布覆蓋、保暖、呼叫 EMS。",
+     "why": {
+      "en": "Stopping the burning process limits how deep and wide the injury becomes, and keeping the child warm afterward matters because their larger surface-area-to-mass ratio makes heat loss and hypothermia a fast, real risk on top of the burn itself.",
+      "zh": "盡快停止燒傷過程能限制傷害的深度與範圍，而燒傷後保暖同樣重要，因為兒童體表面積相對體重的比例較大，散熱快，在燒傷之外還可能迅速併發體溫過低。"
+     }
     }
    ],
    "pdf_pages": [

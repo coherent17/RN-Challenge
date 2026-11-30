@@ -147,6 +147,7 @@ html[data-lang=both] .titlebox>.en+.zh{font-size:.6em;font-weight:600;opacity:.8
 .card h3{display:flex;gap:14px;align-items:center;margin:0 0 10px;font-size:1.15rem;line-height:1.3;font-weight:800}
 .num{flex:none;display:grid;place-items:center;width:34px;height:34px;border-radius:12px;background:var(--acsoft);color:var(--achi);font-size:.95rem;font-weight:850}
 .card ul{margin:0;padding-left:1.2em}.card li{margin:.5em 0}.card li::marker{color:var(--ac)}
+.ptwhy{margin:5px 0 2px;padding:7px 12px;border-left:3px solid var(--ac);background:var(--acsoft);border-radius:0 10px 10px 0;font-size:.89rem;color:var(--ink);opacity:.92}.ptwhy .whylbl{font-weight:800;color:var(--achi)}
 .sec.done{border-color:var(--green);box-shadow:0 12px 32px -10px rgba(24,178,107,.35)}.sec.done .num{background:var(--green);color:#fff}
 .tags{margin-top:14px;padding-top:14px;border-top:1px dashed var(--line2);display:flex;flex-wrap:wrap;gap:6px;align-items:center}
 .learned{margin-left:auto;display:inline-flex;gap:8px;align-items:center;height:36px;padding:0 14px 0 8px;border:1.5px solid var(--line2);border-radius:99px;background:var(--card);color:var(--mut);font:700 .84rem var(--sans);cursor:pointer;transition:all .2s var(--ease)}
