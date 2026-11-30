@@ -21,7 +21,11 @@
     },
     {
      "en": "Case manager (RN): assesses, plans, coordinates referrals and services, facilitates discharge, advocates for cost-effective care and knows insurance options.",
-     "zh": "個案管理師（RN）：評估、計畫、協調轉介與服務、促進出院、倡導具成本效益的照護並熟悉保險。"
+     "zh": "個案管理師（RN）：評估、計畫、協調轉介與服務、促進出院、倡導具成本效益的照護並熟悉保險。",
+     "why": {
+      "en": "A dedicated case manager exists because clients with complex, long illnesses pass through many providers and settings; without someone actively coordinating across all of them, the same fragmentation and cost problem that managed care (above) is trying to solve creeps back in.",
+      "zh": "設立專責個案管理師的原因是，病情複雜、病程長的病人會經手許多不同的醫療人員與場所；若無人主動協調，便容易重新出現上述管理式照護想解決的照護片段化與成本問題。"
+     }
     },
     {
      "en": "Insurance types: HMO, PPO, EPO, POS, HDHP, HSA. Medicare: age 65+, some disabled, ESRD (Part A hospital/SNF/hospice, Part B outpatient 80%, Part C private plan, Part D drugs). Medicaid: joint federal-state for low income.",
@@ -33,7 +37,11 @@
     },
     {
      "en": "Care planning tools: nursing care plan, ADPIE, nursing process, SBAR, SOAP; NCSBN Clinical Judgment Measurement Model (NCJMM) cognitive skills: recognize cues, analyze cues, prioritize hypotheses, generate solutions, take action, evaluate outcomes.",
-     "zh": "照護規劃工具：護理計畫、ADPIE、護理過程、SBAR、SOAP；NCSBN 臨床判斷測量模式（NCJMM）認知技能：辨識線索、分析線索、排列假設優先順序、產生解決方案、採取行動、評估結果。"
+     "zh": "照護規劃工具：護理計畫、ADPIE、護理過程、SBAR、SOAP；NCSBN 臨床判斷測量模式（NCJMM）認知技能：辨識線索、分析線索、排列假設優先順序、產生解決方案、採取行動、評估結果。",
+     "why": {
+      "en": "NCJMM covers the same underlying clinical reasoning as the nursing process — it's the NCSBN's updated language for the same skill set, written for Next Generation NCLEX testing — though the mapping isn't perfectly one-to-one: the nursing process's single 'Analysis' step is split into two NCJMM skills, analyzing cues and prioritizing hypotheses.",
+      "zh": "NCJMM 涵蓋與護理過程相同的臨床推理基礎——它其實是 NCSBN 為新一代 NCLEX 測驗，針對同一套技能重新命名的版本——但兩者並非完全一一對應：護理過程中的「分析」這一個步驟，在 NCJMM 中拆成「分析線索」與「排列假設優先順序」兩項技能。"
+     }
     }
    ],
    "pdf_pages": [
@@ -49,15 +57,27 @@
    "points": [
     {
      "en": "Functional nursing: task-oriented, efficient for many clients but fragmented with low accountability.",
-     "zh": "功能制護理：以工作為導向，可照顧較多病人但照護片段且責任分散。"
+     "zh": "功能制護理：以工作為導向，可照顧較多病人但照護片段且責任分散。",
+     "why": {
+      "en": "Because each staff member is responsible only for their assigned task across many clients rather than for any one client as a whole, no single person holds the complete picture of any client's status — that's exactly what produces the fragmented care and diluted accountability.",
+      "zh": "因為每位人員只負責自己被分配到的工作、面對的是許多病人而非專注於某一位病人的全貌，所以沒有一個人掌握某位病人完整的狀況——這正是造成照護片段化與責任分散的原因。"
+     }
     },
     {
      "en": "Team nursing: an RN team leader assesses, plans and evaluates; staff work within their scope (e.g., RN leading 2 LPNs and 3 APs for 12 clients).",
-     "zh": "小組護理：RN 組長負責評估、計畫與評值；成員在各自範圍內工作（例：RN 帶 2 位 LPN 與 3 位 AP 照顧 12 位病人）。"
+     "zh": "小組護理：RN 組長負責評估、計畫與評值；成員在各自範圍內工作（例：RN 帶 2 位 LPN 與 3 位 AP 照顧 12 位病人）。",
+     "why": {
+      "en": "Team nursing is a middle ground between functional nursing's fragmentation and primary nursing's resource demands: having one RN assess, plan and evaluate for the whole team keeps one person accountable for the full clinical picture, even while routine tasks are shared out.",
+      "zh": "小組護理是功能制護理（照護片段化）與責任制護理（人力需求高）之間的折衷方式：由一位 RN 負責整組病人的評估、計畫與評值，即使常規工作分攤出去，仍有一人對整體臨床狀況負責。"
+     }
     },
     {
      "en": "Relationship-based (primary) nursing: one primary nurse manages care from admission to discharge, with an associate when off duty.",
-     "zh": "關係導向（責任制）護理：由一位責任護理師從入院到出院負責，輪休時由輔助護理師接手。"
+     "zh": "關係導向（責任制）護理：由一位責任護理師從入院到出院負責，輪休時由輔助護理師接手。",
+     "why": {
+      "en": "Keeping one nurse with the same client from admission to discharge builds up detailed familiarity with that client's baseline, so subtle changes are noticed sooner than they would be by a nurse meeting the client fresh each shift.",
+      "zh": "讓同一位護理師自入院到出院都照顧同一位病人，能讓該護理師對病人的基礎狀況有深入了解，因此比起每班都重新認識病人的護理師，更能及早察覺細微的變化。"
+     }
     },
     {
      "en": "Client-focused (total care/case method): the RN gives all needed care to assigned clients for the shift.",
@@ -117,15 +137,27 @@
    "points": [
     {
      "en": "Mission, goals, organizational chart; policies guide, procedures describe methods, protocols prescribe care for a specific problem. Centralized vs decentralized decision-making.",
-     "zh": "使命、目標、組織圖；政策提供方向、程序說明方法、準則規範特定問題的照護。集權與分權決策。"
+     "zh": "使命、目標、組織圖；政策提供方向、程序說明方法、準則規範特定問題的照護。集權與分權決策。",
+     "why": {
+      "en": "Decentralization pushes decision-making authority down toward the staff who are actually at the bedside, because the person present for a changing situation can act on it faster than a decision that first has to travel up through a management hierarchy and back down.",
+      "zh": "分權決策把決策權下放給實際在病床邊的人員，因為面對病情變化的人能更快做出反應，不需等待決策先往上層層呈報、再往下傳達。"
+     }
     },
     {
      "en": "Evidence-based practice integrates best research, clinical expertise and client preferences; nurses question practice and formulate researchable questions. Level I evidence (reviews of RCTs) is strongest.",
-     "zh": "實證護理整合最佳研究、臨床專業與病人偏好；護理師質疑現行作法並提出可研究的問題。第 I 級證據（多個 RCT 回顧）最強。"
+     "zh": "實證護理整合最佳研究、臨床專業與病人偏好；護理師質疑現行作法並提出可研究的問題。第 I 級證據（多個 RCT 回顧）最強。",
+     "why": {
+      "en": "Level I evidence (a review of multiple RCTs) outranks a single study because pooling results across many trials dilutes the chance that one study's bias, small sample, or chance finding is driving the conclusion.",
+      "zh": "第 I 級證據（多個隨機對照試驗的綜合回顧）之所以強於單一研究，是因為匯集多個試驗的結果能稀釋單一研究因偏差、樣本過小或巧合而導致錯誤結論的機會。"
+     }
     },
     {
      "en": "Quality improvement monitors outcomes against standards; retrospective audits review charts after discharge, concurrent audits evaluate during care; peer review evaluates colleagues' care.",
-     "zh": "品質改善依標準監測成果；回溯稽核在出院後查閱病歷，同步稽核於照護期間評估；同儕審查評估同事的護理品質。"
+     "zh": "品質改善依標準監測成果；回溯稽核在出院後查閱病歷，同步稽核於照護期間評估；同儕審查評估同事的護理品質。",
+     "why": {
+      "en": "A concurrent audit can catch and correct a problem while the client is still receiving care, whereas a retrospective audit only reveals what already happened after the client has already left the facility.",
+      "zh": "同步稽核能在病人仍在接受照護時發現並糾正問題，而回溯稽核只能在病人已經出院、事情已成定局後才發現問題。"
+     }
     }
    ],
    "pdf_pages": [
@@ -141,15 +173,27 @@
    "points": [
     {
      "en": "Lewin's change model: unfreezing (identify problem, gather evidence), moving/changing (plan and implement), refreezing (stabilize).",
-     "zh": "勒溫變革模式：解凍（辨識問題、蒐集證據）、移動/改變（規劃與執行）、再凍結（穩定）。"
+     "zh": "勒溫變革模式：解凍（辨識問題、蒐集證據）、移動/改變（規劃與執行）、再凍結（穩定）。",
+     "why": {
+      "en": "Refreezing is a deliberate final step because without actively stabilizing a new practice, staff tend to drift back to old habits once attention and reinforcement fade.",
+      "zh": "再凍結是刻意安排的最後一步，因為若不主動鞏固新做法，當關注與強化逐漸消退，人員往往會不自覺地回到舊有習慣。"
+     }
     },
     {
      "en": "Resistance reasons: conformity, habit, fear, secondary gains, threats to basic needs, differing values. Overcome by involving everyone, stressing benefits, evaluating progress and giving feedback; confront resistant staff to elicit feelings.",
-     "zh": "抗拒原因：從眾、習慣、恐懼、次級獲益、基本需求受威脅、價值差異。克服方法：全員參與、強調益處、持續評值與回饋；面質抗拒者以引導說出感受。"
+     "zh": "抗拒原因：從眾、習慣、恐懼、次級獲益、基本需求受威脅、價值差異。克服方法：全員參與、強調益處、持續評值與回饋；面質抗拒者以引導說出感受。",
+     "why": {
+      "en": "Confronting a resistant staff member directly addresses whatever fear, habit, or perceived threat is actually driving the resistance, so the real concern can surface and be resolved — ignoring or coercing leaves that underlying cause untouched to resurface later.",
+      "zh": "直接面質抗拒的人員，能讓背後真正的恐懼、習慣或被威脅感浮現並得以處理；若只是忽視或強迫，根本原因並未解決，日後仍可能再度浮現。"
+     }
     },
     {
      "en": "Conflict types: intrapersonal, interpersonal, organizational. Modes: avoidance, accommodation, competition, compromise (assertive and cooperative).",
-     "zh": "衝突類型：個人內在、人際、組織。處理方式：迴避、順應、競爭、妥協（堅定且合作）。"
+     "zh": "衝突類型：個人內在、人際、組織。處理方式：迴避、順應、競爭、妥協（堅定且合作）。",
+     "why": {
+      "en": "Compromise tends to hold up better than avoidance or accommodation (where one side's needs go unmet) or competition (which can breed resentment), because being both assertive and cooperative lets each side keep enough of what matters to them to actually commit to the outcome.",
+      "zh": "妥協通常比迴避、順應（一方需求未被滿足）或競爭（可能招致怨懟）更持久，因為它兼具堅定與合作，讓雙方都能保留足夠在意的部分，進而真正願意接受結果。"
+     }
     },
     {
      "en": "Change can be planned (a deliberate effort to improve a situation) or unplanned (a reactive response to a disruption).",
@@ -173,11 +217,19 @@
     },
     {
      "en": "Reports: factual, accurate, complete, organized; change-of-shift reports may be at the bedside; transfer reports include name, diagnosis, status, needs, allergies, resuscitation status.",
-     "zh": "報告：事實、準確、完整、有條理；交班可在床邊；轉送報告含姓名、診斷、狀況、需求、過敏與急救狀態。"
+     "zh": "報告：事實、準確、完整、有條理；交班可在床邊；轉送報告含姓名、診斷、狀況、需求、過敏與急救狀態。",
+     "why": {
+      "en": "Giving the hand-off report at the bedside lets the client confirm or correct details in real time and lets the oncoming nurse visually verify the client's current status, catching discrepancies that a report given away from the client might miss.",
+      "zh": "在床邊進行交班，能讓病人即時確認或更正資訊，也讓接班護理師親眼核對病人目前的狀況，可及早發現離開病床交班時容易遺漏的落差。"
+     }
     },
     {
      "en": "SBAR: Situation, Background, Assessment, Recommendation. Telephone reports should be documented (when, who, what).",
-     "zh": "SBAR：情況、背景、評估、建議。電話報告須記錄（時間、對象、內容）。"
+     "zh": "SBAR：情況、背景、評估、建議。電話報告須記錄（時間、對象、內容）。",
+     "why": {
+      "en": "SBAR imposes the same four-part structure on every verbal handoff, which matters because unstructured verbal reports are where critical details most easily get left out or misunderstood under time pressure.",
+      "zh": "SBAR 讓每次口頭交班都遵循相同的四段式結構，這很重要，因為沒有結構的口頭報告在時間壓力下，最容易遺漏或誤解關鍵資訊。"
+     }
     },
     {
      "en": "Consultation is sought when the problem exceeds nursing resources; rapid-response teams respond to early deterioration on non-ICU units to prevent arrest.",
@@ -185,11 +237,19 @@
     },
     {
      "en": "Medication reconciliation: compare current and new medication lists at transitions, resolve discrepancies, communicate the final list.",
-     "zh": "藥物整合：在轉換照護時比對現用與新藥單、解決差異並傳達最終清單。"
+     "zh": "藥物整合：在轉換照護時比對現用與新藥單、解決差異並傳達最終清單。",
+     "why": {
+      "en": "Reconciliation is done specifically at transitions because that's when multiple prescribers, each unaware of what the others ordered, are most likely to unknowingly duplicate, omit, or create an interaction among a client's medications.",
+      "zh": "藥物整合特別在照護轉換時進行，因為此時可能有多位開立處方者彼此不知道對方開了什麼藥，最容易在不知情的情況下重複用藥、遺漏藥物或產生交互作用。"
+     }
     },
     {
      "en": "Discharge planning begins at admission; teach with teach-back about medications, diet, activity, complications, equipment, resources and follow-up.",
-     "zh": "出院準備自入院即開始；以回述教導藥物、飲食、活動、併發症、設備、資源與追蹤。"
+     "zh": "出院準備自入院即開始；以回述教導藥物、飲食、活動、併發症、設備、資源與追蹤。",
+     "why": {
+      "en": "Starting discharge planning at admission leaves enough lead time to arrange home services, equipment, or referrals that can take days to set up, and using teach-back specifically confirms the client actually understood rather than just nodded along — misunderstood instructions at home are a major cause of avoidable readmission.",
+      "zh": "從入院就開始準備出院計畫，才有足夠時間安排居家服務、設備或轉介等往往需要數天才能完成的事項；而採用回述法則是要確認病人真的理解，而不只是點頭敷衍——居家照護指示被誤解正是可避免再住院的主要原因之一。"
+     }
     }
    ],
    "pdf_pages": [
@@ -206,27 +266,51 @@
    "points": [
     {
      "en": "Delegation transfers a task to a competent person; the nurse keeps accountability. Five rights: task, circumstances, person, direction/communication, supervision/evaluation.",
-     "zh": "委派是將任務交給有能力者；護理師仍負責任。五項正確：任務、情境、人員、指示/溝通、督導/評值。"
+     "zh": "委派是將任務交給有能力者；護理師仍負責任。五項正確：任務、情境、人員、指示/溝通、督導/評值。",
+     "why": {
+      "en": "Accountability for the task stays with the delegating nurse because delegating hands off the performance of the task, not the professional judgment behind deciding it was appropriate to delegate in the first place — that judgment is still the RN's to answer for.",
+      "zh": "委派任務的責任仍在委派的護理師身上，因為委派移轉的是任務的執行，而不是當初判斷該任務是否適合委派的專業判斷——這個判斷仍須由 RN 負責。"
+     }
     },
     {
      "en": "Cannot delegate nursing judgment or critical decision making (assessment, teaching initiation, planning, evaluation).",
-     "zh": "不可委派護理判斷或關鍵決策（評估、起始衛教、計畫、評值）。"
+     "zh": "不可委派護理判斷或關鍵決策（評估、起始衛教、計畫、評值）。",
+     "why": {
+      "en": "Assessment, teaching initiation, planning and evaluation all require interpreting data and deciding what it means for the client's care — that clinical judgment is what RN licensure and education specifically prepare a nurse to be accountable for, so it cannot be handed to staff who aren't trained or licensed for it.",
+      "zh": "評估、起始衛教、計畫與評值都需要解讀資料並判斷其對病人照護的意義——這種臨床判斷正是 RN 的執照與教育專門訓練、也須負責的部分，因此不能交給未受此訓練或無此執照的人員。"
+     }
     },
     {
      "en": "AP: noninvasive tasks for stable clients. LPN/VN: stable clients, dressings, suctioning, catheterization, oral/SC/IM meds. RN: stable and unstable clients, IV meds, initial assessment and teaching.",
-     "zh": "AP：穩定病人的非侵入性工作。LPN/VN：穩定病人、換藥、抽吸、導尿、口服/皮下/肌肉藥。RN：穩定與不穩定病人、靜脈給藥、初始評估與衛教。"
+     "zh": "AP：穩定病人的非侵入性工作。LPN/VN：穩定病人、換藥、抽吸、導尿、口服/皮下/肌肉藥。RN：穩定與不穩定病人、靜脈給藥、初始評估與衛教。",
+     "why": {
+      "en": "Scope expands with training: APs aren't educated in sterile or invasive technique or in interpreting client data, so they're limited to tasks that don't break skin integrity or require assessment; LPN/VN training adds certain invasive skills but not the independent judgment needed for unstable clients or IV medications, which stays with the RN.",
+      "zh": "工作範圍隨訓練程度而擴大：AP 未受過無菌或侵入性技術訓練，也無法解讀病人資料，因此僅限不破壞皮膚完整性、不需要評估的工作；LPN/VN 的訓練增加了某些侵入性技能，但仍缺乏照顧不穩定病人或靜脈給藥所需的獨立判斷能力，這部分仍保留給 RN。"
+     }
     },
     {
      "en": "Give clear directions, validate understanding, give feedback; match task to the nurse practice act and job description.",
-     "zh": "指示清楚、確認理解、給予回饋；依護理執業法與職務說明配對任務。"
+     "zh": "指示清楚、確認理解、給予回饋；依護理執業法與職務說明配對任務。",
+     "why": {
+      "en": "Validating the delegatee's understanding before they start catches a miscommunication while it's still just a misunderstanding, rather than after the task has already been performed incorrectly.",
+      "zh": "在被委派者開始執行前先確認其理解，能在溝通誤會仍只是誤會時就加以糾正，而不是等任務已經做錯之後才發現。"
+     }
     },
     {
      "en": "LPN/VN may collect data and reinforce teaching plans the RN already initiated, but only the RN analyzes data (assessment) and initiates teaching.",
-     "zh": "LPN/VN 可收集資料並複習 RN 已起始的衛教計畫，但僅 RN 可分析資料（評估）與起始衛教。"
+     "zh": "LPN/VN 可收集資料並複習 RN 已起始的衛教計畫，但僅 RN 可分析資料（評估）與起始衛教。",
+     "why": {
+      "en": "Collecting raw data — a vital sign, an observation — doesn't itself require clinical judgment, but turning that data into a conclusion about what it means and what to teach does; that interpretive step is what's reserved for the RN, the same line drawn in the 'cannot delegate assessment' rule above.",
+      "zh": "收集原始資料（如生命徵象、觀察所見）本身不需要臨床判斷，但將這些資料轉化為結論、判斷其意義並決定該教導什麼內容則需要；這個解讀的步驟正是保留給 RN 的部分，與前述「不可委派評估」的原則是同一條界線。"
+     }
     },
     {
      "en": "Time management: list tasks, prioritize, begin rounds early, delegate, document concurrently, evaluate the day.",
-     "zh": "時間管理：列出任務、排序、早班巡視、委派、同步記錄、評估當日。"
+     "zh": "時間管理：列出任務、排序、早班巡視、委派、同步記錄、評估當日。",
+     "why": {
+      "en": "Documenting concurrently, rather than saving it for the end of the shift, avoids relying on memory for details that fade and keeps the chart current for anyone else who needs to act on that client's information mid-shift.",
+      "zh": "同步記錄而非等到班次結束才補記，可避免依賴容易淡忘的記憶，也能讓病歷保持最新，供班次中需要參考該病人資訊的其他人員使用。"
+     }
     }
    ],
    "pdf_pages": [
@@ -242,19 +326,35 @@
    "points": [
     {
      "en": "Priorities are high (life-threatening), intermediate (nonemergency) or low (unrelated to illness); the client's own priorities count.",
-     "zh": "優先順序分高（危及生命）、中（非緊急）、低（與疾病無直接關係）；病人自己的優先事項也要考量。"
+     "zh": "優先順序分高（危及生命）、中（非緊急）、低（與疾病無直接關係）；病人自己的優先事項也要考量。",
+     "why": {
+      "en": "The client's own stated priority is weighed alongside clinical severity, not overridden by it, because a concern that matters deeply to the client — even a non-life-threatening one — still affects their cooperation and engagement with the rest of the plan of care.",
+      "zh": "病人自己認為重要的事項會與臨床嚴重度一併考量，而非完全被後者取代，因為即使不是危及生命的問題，只要對病人而言意義重大，仍會影響病人對照護計畫的配合與投入。"
+     }
     },
     {
      "en": "Use ABCs, Maslow and nursing process (assessment first); CPR uses CAB; actual problems before potential ones; act on critically abnormal values.",
-     "zh": "使用 ABC、馬斯洛、護理過程（評估優先）；CPR 用 CAB；現存問題先於潛在問題；對嚴重異常值立即處理。"
+     "zh": "使用 ABC、馬斯洛、護理過程（評估優先）；CPR 用 CAB；現存問題先於潛在問題；對嚴重異常值立即處理。",
+     "why": {
+      "en": "CPR flips the usual ABC order to CAB because, in cardiac arrest, blood that still carries some oxygen needs to keep circulating to the brain and heart immediately — pausing to secure the airway first would only delay the compressions that are keeping that circulation going, at the moment it matters most. Separately, an actual problem outranks a merely potential one for a simpler reason: it is already causing harm, while a potential problem is only a risk that has not yet materialized.",
+      "zh": "CPR 將一般的 ABC 順序改為 CAB，因為心跳停止時，仍帶有部分氧氣的血液需要立即持續循環到腦部與心臟——若先花時間確保呼吸道，只會延遲維持這個循環最關鍵的胸部按壓。另外，「現存問題優先於潛在問題」則是基於較單純的理由：現存問題已經造成傷害，而潛在問題僅是尚未發生的風險。"
+     }
     },
     {
      "en": "Group of clients: heart failure with 4-lb gain and dyspnea first, then fresh chest tube post-op, then absent bowel sounds, then pre-op teaching.",
-     "zh": "多位病人：心衰竭體重增加 4 磅且呼吸喘者優先，其次術後胸管，其次腸音消失，最後術前衛教。"
+     "zh": "多位病人：心衰竭體重增加 4 磅且呼吸喘者優先，其次術後胸管，其次腸音消失，最後術前衛教。",
+     "why": {
+      "en": "The heart failure client's sudden 4-lb gain plus dyspnea signals acute fluid overload affecting breathing right now (an ABC concern), which outranks a chest-tube client who is an expected, already-stabilized 24 hours post-op, absent bowel sounds alone without other distress, and pre-op teaching, which is elective and can wait.",
+      "zh": "心衰竭病人體重突然增加 4 磅合併呼吸喘，代表急性體液過多正影響呼吸（屬 ABC 問題），優先順序高於術後 24 小時、狀況已預期且穩定的胸管病人；單純腸音消失而無其他不適的病人次之；術前衛教屬非緊急、可延後處理。"
+     }
     },
     {
      "en": "Teaching priorities: immediate needs, client's perceived needs, anxiety level, time available.",
-     "zh": "衛教優先：立即需求、病人認為重要的事、焦慮程度、可用時間。"
+     "zh": "衛教優先：立即需求、病人認為重要的事、焦慮程度、可用時間。",
+     "why": {
+      "en": "Checking anxiety level before teaching matters because a highly anxious client has difficulty absorbing or retaining new information no matter how well it's explained, so timing matters as much as content.",
+      "zh": "教學前先評估焦慮程度很重要，因為焦慮程度高的病人即使內容講解得再好，也難以吸收或記住新資訊，因此教學時機和內容一樣重要。"
+     }
     }
    ],
    "pdf_pages": [
@@ -270,7 +370,11 @@
    "points": [
     {
      "en": "Internal disasters occur within the facility; external outside it; a mass casualty event exceeds hospital resources. Activate the emergency response plan immediately.",
-     "zh": "內部災難發生於機構內；外部災難發生於機構外；大規模傷亡超出醫院資源。立即啟動緊急應變計畫。"
+     "zh": "內部災難發生於機構內；外部災難發生於機構外；大規模傷亡超出醫院資源。立即啟動緊急應變計畫。",
+     "why": {
+      "en": "Activating the pre-written emergency response plan immediately matters because the plan already assigns roles and allocates resources in advance, which prevents the chaos and duplicated or missed effort that would happen if staff each improvised their own response.",
+      "zh": "立即啟動事先制定的緊急應變計畫很重要，因為計畫已預先分配好角色與資源，可避免若由人員各自臨場應變所造成的混亂、重複或遺漏。"
+     }
     },
     {
      "en": "FEMA phases: mitigation, preparedness, response, recovery; three disaster levels (I massive to III minor). ARC provides free relief, shelters and crisis counseling; HAZMAT teams handle exposures.",
@@ -278,15 +382,27 @@
     },
     {
      "en": "Triage: START tags in 30-60 seconds; ED triage emergent (red, priority 1), urgent (yellow, priority 2), nonurgent (green, priority 3); black for expected deaths. Think survivability.",
-     "zh": "檢傷：START 於 30-60 秒內分類；急診緊急（紅、第 1 優先）、次緊急（黃、第 2 優先）、非緊急（綠、第 3 優先）；黑色為預期死亡。思考可存活性。"
+     "zh": "檢傷：START 於 30-60 秒內分類；急診緊急（紅、第 1 優先）、次緊急（黃、第 2 優先）、非緊急（綠、第 3 優先）；黑色為預期死亡。思考可存活性。",
+     "why": {
+      "en": "In a disaster, the usual rule of treating the most critically injured first flips: a victim whose injuries are so severe that survival is unlikely even with care is not prioritized, because the time and resources spent on them could instead save other victims who do have a real chance — that's the line between a Black tag and an emergent Red one.",
+      "zh": "在災難情境下，平常「傷勢最重者優先」的原則會反過來：傷勢嚴重到即使救治也難以存活的傷患不會被列為優先，因為把時間與資源用在他們身上，可能會讓真正有存活機會的其他傷患錯失救治——這正是黑色標記與緊急（紅色）標記之間的分界。"
+     }
     },
     {
      "en": "Primary assessment (ABCs, check central pulse 5-10 seconds, agonal breathing needs ventilation) precedes secondary assessment (history, vital signs, neuro, pain, head-to-toe).",
-     "zh": "初級評估（ABC、中心脈搏檢查 5-10 秒、瀕死喘息需通氣）先於次級評估（病史、生命徵象、神經、疼痛、頭到腳）。"
+     "zh": "初級評估（ABC、中心脈搏檢查 5-10 秒、瀕死喘息需通氣）先於次級評估（病史、生命徵象、神經、疼痛、頭到腳）。",
+     "why": {
+      "en": "Central pulses (carotid, femoral) stay palpable even when blood pressure has dropped too low for a peripheral pulse to be felt, which is why they're used to judge circulation in an unstable client; the 5-10 second limit exists so checking the pulse doesn't itself delay starting chest compressions if none is found.",
+      "zh": "中心脈搏（頸動脈、股動脈）即使血壓已低到周邊脈搏摸不到時仍可能觸及，因此用於判斷不穩定病人的循環狀況；限制在 5 到 10 秒內完成，是為了避免若未摸到脈搏，檢查本身反而延誤了胸部按壓的開始。"
+     }
     },
     {
      "en": "Personal preparedness: 3-day supply of water (1 gallon per person per day) and food, medications, radio, flashlight, documents; replace water every 3 months and food every 6 months.",
-     "zh": "個人整備：三天份飲水（每人每日 1 加侖）與食物、藥物、收音機、手電筒、證件；水每 3 個月、食物每 6 個月更換。"
+     "zh": "個人整備：三天份飲水（每人每日 1 加侖）與食物、藥物、收音機、手電筒、證件；水每 3 個月、食物每 6 個月更換。",
+     "why": {
+      "en": "The 3-day target is based on the typical estimated time before outside relief or government assistance reaches an affected area after a disaster, so families need to be self-sufficient at least that long.",
+      "zh": "三天份的準備標準，是根據災難發生後外部救援或政府協助通常抵達受災地區所需的大致時間，因此家庭至少需要能自給自足這麼長的時間。"
+     }
     }
    ],
    "pdf_pages": [
