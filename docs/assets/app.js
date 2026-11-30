@@ -127,7 +127,6 @@ var unk=nextUnknown(-1,1);showCard(unk<0?0:unk);if(unk<0)deckDone();
 $('#fc-flip').onclick=function(){cards[ptr].classList.toggle('flipped')};
 $('#fc-prev').onclick=function(){showCard((ptr-1+cards.length)%cards.length)};
 $('#fc-next').onclick=function(){showCard((ptr+1)%cards.length)};
-$('#fc-again').onclick=function(){cards[ptr].classList.remove('flipped')};
 $('#fc-got').onclick=function(){var d=$('.fdone',fr);if(d)return;setLearned(+cards[ptr].dataset.id,true);var n=nextUnknown(ptr,1);if(n<0)deckDone();else showCard(n)};
 function deckVisible(){var r=$('#deck').getBoundingClientRect(),m=innerHeight/2;return r.top<m&&r.bottom>m}
 document.addEventListener('keydown',function(e){if(!deckVisible()||(lb&&lb.classList.contains('open'))||/input|select|textarea/i.test(e.target.tagName))return;
