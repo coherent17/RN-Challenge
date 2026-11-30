@@ -21,7 +21,11 @@
     },
     {
      "en": "The NCLEX is a national licensure exam that tests critical thinking and nursing judgment.",
-     "zh": "NCLEX 是測試批判性思考與護理判斷的全國執照考試。"
+     "zh": "NCLEX 是測試批判性思考與護理判斷的全國執照考試。",
+     "why": {
+      "en": "The exam is built around clinical judgment rather than straight recall because real nursing practice means making safe decisions in new, often ambiguous patient situations, not reciting memorized facts.",
+      "zh": "此考試以臨床判斷為核心而非單純記憶，因為實際護理工作需要在陌生、常常模糊不清的病人情況中做出安全的決策，而不是背誦記下的知識。"
+     }
     }
    ],
    "pdf_pages": [
@@ -44,7 +48,11 @@
     },
     {
      "en": "After approval you may register with Pearson VUE, who sends the Authorization to Test (ATT) needed to schedule.",
-     "zh": "核准後可向 Pearson VUE 註冊，並收到預約所需的考試授權書（ATT）。"
+     "zh": "核准後可向 Pearson VUE 註冊，並收到預約所需的考試授權書（ATT）。",
+     "why": {
+      "en": "The state board must confirm you are eligible to practice before any testing vendor will schedule you, so Pearson VUE only issues the ATT after that state approval comes through.",
+      "zh": "州護理委員會須先確認你具備執業資格，考試廠商才會為你安排考試，因此 Pearson VUE 只會在州核准通過後才核發 ATT。"
+     }
     }
    ],
    "pdf_pages": [
@@ -67,7 +75,11 @@
     },
     {
      "en": "Her plan: 3-4 hours daily for 100-150 practice questions, then the rest of the day for self-care.",
-     "zh": "她的計畫：每天 3-4 小時做 100-150 題，其餘時間照顧自己。"
+     "zh": "她的計畫：每天 3-4 小時做 100-150 題，其餘時間照顧自己。",
+     "why": {
+      "en": "Capping daily questions and protecting the rest of the day for self-care keeps the weeks of preparation sustainable, rather than risking burnout from studying nonstop until exam day.",
+      "zh": "每日限制題量並保留其餘時間自我照顧，能讓數週的備考維持下去，而不是不停讀書直到考前而導致過度疲乏。"
+     }
     }
    ],
    "pdf_pages": [
@@ -87,11 +99,19 @@
     },
     {
      "en": "About a week before, take another assessment exam and focus on remaining weak concepts.",
-     "zh": "約考前一週再做一次評量，專攻剩餘弱項。"
+     "zh": "約考前一週再做一次評量，專攻剩餘弱項。",
+     "why": {
+      "en": "Testing again after weeks of practice questions shows which gaps actually remain, so the final week of study can target exactly what's still weak instead of re-reviewing everything.",
+      "zh": "在做了數週練習題後再測一次，能顯示出實際還剩下哪些弱點，讓考前最後一週能針對仍薄弱之處準備，而不必重新複習所有內容。"
+     }
     },
     {
      "en": "The day before: no questions or content, relax, recheck the route, ID and ATT, sleep well.",
-     "zh": "前一天：不做題、不讀內容，放鬆、再確認路線、證件與 ATT、好好睡覺。"
+     "zh": "前一天：不做題、不讀內容，放鬆、再確認路線、證件與 ATT、好好睡覺。",
+     "why": {
+      "en": "Stopping new content the day before avoids last-minute cramming that raises anxiety without adding real knowledge at this late stage, while confirming the route, ID and ATT the night before removes small logistical worries that could otherwise disturb sleep.",
+      "zh": "考前一天停止接觸新內容，可避免臨時抱佛腳在此階段只增加焦慮卻無助於實質吸收，而前一晚確認路線、證件與 ATT 則能排除可能影響睡眠的瑣碎後勤擔憂。"
+     }
     }
    ],
    "pdf_pages": [
@@ -106,15 +126,27 @@
    "points": [
     {
      "en": "Have a light breakfast; at the center you get a locker, show ID and ATT, and are fingerprinted, palm-scanned and photographed.",
-     "zh": "吃清淡早餐；到考場後使用置物櫃、出示證件與 ATT，並採集指紋、掌紋與照片。"
+     "zh": "吃清淡早餐；到考場後使用置物櫃、出示證件與 ATT，並採集指紋、掌紋與照片。",
+     "why": {
+      "en": "A light breakfast avoids the sluggishness or discomfort of a heavy meal during an exam that can run up to 5 hours, and the fingerprint, palm scan and photo exist to confirm the person testing is really the registered candidate, preventing impersonation.",
+      "zh": "清淡早餐可避免考試期間（最長可達 5 小時）因吃太飽而感到遲鈍或不適；指紋、掌紋與拍照則是為確認應試者確實是登記的本人，防止他人冒名代考。"
+     }
     },
     {
      "en": "Focus on one question at a time using your knowledge and test-taking strategies.",
-     "zh": "一次專注一題，運用知識與應試策略。"
+     "zh": "一次專注一題，運用知識與應試策略。",
+     "why": {
+      "en": "Dwelling on a question you already answered, or worrying about ones still ahead, pulls attention away from the question in front of you; treating each one on its own is what keeps that doubt from building up during the exam itself (the same doubt that tends to surface afterward).",
+      "zh": "糾結於已經回答過的題目，或擔心還沒作答的題目，都會分散你對眼前題目的注意力；把每一題獨立看待，才能避免這種懷疑在考試當下就累積起來（而這種懷疑通常在考後才會浮現）。"
+     }
     },
     {
      "en": "Doubt after the exam is normal; she saw an unofficial early result as Pass after a couple of days.",
-     "zh": "考後懷疑是正常的；她在數日後的早期查詢看到通過。"
+     "zh": "考後懷疑是正常的；她在數日後的早期查詢看到通過。",
+     "why": {
+      "en": "Once the exam ends there is no way to go back and verify any answer, so that uncertainty is what naturally produces the swings between confidence and doubt afterward, not an actual sign of having failed.",
+      "zh": "考試一結束就無法再回頭確認任何答案，這種不確定感正是考後信心與懷疑交替出現的自然原因，並不代表真的考差了。"
+     }
     },
     {
      "en": "Believe in yourself and avoid being too hard on yourself.",
