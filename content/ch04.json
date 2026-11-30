@@ -17,19 +17,35 @@
    "points": [
     {
      "en": "Combine the NCJMM cognitive skills with other test-taking strategies.",
-     "zh": "將 NCJMM 認知技能與其他應試策略合併運用。"
+     "zh": "將 NCJMM 認知技能與其他應試策略合併運用。",
+     "why": {
+      "en": "NCLEX questions are built to test clinical judgment, so relying on test-taking tricks alone misses hidden clinical reasoning that the NCJMM skills are designed to surface.",
+      "zh": "NCLEX 的題目是用來測試臨床判斷力，因此只靠應試技巧容易忽略 NCJMM 技能才能發掘的隱藏臨床推理。"
+     }
     },
     {
      "en": "Read every word, identify the subject, who the client is, strategic words, and whether the query is positive or negative.",
-     "zh": "逐字閱讀，找出主題、題目中的病人是誰、策略性字詞，以及題目是正向或負向。"
+     "zh": "逐字閱讀，找出主題、題目中的病人是誰、策略性字詞，以及題目是正向或負向。",
+     "why": {
+      "en": "Missing any one of these elements changes what the question is actually asking, so skipping even one often leads to choosing an option that is true in general but wrong for this specific question.",
+      "zh": "只要漏掉其中一項，就會改變題目真正要問的內容，因此即使選項本身沒錯，也可能答錯這題。"
+     }
     },
     {
      "en": "Use process of elimination; reread the question before the final choice.",
-     "zh": "運用刪去法；選定前再讀一次題目。"
+     "zh": "運用刪去法；選定前再讀一次題目。",
+     "why": {
+      "en": "Rereading after eliminating catches a misread subject or a missed positive/negative direction before it's too late to change the answer.",
+      "zh": "刪去選項後再讀一次題目，能在來不及改答案之前，發現自己看錯主題或搞錯正負向詢問。"
+     }
     },
     {
      "en": "Avoid 'What if...' reading into traditional items, but for NGN items consider existing and potential concerns.",
-     "zh": "傳統題避免『如果……』過度臆測；NGN 題則需考量現存與潛在問題。"
+     "zh": "傳統題避免『如果……』過度臆測；NGN 題則需考量現存與潛在問題。",
+     "why": {
+      "en": "Traditional items are written to be answered from the data given, so adding your own assumptions pulls you toward an unintended answer; NGN case studies instead want you to reason forward to complications, since they're testing broader clinical judgment across an unfolding scenario.",
+      "zh": "傳統題是依題目所給資料作答，自行加入假設容易導向非預期的答案；NGN 情境題則要你往前推論可能的併發症，因為它測試的是整個情境演變中的臨床判斷力。"
+     }
     }
    ],
    "pdf_pages": [
@@ -45,7 +61,11 @@
    "points": [
     {
      "en": "Base the answer only on the data given; look for abnormalities, the client of the question, and assume all needed resources are at the bedside.",
-     "zh": "只依題目資料作答；找出異常、確認題目中的病人，並假設床邊具備所有所需資源。"
+     "zh": "只依題目資料作答；找出異常、確認題目中的病人，並假設床邊具備所有所需資源。",
+     "why": {
+      "en": "The exam is written from an ideal, textbook point of view, so assuming missing equipment or unstated complications leads you toward real-world workarounds that aren't the option being tested.",
+      "zh": "考試是以理想化、教科書的觀點撰寫，若自行假設設備不足或未提及的併發症，容易偏向現實中的變通做法，而非題目真正測試的選項。"
+     }
     },
     {
      "en": "Ingredients: event (the situation), event query (the question stem) and options.",
@@ -61,7 +81,11 @@
     },
     {
      "en": "NGN trend example: for a client with new type 2 diabetes, rising pulse, rising respirations, high glucose, falling potassium and falling urine output are worsening findings to follow up.",
-     "zh": "NGN 趨勢範例：新診斷第 2 型糖尿病病人，脈搏上升、呼吸上升、血糖偏高、鉀下降與尿量減少為惡化而需追蹤的發現。"
+     "zh": "NGN 趨勢範例：新診斷第 2 型糖尿病病人，脈搏上升、呼吸上升、血糖偏高、鉀下降與尿量減少為惡化而需追蹤的發現。",
+     "why": {
+      "en": "Each of these trends points to the same underlying picture: uncontrolled hyperglycemia pulling fluid out of the vascular space, so the rising pulse and falling urine output both reflect early hypovolemia, while the falling potassium reflects the insulin treatment itself shifting potassium into cells.",
+      "zh": "這些趨勢其實指向同一個潛在問題：血糖控制不良導致體液被拉出血管腔，因此脈搏上升與尿量下降都反映早期血容不足，而鉀下降則是胰島素治療本身把鉀帶入細胞所致。"
+     }
     }
    ],
    "pdf_pages": [
@@ -83,7 +107,11 @@
     },
     {
      "en": "Assessment words (assess, check, determine, monitor, obtain information) often point to assessing first.",
-     "zh": "評估字詞（評估、檢查、確定、監測、蒐集資料）常指向先評估。"
+     "zh": "評估字詞（評估、檢查、確定、監測、蒐集資料）常指向先評估。",
+     "why": {
+      "en": "This works because assessment/recognizing cues is the first step of the nursing process, so wording that evokes gathering data is nudging you toward the option that collects more information rather than one that acts.",
+      "zh": "這是因為評估/辨識線索是護理過程的第一步，因此帶有蒐集資料意味的字詞，通常提示你該選蒐集更多資訊的選項，而非直接採取行動。"
+     }
     },
     {
      "en": "A positive query asks for a correct item; a negative query (need for further teaching/follow-up) asks for an incorrect one.",
@@ -108,19 +136,35 @@
    "points": [
     {
      "en": "ABCs: airway, then breathing, then circulation; for CPR use CAB (compressions, airway, breathing).",
-     "zh": "ABC：先氣道、再呼吸、再循環；CPR 使用 CAB（按壓、氣道、呼吸）。"
+     "zh": "ABC：先氣道、再呼吸、再循環；CPR 使用 CAB（按壓、氣道、呼吸）。",
+     "why": {
+      "en": "Normally nothing else matters if the airway is blocked, so it's opened first; but in cardiac arrest, current resuscitation guidelines prioritize starting chest compressions immediately to keep blood moving, rather than delaying for airway management first.",
+      "zh": "一般情況下，若氣道阻塞則其他都無意義，所以先處理氣道；但心跳停止時，目前的急救指引優先立即開始胸外按壓以維持血流，而非先處理氣道而延遲按壓。"
+     }
     },
     {
      "en": "Maslow: physiological, safety and security, love and belonging, self-esteem, self-actualization; if no physiological option exists, choose safety.",
-     "zh": "馬斯洛：生理、安全與保障、愛與歸屬、自尊、自我實現；若無生理選項，選安全。"
+     "zh": "馬斯洛：生理、安全與保障、愛與歸屬、自尊、自我實現；若無生理選項，選安全。",
+     "why": {
+      "en": "A client whose basic physiological needs aren't met can't meaningfully engage with higher needs like safety or belonging, so the hierarchy forces you to address the body before anything else.",
+      "zh": "若病人基本生理需求未被滿足，便無法有意義地處理安全或歸屬等較高層次的需求，因此這個層次結構要求先處理生理層面，其他才有意義。"
+     }
     },
     {
      "en": "When prioritizing, all options may be correct; choose the order or the most urgent.",
-     "zh": "排序時所有選項可能都正確；需選最緊急或排出順序。"
+     "zh": "排序時所有選項可能都正確；需選最緊急或排出順序。",
+     "why": {
+      "en": "Test writers deliberately make every option a valid nursing action for a prioritizing item, so eliminating 'wrong' options won't work here — you need a framework like ABCs, Maslow or the nursing process to rank them instead.",
+      "zh": "排序題中，出題者會刻意讓每個選項都是合理的護理行動，因此單靠刪去『錯誤』選項無法作答，必須運用 ABC、馬斯洛或護理過程等架構來排出優先順序。"
+     }
     },
     {
      "en": "Actual problems take priority over potential problems in most situations.",
-     "zh": "多數情況下，現存問題優先於潛在問題。"
+     "zh": "多數情況下，現存問題優先於潛在問題。",
+     "why": {
+      "en": "An actual problem is already harming the client and needs intervention now, while a potential problem is only a risk that hasn't materialized yet, so addressing what's actually happening protects the client more immediately.",
+      "zh": "現存問題已經對病人造成傷害，需要立即處理；潛在問題則只是尚未發生的風險，因此優先處理現存問題才能更及時保護病人。"
+     }
     }
    ],
    "pdf_pages": [
@@ -137,27 +181,51 @@
    "points": [
     {
      "en": "Assessment/recognize cues is first: choose the option collecting data when asked for first or initial action, unless it is an emergency.",
-     "zh": "評估/辨識線索為第一步：問『首先』時選蒐集資料的選項，緊急情況除外。"
+     "zh": "評估/辨識線索為第一步：問『首先』時選蒐集資料的選項，緊急情況除外。",
+     "why": {
+      "en": "In a true emergency, taking time to gather more data could let a life-threatening situation worsen, so an immediate intervention outranks further assessment — the same logic behind prioritizing airway over data-gathering in a crisis.",
+      "zh": "在真正的緊急情況下，花時間蒐集更多資料可能讓危及生命的狀況惡化，因此立即介入優先於進一步評估——這與緊急時氣道優先於蒐集資料的邏輯相同。"
+     }
     },
     {
      "en": "Analysis: analyze cues and prioritize hypotheses; these are the hardest items and require interpreting data (e.g., ABG: pH 7.45, PCO2 30, HCO3 22 = compensated respiratory alkalosis).",
-     "zh": "分析：分析線索並排序假設；最困難，需解讀資料（例：動脈血氣 pH 7.45、PCO2 30、HCO3 22 = 代償性呼吸性鹼中毒）。"
+     "zh": "分析：分析線索並排序假設；最困難，需解讀資料（例：動脈血氣 pH 7.45、PCO2 30、HCO3 22 = 代償性呼吸性鹼中毒）。",
+     "why": {
+      "en": "In a respiratory acid-base problem the pH and PCO2 move in opposite directions; here PCO2 is low (alkalotic direction) while pH sits at the high-normal end rather than clearly abnormal, which is what signals the body has already partly corrected (compensated) the alkalosis.",
+      "zh": "呼吸性酸鹼失衡時，pH 與 PCO2 會朝相反方向變化；此處 PCO2 偏低（偏向鹼性），而 pH 處於正常值的高端而非明顯異常，這正代表身體已部分代償了鹼中毒。"
+     }
     },
     {
      "en": "Planning/generate solutions: set priorities and goals; implementation/take action: choose nursing actions, not medical actions.",
-     "zh": "計畫/產生方案：設定優先順序與目標；執行/採取行動：選護理行動而非醫療行動。"
+     "zh": "計畫/產生方案：設定優先順序與目標；執行/採取行動：選護理行動而非醫療行動。",
+     "why": {
+      "en": "NCLEX tests nursing scope of practice, so an option that prescribes, diagnoses, or otherwise performs a medical action is usually wrong unless the question specifically asks what medical action the nurse should anticipate.",
+      "zh": "NCLEX 測試的是護理執業範疇，因此除非題目明確詢問該預期的醫療處置，否則涉及開立處方、診斷等醫療行為的選項通常是錯的。"
+     }
     },
     {
      "en": "Evaluation/evaluate outcomes: compare observed outcomes with expected; negative queries are common.",
-     "zh": "評值/評值結果：比較實際與預期結果；常出現負向詢問。"
+     "zh": "評值/評值結果：比較實際與預期結果；常出現負向詢問。",
+     "why": {
+      "en": "Evaluation naturally invites asking which finding does NOT match the expected outcome, which is exactly the shape of a negative query.",
+      "zh": "評值本質上常問哪項發現『不』符合預期結果，這正是負向詢問的典型形式。"
+     }
     },
     {
      "en": "If an abnormality exists, further assessment or action is needed; do not choose just continue monitoring or documenting.",
-     "zh": "若有異常，需進一步評估或行動；不要選僅持續監測或記錄。"
+     "zh": "若有異常，需進一步評估或行動；不要選僅持續監測或記錄。",
+     "why": {
+      "en": "Monitoring or documenting an already-identified abnormal finding doesn't change the client's condition, so once a problem is confirmed, the nurse needs to act on it rather than just observe or record it.",
+      "zh": "對已確認的異常發現僅持續監測或記錄，並不會改變病人的狀況，因此一旦問題確認存在，護理師就該採取行動，而非僅觀察或記錄。"
+     }
     },
     {
      "en": "Choose options that ensure client safety.",
-     "zh": "選擇確保病人安全的選項。"
+     "zh": "選擇確保病人安全的選項。",
+     "why": {
+      "en": "An option can be a reasonable action in general and still be wrong if it raises the client's risk of harm, so safety is checked even after an option otherwise looks correct.",
+      "zh": "一個選項即使整體上是合理的措施，若會提高病人受傷害的風險，仍可能是錯誤答案，因此即使選項看似合理，仍需確認安全性。"
+     }
     }
    ],
    "pdf_pages": [
@@ -183,11 +251,19 @@
     },
     {
      "en": "Health Promotion and Maintenance: teaching-learning theory, client readiness first; negative queries are frequent.",
-     "zh": "健康促進與維護：教與學理論，先確認病人準備度；常出現負向詢問。"
+     "zh": "健康促進與維護：教與學理論，先確認病人準備度；常出現負向詢問。",
+     "why": {
+      "en": "Teaching a client who isn't ready or willing to learn rarely changes behavior, so assessing readiness has to come before the content of the teaching itself.",
+      "zh": "對尚未準備好或不願意學習的病人進行衛教，往往難以改變其行為，因此評估準備度必須在衛教內容本身之前進行。"
+     }
     },
     {
      "en": "Psychosocial Integrity: therapeutic communication focused on the client's feelings; avoid 'why' questions, false reassurance and blunt replies.",
-     "zh": "心理社會整合：以病人感受為主的治療性溝通；避免『為什麼』、虛假保證與生硬回應。"
+     "zh": "心理社會整合：以病人感受為主的治療性溝通；避免『為什麼』、虛假保證與生硬回應。",
+     "why": {
+      "en": "Asking 'why' tends to make a client feel defensive and put on the spot, and false reassurance shuts down further disclosure, so both block the client from saying what's actually bothering them.",
+      "zh": "問『為什麼』容易讓病人感到被質問而產生防衛心，虛假保證則會讓病人不願再透露更多，兩者都會阻礙病人表達真正的擔憂。"
+     }
     }
    ],
    "pdf_pages": [
@@ -204,15 +280,27 @@
    "points": [
     {
      "en": "Comparable or alike options can usually be eliminated.",
-     "zh": "相似的選項通常可刪除。"
+     "zh": "相似的選項通常可刪除。",
+     "why": {
+      "en": "A single-answer question has only one correct option, so if two choices essentially say the same thing, they can't both be it — which usually means neither is.",
+      "zh": "單選題只有一個正確答案，若兩個選項本質上意思相同，就不可能兩者都對——通常代表兩者都錯。"
+     }
     },
     {
      "en": "Closed-ended words (all, always, every, must, none, never, only) usually make an option wrong; open-ended words (may, usually, generally) are more likely right.",
-     "zh": "封閉字詞（所有、總是、每個、必須、沒有、絕不、只）通常使選項錯誤；開放字詞（可能、通常、一般）較可能正確。"
+     "zh": "封閉字詞（所有、總是、每個、必須、沒有、絕不、只）通常使選項錯誤；開放字詞（可能、通常、一般）較可能正確。",
+     "why": {
+      "en": "Clinical practice is rarely absolute — most guidelines have exceptions — so an option phrased as a fixed, exceptionless rule is more likely to be false to real nursing practice.",
+      "zh": "臨床實務很少是絕對的——大多數原則都有例外——因此以絕對、毫無例外方式陳述的選項，往往與實際護理情況不符。"
+     }
     },
     {
      "en": "The umbrella option is broad and includes the concepts of other options; it is often correct (e.g., contact precautions includes gown and gloves).",
-     "zh": "傘狀選項涵蓋其他選項概念，常為正確答案（如接觸隔離包含隔離衣與手套）。"
+     "zh": "傘狀選項涵蓋其他選項概念，常為正確答案（如接觸隔離包含隔離衣與手套）。",
+     "why": {
+      "en": "Because it already contains the narrower options' concepts within it, choosing the umbrella option can't leave out a necessary component the way a narrower option might.",
+      "zh": "因為傘狀選項本身已涵蓋其他較窄選項的概念，選擇它就不會像較窄的選項那樣遺漏必要的措施。"
+     }
     }
    ],
    "pdf_pages": [
@@ -227,23 +315,43 @@
    "points": [
     {
      "en": "AP: noninvasive care (skin care, ROM, ambulation, hygiene). LPN/LVN: AP tasks plus focused assessments, dressings, suctioning, catheterization, oral/SC/IM medications; RN: comprehensive assessment, teaching initiation, IV medications, supervision.",
-     "zh": "助理（AP）：非侵入性照護（皮膚、關節活動、行走、衛生）。LPN/LVN：AP 工作加聚焦評估、換藥、抽吸、導尿、口服/皮下/肌肉藥物；RN：完整評估、起始衛教、靜脈給藥、督導。"
+     "zh": "助理（AP）：非侵入性照護（皮膚、關節活動、行走、衛生）。LPN/LVN：AP 工作加聚焦評估、換藥、抽吸、導尿、口服/皮下/肌肉藥物；RN：完整評估、起始衛教、靜脈給藥、督導。",
+     "why": {
+      "en": "This scope ladder follows each role's training: APs aren't trained to judge a changing clinical picture, so they're limited to tasks with a predictable outcome, while invasive procedures and IV medications are reserved for licensed nurses who can recognize and respond to complications.",
+      "zh": "這個權責分工是依各職位的訓練程度而定：AP 並未受訓判斷病情變化，因此僅限於結果可預期的工作；侵入性處置與靜脈給藥則保留給能辨識並應對併發症的有照護理人員。"
+     }
     },
     {
      "en": "Use national standards and the Nurse Practice Act; assume ideal conditions with all equipment at the bedside (e.g., chest tube dislodged: cover the site with a sterile dressing).",
-     "zh": "依全國標準與護理執業法；假設理想狀況且設備齊全（例：胸管脫出，用無菌敷料覆蓋傷口）。"
+     "zh": "依全國標準與護理執業法；假設理想狀況且設備齊全（例：胸管脫出，用無菌敷料覆蓋傷口）。",
+     "why": {
+      "en": "NCLEX is a national licensing exam, so it tests against the Nurse Practice Act and national standards rather than any one hospital's local policy, and it assumes a fully stocked bedside so the answer reflects nursing knowledge rather than resource availability.",
+      "zh": "NCLEX 是全國性的執照考試，因此是依護理執業法與全國標準出題，而非某個醫院的內部規定；考試也假設床邊設備齊全，使答案反映護理知識，而非資源是否足夠。"
+     }
     },
     {
      "en": "LPN/LVN may reinforce teaching the RN already started, but may not initiate new client teaching; per the PN test plan, an LPN/LVN may also give select piggyback IV medications.",
-     "zh": "LPN/LVN 可強化 RN 已開始的衛教，但不可自行開始新的衛教；依 PN 考試計畫，LPN/LVN 亦可給予部分背袋式（piggyback）靜脈藥物。"
+     "zh": "LPN/LVN 可強化 RN 已開始的衛教，但不可自行開始新的衛教；依 PN 考試計畫，LPN/LVN 亦可給予部分背袋式（piggyback）靜脈藥物。",
+     "why": {
+      "en": "Starting new teaching requires assessing the client's learning needs and readiness and adapting the plan — a comprehensive-assessment skill reserved for the RN — while reinforcing an already-established teaching plan doesn't require that same independent judgment.",
+      "zh": "開始新的衛教需要評估病人的學習需求與準備度並調整計畫——這是保留給 RN 的完整評估能力；而強化已經訂定好的衛教計畫則不需要相同程度的獨立判斷。"
+     }
     },
     {
      "en": "Pharmacology: identify drug class from name stems (-lol beta blocker, -pril ACE inhibitor), know the question focus (intended, side, adverse, toxic effect).",
-     "zh": "藥理：由藥名字尾辨識類別（-lol 乙型阻斷劑、-pril ACE 抑制劑），確認題目焦點（預期、副作用、不良反應、毒性）。"
+     "zh": "藥理：由藥名字尾辨識類別（-lol 乙型阻斷劑、-pril ACE 抑制劑），確認題目焦點（預期、副作用、不良反應、毒性）。",
+     "why": {
+      "en": "Recognizing a drug class from its name stem lets you predict its typical effects even if you've never seen that exact drug name before, but you still need to pin down whether the question wants the intended effect or a side, adverse, or toxic effect, since the correct option differs for each.",
+      "zh": "從藥名字尾辨識藥物類別，即使從未見過該確切藥名，也能推測其典型作用；但仍需確認題目問的是預期效果，還是副作用、不良反應或毒性反應，因為正確答案會因此不同。"
+     }
     },
     {
      "en": "Pyramid points: no antacids with meds; do not crush enteric-coated/sustained-release; never change doses or stop meds abruptly; avoid OTC/herbals unless approved; avoid alcohol; do not give unclear or abnormal orders.",
-     "zh": "重點：服藥時不併用制酸劑；腸溶/緩釋劑不可壓碎；不可自行調整或突然停藥；非經核准避免 OTC/草藥；避免酒精；醫囑不清或劑量異常不給藥。"
+     "zh": "重點：服藥時不併用制酸劑；腸溶/緩釋劑不可壓碎；不可自行調整或突然停藥；非經核准避免 OTC/草藥；避免酒精；醫囑不清或劑量異常不給藥。",
+     "why": {
+      "en": "Each rule guards against a specific harm: antacids and some foods interfere with absorption, crushing an enteric-coated or sustained-release form can dump the full dose at once and cause toxicity, stopping or changing a dose abruptly can trigger rebound effects or loss of control, and unapproved OTC or herbal products plus alcohol can interact unpredictably with the prescribed medication.",
+      "zh": "每項原則都是為了防範特定傷害：制酸劑等會影響藥物吸收，壓碎腸溶或緩釋劑型可能讓全部劑量一次釋出而導致中毒，突然停藥或改變劑量可能引發反彈效應或病情失控，未經核准的 OTC、草藥與酒精則可能與處方藥物產生無法預期的交互作用。"
+     }
     }
    ],
    "pdf_pages": [
