@@ -116,10 +116,16 @@ function syncCards(){var k=cards.filter(function(c,i){return known(i)}).length;v
 function showCard(i){ptr=i;cards.forEach(function(c,j){c.classList.toggle('cur',j===i);c.classList.remove('flipped')});$('#fc-i').textContent=i+1;syncCards()}
 function nextUnknown(from,dir){var n=cards.length;for(var s=1;s<=n;s++){var j=(from+dir*s+n*2)%n;if(!known(j))return j}return -1}
 function deckDone(){var st=$('.fstack');if(!st||$('.fdone',st))return;cards.forEach(function(c){c.classList.remove('cur')});var d=document.createElement('div');d.className='fdone';d.innerHTML='<div>'+L('Deck complete — you know every topic!','全部學會了！太強了！')+'</div>';st.appendChild(d);if(!S.bonus['d'+ch]){S.bonus['d'+ch]=1;save()}confetti()}
-if(cards.length){var fr=$('.fstack');
-cards.forEach(function(c,i){c.tabIndex=0;c.onclick=function(){c.classList.toggle('flipped')}});
+if(cards.length){var fr=$('.fstack'),swiped=false,tsx=0,tsy=0,tmoved=false;
+cards.forEach(function(c,i){c.tabIndex=0;c.onclick=function(){if(swiped){swiped=false;return}c.classList.toggle('flipped')}});
+fr.addEventListener('pointerdown',function(e){if(e.pointerType==='mouse')return;tsx=e.clientX;tsy=e.clientY;tmoved=false;swiped=false});
+fr.addEventListener('pointermove',function(e){if(e.pointerType==='mouse'||!tsx)return;if(Math.abs(e.clientX-tsx)+Math.abs(e.clientY-tsy)>10)tmoved=true});
+fr.addEventListener('pointerup',function(e){if(e.pointerType==='mouse'||!tmoved||$('.fdone',fr))return;var dx=e.clientX-tsx,dy=e.clientY-tsy;tsx=0;
+if(Math.abs(dx)>40&&Math.abs(dx)>Math.abs(dy)*1.3){swiped=true;if(dx<0)showCard((ptr+1)%cards.length);else showCard((ptr-1+cards.length)%cards.length)}});
 var unk=nextUnknown(-1,1);showCard(unk<0?0:unk);if(unk<0)deckDone();
 $('#fc-flip').onclick=function(){cards[ptr].classList.toggle('flipped')};
+$('#fc-prev').onclick=function(){if($('.fdone',fr))return;showCard((ptr-1+cards.length)%cards.length)};
+$('#fc-next').onclick=function(){if($('.fdone',fr))return;showCard((ptr+1)%cards.length)};
 $('#fc-again').onclick=function(){var n=nextUnknown(ptr,1);if(n>=0)showCard(n)};
 $('#fc-got').onclick=function(){var d=$('.fdone',fr);if(d)return;setLearned(+cards[ptr].dataset.id,true);var n=nextUnknown(ptr,1);if(n<0)deckDone();else showCard(n)};
 function deckVisible(){var r=$('#deck').getBoundingClientRect(),m=innerHeight/2;return r.top<m&&r.bottom>m}
