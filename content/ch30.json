@@ -27,8 +27,8 @@
      "en": "Signs: itching, redness, scaling, tiny papules and vesicles, weeping/oozing and crusting; typical on scalp, face, elbow/knee creases, neck, wrists, ankles; axilla, buttocks, groin uncommon.",
      "zh": "症狀：搔癢、紅斑、脫屑、小丘疹與水泡、滲液結痂；好發頭皮、臉、肘膝彎處、頸、腕、踝；腋下、臀、鼠蹊少見。",
      "why": {
-      "en": "The itch leads to scratching, and scratching is what actually produces the scaling, weeping, and crusting — the rash spreads where skin gets rubbed or flexed, which is why it clusters in creases.",
-      "zh": "搔癢會導致抓搔，而抓搔才是造成脫屑、滲液與結痂的真正原因；皮疹會出現在摩擦或彎曲的部位，所以好發於皮膚皺摺處。"
+      "en": "Scratching from the itch is what breaks open the papules and vesicles, producing the weeping and crusting, while the scaling reflects the underlying dry, inflamed skin. Flexural creases (elbows, knees) are classic sites partly because skin there stays warm and in near-constant friction, which aggravates the irritation.",
+      "zh": "搔癢引發的抓搔會弄破丘疹與水泡，造成滲液與結痂；脫屑則反映皮膚本身乾燥發炎的狀態。肘膝彎等皮膚皺摺處是好發部位，部分原因是這些部位溫度較高、經常摩擦，容易加重刺激。"
      }
     },
     {
@@ -114,8 +114,8 @@
      "en": "Contagious skin infection by group A strep and Staphylococcus aureus; more common in hot, humid months, often at insect bites or damaged skin.",
      "zh": "由 A 群鏈球菌與金黃色葡萄球菌引起的傳染性皮膚感染；炎熱潮濕季節多見，常發生於蚊蟲叮咬或受損皮膚。",
      "why": {
-      "en": "Impetigo needs a break in the skin barrier to take hold — an insect bite or an existing rash like eczema is a typical entry point, and warm, humid weather favors bacterial growth.",
-      "zh": "膿痂疹需要皮膚屏障有破損才能入侵——蟲咬傷口或原本的皮疹（如濕疹）就是常見的入口，溫暖潮濕的天氣則有利細菌生長。"
+      "en": "Impetigo often enters through a break in the skin barrier — an insect bite or an existing rash like eczema is a typical entry point — but it can also arise as a primary infection on otherwise intact skin, especially with poor hygiene; warm, humid weather favors the bacterial growth either way.",
+      "zh": "膿痂疹常經皮膚屏障的破損處入侵——蟲咬傷口或原本的皮疹（如濕疹）即為常見入口——但也可能在皮膚完整的情況下以原發性感染出現，尤其衛生不佳時；無論哪種情況，溫暖潮濕的天氣都有利細菌生長。"
      }
     },
     {
@@ -142,8 +142,8 @@
      "en": "Separate towels, linens, utensils; hot-water wash of linens; bleach the tub; short nails; careful handwashing.",
      "zh": "毛巾、床單、餐具分開；寢具以熱水清洗；浴缸以漂白水清潔；指甲剪短；勤洗手。",
      "why": {
-      "en": "The infectious fluid can transfer through shared fabric and surfaces just as easily as through skin contact, so these items need the same precautions as the child.",
-      "zh": "具傳染性的滲液一樣可能透過共用的布料與物品表面傳播，所以這些物品也需要和病童本身一樣小心處理。"
+      "en": "The infectious lesion fluid can transfer through shared towels, linens, and surfaces, not just direct skin contact, so these items need their own precautions rather than relying on the child's hygiene alone.",
+      "zh": "具傳染性的病灶滲液也可能透過共用的毛巾、寢具與物品表面傳播，不僅限於直接皮膚接觸，因此這些物品本身也需要個別防護措施，而非僅靠病童的個人衛生。"
      }
     }
    ],
@@ -159,11 +159,7 @@
    "points": [
     {
      "en": "Lice infest hair/scalp, mostly occipital area and behind ears; nits are glued to the hair shaft near the scalp and do not flake off like dandruff.",
-     "zh": "蝨子寄生頭髮與頭皮，多在枕部與耳後；蟲卵（蝨卵）牢固黏於近頭皮髮幹，不像頭皮屑易掉落。",
-     "why": {
-      "en": "Nits are cemented firmly to the hair shaft close to the scalp — that firm attachment is exactly what distinguishes them from dandruff or lint, which simply brushes away.",
-      "zh": "蝨卵牢牢黏附在靠近頭皮的髮幹上——這種緊密附著正是和頭皮屑或棉絮不同之處，後者輕易就能撥掉。"
-     }
+     "zh": "蝨子寄生頭髮與頭皮，多在枕部與耳後；蟲卵（蝨卵）牢固黏於近頭皮髮幹，不像頭皮屑易掉落。"
     },
     {
      "en": "Spread by direct/indirect contact (brushes, hats, towels, bedding); lice live about 48 hours off the host; nits hatch in 7-10 days.",
@@ -241,8 +237,8 @@
      "en": "Change and hot-wash linens daily for at least 1 week; seal nonwashables in bags at least 4 days.",
      "zh": "每日更換並熱水清洗寢具至少 1 週；不可洗物品密封至少 4 天。",
      "why": {
-      "en": "Mites can't survive long once off the skin, so these laundering and bagging times just need to outlast that short survival window on fabric.",
-      "zh": "疥蟎離開皮膚後存活時間不長，因此清洗與封存衣物寢具的時間只需超過牠們在布料上能存活的這段時間即可。"
+      "en": "Mites shed onto bedding or clothing die out quickly once off the skin, so this week of daily laundering is less about decontaminating the fabric itself and more a precaution against reinfestation while the skin lesions and itch are still resolving.",
+      "zh": "一旦脫離皮膚，疥蟎很快就會死亡，因此這一週每日清洗寢具衣物的重點並非長期消毒布料本身，而是在皮膚病灶與搔癢尚未完全緩解期間，預防再次感染的一項預防措施。"
      }
     }
    ],
