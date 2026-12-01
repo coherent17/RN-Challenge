@@ -349,8 +349,8 @@
      "en": "Pyramid points: no antacids with meds; do not crush enteric-coated/sustained-release; never change doses or stop meds abruptly; avoid OTC/herbals unless approved; avoid alcohol; do not give unclear or abnormal orders.",
      "zh": "重點：服藥時不併用制酸劑；腸溶/緩釋劑不可壓碎；不可自行調整或突然停藥；非經核准避免 OTC/草藥；避免酒精；醫囑不清或劑量異常不給藥。",
      "why": {
-      "en": "Each rule guards against a specific harm: antacids and some foods interfere with absorption, crushing an enteric-coated or sustained-release form can dump the full dose at once and cause toxicity, stopping or changing a dose abruptly can trigger rebound effects or loss of control, and unapproved OTC or herbal products plus alcohol can interact unpredictably with the prescribed medication.",
-      "zh": "每項原則都是為了防範特定傷害：制酸劑等會影響藥物吸收，壓碎腸溶或緩釋劑型可能讓全部劑量一次釋出而導致中毒，突然停藥或改變劑量可能引發反彈效應或病情失控，未經核准的 OTC、草藥與酒精則可能與處方藥物產生無法預期的交互作用。"
+      "en": "Each rule guards against a specific harm: antacids can interfere with the absorption of other medications, crushing a sustained-release tablet releases the full dose at once and risks toxicity (while crushing an enteric-coated tablet instead exposes the drug directly to stomach acid, which can destroy the drug or irritate the stomach), stopping or changing a dose abruptly can trigger rebound effects or loss of control, and unapproved OTC or herbal products plus alcohol can interact unpredictably with the prescribed medication.",
+      "zh": "每項原則都是為了防範特定傷害：制酸劑可能影響其他藥物的吸收，壓碎緩釋劑型會讓全部劑量一次釋出而有中毒風險（壓碎腸溶劑型則是讓藥物直接暴露於胃酸，可能被破壞或刺激胃黏膜），突然停藥或改變劑量可能引發反彈效應或病情失控，未經核准的 OTC、草藥與酒精則可能與處方藥物產生無法預期的交互作用。"
      }
     }
    ],

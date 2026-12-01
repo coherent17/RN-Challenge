@@ -31,8 +31,8 @@
      "en": "They parallel the nursing process: assessment, analysis, planning, implementation, evaluation.",
      "zh": "這些技能對應護理過程：評估、分析、計畫、執行、評值。",
      "why": {
-      "en": "NCSBN built the NCJMM on the same logic as the nursing process that nursing students already learn, so the skills map onto a familiar structure instead of requiring an entirely new way of thinking about client care.",
-      "zh": "NCSBN 以護生早已熟悉的護理過程為基礎設計 NCJMM，讓這些技能對應到既有的熟悉架構，而不需要用全新的思考方式來照護病人。"
+      "en": "Each NCJMM skill maps onto a step of the familiar nursing process (recognize cues to assessment, analyze cues and prioritize hypotheses to analysis, generate solutions to planning, take action to implementation, evaluate outcomes to evaluation), so nursing students can use a framework they already know instead of learning an entirely new one.",
+      "zh": "NCJMM 的每項技能都對應護理過程中的一個步驟（辨識線索對應評估、分析線索與排定假設優先順序對應分析、產生解決方案對應計畫、採取行動對應執行、評值結果對應評值），護生可運用原本就熟悉的架構，不需學習全新的架構。"
      }
     },
     {
@@ -150,8 +150,8 @@
      "en": "Traditional types are scored 0 or 1 (dichotomous, no partial credit).",
      "zh": "傳統題型計分為 0 或 1（無部分給分）。",
      "why": {
-      "en": "Traditional items have one single fixed correct answer, so there's no partial-credit scheme needed — unlike multi-part NGN items, where partial credit can reflect partially sound clinical reasoning.",
-      "zh": "傳統題型只有一個固定的正確答案，因此不需要部分給分機制；相對地，多部分組成的 NGN 題型則可用部分給分反映部分正確的臨床推理。"
+      "en": "Traditional items require an exact match to the full correct response — whether that's a single correct choice or every correct option in a multi-answer item like SATA — so there's no partial-credit scheme; multi-part NGN items, by contrast, can award partial credit for partially sound clinical reasoning.",
+      "zh": "傳統題型要求答案與完整正確答案完全相符——無論是單一選擇，還是如 SATA 等多選題中的每一個正確選項——因此不設部分給分機制；相對地，多部分組成的 NGN 題型則可針對部分正確的臨床推理給予部分給分。"
      }
     },
     {
