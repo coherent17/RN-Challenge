@@ -17,19 +17,23 @@
    "points": [
     {
      "en": "Malignant overproduction of immature WBCs (blasts) in bone marrow causing anemia, neutropenia (infection) and thrombocytopenia (bleeding). ALL is the most common childhood cancer.",
-     "zh": "骨髓中未成熟白血球（blast）惡性增生，造成貧血、嗜中性球低下（感染）與血小板低下（出血）。ALL 為兒童最常見癌症。"
+     "zh": "骨髓中未成熟白血球（blast）惡性增生，造成貧血、嗜中性球低下（感染）與血小板低下（出血）。ALL 為兒童最常見癌症。",
+     "why": {"en": "Because blasts are non-functional immature cells that crowd out and suppress normal marrow production of red cells, mature white cells, and platelets, this one process in the marrow explains all three abnormalities at once.", "zh": "因為未成熟的 blast 細胞不具功能，卻在骨髓中增生並抑制紅血球、成熟白血球與血小板的正常生成，因此同一個骨髓病變過程便能同時解釋貧血、感染與出血三種問題。"}
     },
     {
      "en": "Chemotherapy phases: induction (remission), intensification/consolidation, CNS prophylaxis, maintenance.",
-     "zh": "化療階段：誘導（緩解）、強化/鞏固、中樞神經預防、維持。"
+     "zh": "化療階段：誘導（緩解）、強化/鞏固、中樞神經預防、維持。",
+     "why": {"en": "CNS prophylaxis is a separate phase because the blood-brain barrier limits how well systemic chemotherapy reaches the central nervous system, letting leukemic cells hide there unless CNS-directed treatment is added.", "zh": "中樞神經預防是獨立的療程階段，因為血腦屏障會限制全身性化療藥物進入中樞神經系統，若不額外給予針對中樞神經的治療，白血病細胞便可能藏身其中。"}
     },
     {
      "en": "Signs: fever, pallor, fatigue, anorexia, petechiae, bone/joint pain, pathological fractures, hepatosplenomegaly, lymphadenopathy.",
-     "zh": "徵象：發燒、蒼白、疲倦、厭食、瘀點、骨關節痛、病理性骨折、肝脾腫大、淋巴結腫大。"
+     "zh": "徵象：發燒、蒼白、疲倦、厭食、瘀點、骨關節痛、病理性骨折、肝脾腫大、淋巴結腫大。",
+     "why": {"en": "Bone and joint pain and pathological fractures occur because leukemic blasts expand within and weaken the marrow cavity of the bone itself; hepatosplenomegaly and lymphadenopathy occur because the same malignant cells infiltrate and enlarge those organs.", "zh": "骨關節痛與病理性骨折是因為白血病 blast 細胞在骨髓腔內增生，使骨骼本身變脆弱；肝脾腫大與淋巴結腫大則是因為同樣的惡性細胞浸潤並使這些器官腫大。"}
     },
     {
      "en": "WBC may be low, normal or high; Hgb/Hct and platelets decreased.",
-     "zh": "白血球可低、正常或高；Hgb/Hct 與血小板下降。"
+     "zh": "白血球可低、正常或高；Hgb/Hct 與血小板下降。",
+     "why": {"en": "Total WBC count can be misleading because it reflects the mix of immature, non-functional blasts versus remaining mature white cells, plus any current infection, rather than how much true infection-fighting capacity the child has.", "zh": "白血球總數可能造成誤導，因為它反映的是未成熟、無功能的 blast 細胞與剩餘成熟白血球的比例，再加上當下是否合併感染，而不是孩童真正對抗感染的能力。"}
     },
     {
      "en": "Bone marrow biopsy with blasts confirms; lumbar puncture detects CNS disease (signs of increased ICP, cranial nerve VII).",
@@ -48,23 +52,28 @@
    "points": [
     {
      "en": "Infection: protective isolation, private room (HEPA), strict asepsis, masks, no raw fruits/vegetables, no fresh flowers or standing water, daily antimicrobial bath, frequent oral care.",
-     "zh": "感染防護：保護性隔離、單人房（HEPA）、嚴格無菌技術、戴口罩、不吃生鮮蔬果、禁鮮花與積水、每日抗菌洗澡、常口腔護理。"
+     "zh": "感染防護：保護性隔離、單人房（HEPA）、嚴格無菌技術、戴口罩、不吃生鮮蔬果、禁鮮花與積水、每日抗菌洗澡、常口腔護理。",
+     "why": {"en": "Raw produce, fresh flowers, and standing water are restricted because they harbor molds and organisms such as Aspergillus and Pseudomonas that a neutropenic child lacks enough neutrophils to fight off.", "zh": "生鮮蔬果、鮮花與積水之所以受限，是因為它們容易藏有麴菌與綠膿桿菌等黴菌與微生物，而嗜中性球低下的孩童缺乏足夠的嗜中性球來對抗這些病原。"}
     },
     {
      "en": "Avoid injections, rectal temperatures, catheterization; give G-CSF; no live-virus vaccines or varicella vaccine; inactivated polio ok.",
-     "zh": "避免注射、肛溫、導尿；給予 G-CSF；不可打活性病毒疫苗與水痘疫苗；可打不活化小兒麻痺疫苗。"
+     "zh": "避免注射、肛溫、導尿；給予 G-CSF；不可打活性病毒疫苗與水痘疫苗；可打不活化小兒麻痺疫苗。",
+     "why": {"en": "Invasive procedures are avoided because any break in skin or mucosa is a portal for infection in a neutropenic child; G-CSF works by stimulating the marrow to produce more neutrophils; and live-virus vaccines are withheld because the attenuated virus can still replicate and cause serious infection when the immune system cannot contain it, unlike the inactivated polio vaccine.", "zh": "侵入性處置應盡量避免，因為皮膚或黏膜上的任何破損都是嗜中性球低下孩童的感染入口；G-CSF 的作用是刺激骨髓製造更多嗜中性球；活性病毒疫苗則因減毒病毒在免疫系統無法抑制時仍可能複製並引發嚴重感染而不可施打，不活化小兒麻痺疫苗則沒有這個風險。"}
     },
     {
      "en": "Neutropenic fever: obtain cultures and CBC with differential, then start antibiotics.",
-     "zh": "嗜中性球低下發燒：先採檢體培養與 CBC 分類，再給抗生素。"
+     "zh": "嗜中性球低下發燒：先採檢體培養與 CBC 分類，再給抗生素。",
+     "why": {"en": "Cultures are drawn before antibiotics are started so the organism can still be identified, and acting on fever at all matters because a neutropenic child may lack enough white cells to mount the usual signs of infection, making fever the main warning sign.", "zh": "採集培養必須在給抗生素之前完成，否則抗生素會影響病原菌的辨識；而之所以重視發燒，是因為嗜中性球低下的孩童可能沒有足夠白血球表現出一般的感染徵象，發燒往往是唯一的警示訊號。"}
     },
     {
      "en": "Bleeding: platelet transfusion for active bleeding unresponsive to local care; soft toothbrush, no floss, no NSAIDs/aspirin, no rectal meds, firm pressure 10 minutes after needlestick, measure abdominal girth.",
-     "zh": "出血防護：活動性出血且局部處理無效才輸血小板；軟毛牙刷、不用牙線、禁 NSAID/阿斯匹靈、禁肛門給藥、針刺後加壓至少 10 分鐘、量腹圍。"
+     "zh": "出血防護：活動性出血且局部處理無效才輸血小板；軟毛牙刷、不用牙線、禁 NSAID/阿斯匹靈、禁肛門給藥、針刺後加壓至少 10 分鐘、量腹圍。",
+     "why": {"en": "NSAIDs and aspirin are avoided because they further impair platelet function on top of the low platelet count, compounding the bleeding risk rather than just reflecting it.", "zh": "NSAID 與阿斯匹靈之所以要避免，是因為它們會在血小板數量已偏低的情況下進一步抑制血小板功能，使出血風險加成，而不只是反映原本的風險。"}
     },
     {
      "en": "Chemo: watch nadir, nausea/vomiting (antiemetics before, during, after), constipation (stool softeners), mucositis, hemorrhagic cystitis, peripheral neuropathy; hair regrows in 3-6 months.",
-     "zh": "化療：留意最低點（nadir）、噁心嘔吐（化療前中後給止吐藥）、便祕（軟便劑）、黏膜炎、出血性膀胱炎、周邊神經病變；毛髮 3–6 個月再生。"
+     "zh": "化療：留意最低點（nadir）、噁心嘔吐（化療前中後給止吐藥）、便祕（軟便劑）、黏膜炎、出血性膀胱炎、周邊神經病變；毛髮 3–6 個月再生。",
+     "why": {"en": "The nadir matters because bone marrow suppression from chemotherapy is delayed, so infection and bleeding risk actually peak days after the drugs were given, not during the infusion itself.", "zh": "最低點（nadir）之所以重要，是因為化療造成的骨髓抑制有延遲效應，感染與出血的風險其實是在用藥後數天才達到高峰，而不是在輸注當下。"}
     },
     {
      "en": "Small, soft, non-irritating meals; cluster care to conserve energy.",
@@ -85,19 +94,23 @@
    "points": [
     {
      "en": "Infant ICP signs: bulging fontanel, split sutures, Macewen sign, high-pitched cry, setting-sun eyes; older child: headache, forceful vomiting, diplopia, seizures.",
-     "zh": "嬰兒顱內壓徵象：囪門膨出、縫線分離、Macewen 徵象、高頻哭聲、落日眼；較大兒童：頭痛、噴射嘔吐、複視、癲癇。"
+     "zh": "嬰兒顱內壓徵象：囪門膨出、縫線分離、Macewen 徵象、高頻哭聲、落日眼；較大兒童：頭痛、噴射嘔吐、複視、癲癇。",
+     "why": {"en": "Infants show different signs because their open fontanels and unfused sutures let the skull expand to compensate for rising pressure, delaying classic symptoms like headache until after the sutures close in early childhood.", "zh": "嬰兒出現不同徵象的原因是囪門與未閉合的顱縫可讓顱骨擴張以代償顱內壓上升，因此像頭痛這類典型症狀要等到顱縫閉合後的幼兒期才會明顯出現。"}
     },
     {
      "en": "Late ICP signs: bradycardia, pupil changes, posturing, Cheyne-Stokes, papilledema, coma.",
-     "zh": "顱內壓晚期徵象：心搏過緩、瞳孔改變、去大腦/去皮質姿勢、Cheyne-Stokes 呼吸、視乳突水腫、昏迷。"
+     "zh": "顱內壓晚期徵象：心搏過緩、瞳孔改變、去大腦/去皮質姿勢、Cheyne-Stokes 呼吸、視乳突水腫、昏迷。",
+     "why": {"en": "These are late, ominous signs because they reflect the brainstem finally being compressed as rising pressure overwhelms the brain's compensatory limits, rather than the brain tissue itself just being irritated.", "zh": "這些屬於晚期、危險的徵象，是因為顱內壓上升已超出腦部代償極限，進而壓迫腦幹，而不只是腦組織受到刺激而已。"}
     },
     {
      "en": "Hodgkin: lymph node malignancy with Reed-Sternberg cells; peak mid-adolescence; excellent prognosis.",
-     "zh": "何杰金氏病：淋巴結惡性腫瘤，可見 Reed-Sternberg 細胞；高峰在青春中期；預後佳。"
+     "zh": "何杰金氏病：淋巴結惡性腫瘤，可見 Reed-Sternberg 細胞；高峰在青春中期；預後佳。",
+     "why": {"en": "Prognosis is excellent in part because Hodgkin disease characteristically spreads in an orderly, predictable way from one lymph node region to the next, which makes staging accurate and allows treatment to be matched closely to how far disease has spread.", "zh": "何杰金氏病預後良好，部分原因是它的擴散方式具有規律性，會依序從一個淋巴結區域蔓延到鄰近區域，使分期較為準確，治療也能依擴散程度精準調整。"}
     },
     {
      "en": "Painless firm movable cervical/supraclavicular nodes, nonproductive cough, fever, night sweats, weight loss, pruritus; biopsy confirms.",
-     "zh": "無痛、硬、可移動的頸部/鎖骨上淋巴結、乾咳、發燒、盜汗、體重減輕、搔癢；切片確診。"
+     "zh": "無痛、硬、可移動的頸部/鎖骨上淋巴結、乾咳、發燒、盜汗、體重減輕、搔癢；切片確診。",
+     "why": {"en": "The nodes are painless because slow malignant enlargement, unlike infection, does not trigger the acute inflammation that stretches and irritates the node capsule; the cough is nonproductive because it comes from mediastinal nodes pressing on the airway, not from airway secretions.", "zh": "淋巴結無痛是因為惡性腫大的過程緩慢，不像感染那樣引發急性發炎而牽拉刺激結節包膜；乾咳則是因為縱膈腔淋巴結腫大壓迫呼吸道所致，而非呼吸道分泌物增加。"}
     },
     {
      "en": "Treat with chemo +/- radiation; Table 32.1 lists radiation effects (anorexia, mucositis, alopecia, skin desquamation, cystitis, myelosuppression).",
@@ -119,23 +132,28 @@
    "points": [
     {
      "en": "Wilms: most common childhood kidney/intra-abdominal tumor, peak age 3; firm, nontender, one-sided flank mass, hematuria, hypertension (renin), anemia, fever.",
-     "zh": "威爾姆氏瘤：兒童最常見腎臟/腹內腫瘤，高峰 3 歲；單側側腹硬、無痛腫塊、血尿、高血壓（腎素）、貧血、發燒。"
+     "zh": "威爾姆氏瘤：兒童最常見腎臟/腹內腫瘤，高峰 3 歲；單側側腹硬、無痛腫塊、血尿、高血壓（腎素）、貧血、發燒。",
+     "why": {"en": "Hypertension occurs because the tumor itself secretes excess renin, which drives the renin-angiotensin-aldosterone system to raise blood pressure, independent of any kidney damage.", "zh": "高血壓是因為腫瘤本身會分泌過量腎素，進而啟動腎素-血管收縮素-醛固酮系統使血壓上升，與腎臟本身是否受損無關。"}
     },
     {
      "en": "Do NOT palpate the abdomen (risk of tumor rupture and spread); post sign; measure girth daily; handle gently. Treatment: nephrectomy plus chemo +/- radiation.",
-     "zh": "勿觸診腹部（腫瘤破裂擴散風險）；床邊放警示牌；每日量腹圍；輕柔搬動。治療：腎切除加化療 ± 放療。"
+     "zh": "勿觸診腹部（腫瘤破裂擴散風險）；床邊放警示牌；每日量腹圍；輕柔搬動。治療：腎切除加化療 ± 放療。",
+     "why": {"en": "Palpation is avoided because Wilms tumor is normally encapsulated; manipulating it can rupture that capsule and seed cancer cells into the peritoneal cavity, lymphatics, and bloodstream, upstaging the disease.", "zh": "之所以避免觸診，是因為威爾姆氏瘤通常有完整包膜，若加以搓揉擠壓可能使包膜破裂，讓癌細胞散佈到腹腔、淋巴系統與血液中，使疾病分期惡化。"}
     },
     {
      "en": "Post-op Wilms: monitor BP, temperature, hemorrhage, infection, I&O, bowel sounds/obstruction.",
-     "zh": "威爾姆氏瘤術後：監測血壓、體溫、出血、感染、輸出入量、腸音/腸阻塞。"
+     "zh": "威爾姆氏瘤術後：監測血壓、體溫、出血、感染、輸出入量、腸音/腸阻塞。",
+     "why": {"en": "Bowel sounds and signs of obstruction are watched closely because the nephrectomy site sits close to the bowel, and surgical manipulation in that area can trigger postoperative ileus.", "zh": "密切觀察腸音與腸阻塞徵象，是因為腎切除部位靠近腸道，手術中的操作可能引發術後腸阻塞（麻痺性腸梗阻）。"}
     },
     {
      "en": "Neuroblastoma: neural crest tumor of adrenal medulla/sympathetic chain; diagnosed late with metastasis; urine VMA, HVA, dopamine, norepinephrine elevated.",
-     "zh": "神經母細胞瘤：源自腎上腺髓質/交感神經鏈的神經嵴腫瘤；多診斷時已轉移；尿 VMA、HVA、多巴胺、正腎上腺素升高。"
+     "zh": "神經母細胞瘤：源自腎上腺髓質/交感神經鏈的神經嵴腫瘤；多診斷時已轉移；尿 VMA、HVA、多巴胺、正腎上腺素升高。",
+     "why": {"en": "These urine metabolites are elevated because neuroblastoma arises from neural crest cells that normally produce catecholamines, so the tumor itself secretes excess catecholamines that are broken down into VMA and HVA and excreted in urine.", "zh": "這些尿液代謝產物升高，是因為神經母細胞瘤源自原本就會製造兒茶酚胺的神經嵴細胞，腫瘤本身會分泌過量兒茶酚胺，分解後產生 VMA 與 HVA 並隨尿液排出。"}
     },
     {
      "en": "Firm irregular abdominal mass crossing midline, bone pain, periorbital ecchymosis/exophthalmos, cord compression paralysis; younger age gives better survival.",
-     "zh": "堅硬不規則腹部腫塊且越過中線、骨痛、眼眶周圍瘀斑/突眼、脊髓壓迫麻痺；診斷年齡越小存活越好。"
+     "zh": "堅硬不規則腹部腫塊且越過中線、骨痛、眼眶周圍瘀斑/突眼、脊髓壓迫麻痺；診斷年齡越小存活越好。",
+     "why": {"en": "The mass crosses the midline because neuroblastoma arises from the retroperitoneal sympathetic chain or adrenal gland near the body's midline, unlike Wilms tumor, which stays confined within one encapsulated kidney; periorbital ecchymosis and exophthalmos occur when the tumor metastasizes and invades the soft tissue behind the eye.", "zh": "腫瘤會越過中線，是因為神經母細胞瘤源自接近身體中線的腹膜後交感神經鏈或腎上腺，不像威爾姆氏瘤侷限在單側有包膜的腎臟內；眼眶周圍瘀斑與突眼則是腫瘤轉移並侵犯眼球後方軟組織所致。"}
     }
    ],
    "pdf_pages": [
@@ -152,15 +170,18 @@
    "points": [
     {
      "en": "Most common bone cancer in children, peak age 13-16, metaphysis of long bones, often femur.",
-     "zh": "兒童最常見骨癌，高峰 13–16 歲，長骨幹骺端，多在股骨。"
+     "zh": "兒童最常見骨癌，高峰 13–16 歲，長骨幹骺端，多在股骨。",
+     "why": {"en": "The tumor favors the metaphysis of long bones during the early-to-mid teens because that is the site and age of the most active bone growth, and rapidly dividing growth-plate cells are more vulnerable to malignant transformation.", "zh": "腫瘤好發於長骨幹骺端，且常見於青春期早中期，是因為該部位與年齡正是骨骼生長最活躍的時期，快速分裂的生長板細胞更容易發生惡性轉化。"}
     },
     {
      "en": "Localized pain (often relieved by flexion), mass, limp, limited ROM, pathological fracture; early mistaken for growing pains.",
-     "zh": "局部疼痛（屈曲時緩解）、腫塊、跛行、活動受限、病理性骨折；早期常誤為生長痛。"
+     "zh": "局部疼痛（屈曲時緩解）、腫塊、跛行、活動受限、病理性骨折；早期常誤為生長痛。",
+     "why": {"en": "Early symptoms are mistaken for growing pains because the pain is initially intermittent and vague and occurs at the same age and in the same limbs where benign growth-related pain is common, which delays recognition.", "zh": "早期症狀常被誤認為生長痛，是因為疼痛初期時有時無、性質模糊，又發生在與良性生長痛相同的年齡與肢體部位，因此延誤了診斷。"}
     },
     {
      "en": "Treatment: chemo plus limb-salvage surgery or amputation; prosthesis fitting; teach phantom limb pain (tingling, itching, pain).",
-     "zh": "治療：化療加保肢手術或截肢；義肢配置；教導幻肢痛（刺麻、癢、痛）。"
+     "zh": "治療：化療加保肢手術或截肢；義肢配置；教導幻肢痛（刺麻、癢、痛）。",
+     "why": {"en": "Phantom limb pain happens because severed peripheral nerves and the brain's body-map continue sending and interpreting signals from the amputated limb, so the sensation is a nervous-system phenomenon rather than anything happening in tissue that is no longer there.", "zh": "幻肢痛的發生，是因為被截斷的周邊神經與大腦中原本代表該肢體的身體地圖仍持續傳送與解讀訊號，因此這種感覺是神經系統的現象，而非來自已不存在的組織。"}
     },
     {
      "en": "Support body image; communicate honestly.",
@@ -179,11 +200,13 @@
    "points": [
     {
      "en": "Infratentorial (posterior, cerebellum/brainstem) tumors are most common in children; supratentorial in cerebrum; MRI is the main diagnostic.",
-     "zh": "幕下（後方，小腦/腦幹）腫瘤在兒童最常見；幕上位於大腦；MRI 為主要診斷。"
+     "zh": "幕下（後方，小腦/腦幹）腫瘤在兒童最常見；幕上位於大腦；MRI 為主要診斷。",
+     "why": {"en": "Infratentorial tumors cause ICP symptoms especially often because the posterior fossa is a tight space where a growing mass can obstruct CSF flow through the fourth ventricle, producing obstructive hydrocephalus.", "zh": "幕下腫瘤特別容易造成顱內壓症狀，是因為後顱窩空間狹小，腫瘤增大時會阻塞第四腦室的腦脊髓液流動，造成阻塞性水腦。"}
     },
     {
      "en": "Signs: morning headache improving through the day, vomiting unrelated to feeding, ataxia, seizures, behavior change, diplopia, facial weakness.",
-     "zh": "徵象：晨起頭痛白天緩解、與進食無關的嘔吐、共濟失調、癲癇、行為改變、複視、顏面無力。"
+     "zh": "徵象：晨起頭痛白天緩解、與進食無關的嘔吐、共濟失調、癲癇、行為改變、複視、顏面無力。",
+     "why": {"en": "Headache is worst on waking because lying flat overnight raises venous pressure and CO2 retention, both of which transiently increase ICP, and it improves once the child is upright and active during the day.", "zh": "頭痛在晨起時最嚴重，是因為整夜平躺會使靜脈壓升高並累積二氧化碳，兩者都會暫時提高顱內壓；白天起身活動後顱內壓隨之下降，頭痛便隨之緩解。"}
     },
     {
      "en": "Preop: neuro checks at least every 4 hours, seizure precautions, nutrition assessment, prepare child for large head dressing.",
@@ -191,15 +214,18 @@
     },
     {
      "en": "Postop: neuro and pupil checks, temperature (cooling blanket), meningitis signs, ICP signs, hemorrhage (check back of dressing), prevent vomiting, quiet environment.",
-     "zh": "術後：神經與瞳孔檢查、體溫（備降溫毯）、腦膜炎徵象、顱內壓徵象、出血（檢查敷料後方）、預防嘔吐、安靜環境。"
+     "zh": "術後：神經與瞳孔檢查、體溫（備降溫毯）、腦膜炎徵象、顱內壓徵象、出血（檢查敷料後方）、預防嘔吐、安靜環境。",
+     "why": {"en": "Fever after a brain tumor resection can be central rather than infectious, because surgery near the hypothalamus or brainstem can disrupt the body's own temperature-regulating center; vomiting is prevented because it raises intrathoracic and intra-abdominal pressure, which transmits to the cranium and can raise ICP or disrupt the fresh incision.", "zh": "腦瘤切除術後發燒可能源自中樞而非感染，因為手術部位靠近下視丘或腦幹，可能干擾身體自身的體溫調節中樞；預防嘔吐則是因為嘔吐會提高胸腔與腹腔內壓，進而傳導至顱內使顱內壓升高，也可能撐裂剛完成的傷口。"}
     },
     {
      "en": "Clear/colorless drainage = CSF (glucose positive on dipstick): report immediately.",
-     "zh": "無色引流液＝腦脊髓液（試紙測葡萄糖陽性）：立即通報。"
+     "zh": "無色引流液＝腦脊髓液（試紙測葡萄糖陽性）：立即通報。",
+     "why": {"en": "A positive glucose on the dipstick is what distinguishes CSF from ordinary wound drainage, because cerebrospinal fluid normally contains glucose while routine serous or mucous drainage does not.", "zh": "試紙測得葡萄糖陽性是區分腦脊髓液與一般傷口滲液的關鍵，因為腦脊髓液本身含有葡萄糖，而一般漿液性或黏液性滲液則沒有。"}
     },
     {
      "en": "Positioning: never Trendelenburg; supratentorial: head elevated; infratentorial: flat or on side; after large tumor removal avoid operative side.",
-     "zh": "擺位：絕不採頭低腳高；幕上手術抬高頭部；幕下手術平躺或側臥；大型腫瘤切除後避免壓術側。"
+     "zh": "擺位：絕不採頭低腳高；幕上手術抬高頭部；幕下手術平躺或側臥；大型腫瘤切除後避免壓術側。",
+     "why": {"en": "Head elevation helps because it promotes venous and CSF drainage from the skull and lowers cerebral blood volume, while Trendelenburg does the opposite and raises both ICP and bleeding risk; the child is kept off the operative side after a large tumor is removed because the brain can shift suddenly into the empty space the tumor left behind.", "zh": "抬高頭部有助於顱內靜脈與腦脊髓液回流、降低腦部血流量；而頭低腳高的姿勢則恰好相反，會提高顱內壓與出血風險。大型腫瘤切除後避免讓孩童壓在術側，是因為腦部可能因切除後留下的空腔而突然移位。"}
     }
    ],
    "pdf_pages": [
