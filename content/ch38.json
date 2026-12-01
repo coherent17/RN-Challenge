@@ -21,11 +21,19 @@
     },
     {
      "en": "Uncircumcised infants have higher UTI risk than circumcised infants.",
-     "zh": "未包皮環切的嬰兒UTI風險較高。"
+     "zh": "未包皮環切的嬰兒UTI風險較高。",
+     "why": {
+      "en": "The inner surface of the foreskin harbors a dense biofilm of periurethral bacteria that sits right at the urethral opening; removing it removes that bacterial reservoir, which is why circumcision measurably lowers ascending UTI risk in infancy.",
+      "zh": "包皮內側聚集大量尿道周邊菌叢，恰好緊鄰尿道口；移除包皮等於移除此菌叢儲存處，因此包皮環切能顯著降低嬰兒期上行性泌尿道感染風險。"
+     }
     },
     {
      "en": "Teach front-to-back wiping; asymptomatic bacteriuria can occur, so screen and treat when infection is suspected.",
-     "zh": "教導由前往後擦拭；可能有無症狀菌尿，懷疑感染時須篩檢並治療。"
+     "zh": "教導由前往後擦拭；可能有無症狀菌尿，懷疑感染時須篩檢並治療。",
+     "why": {
+      "en": "In girls the urethral meatus sits very close to the anus, so wiping back-to-front can drag gut flora like E. coli directly across the opening; front-to-back wiping keeps that fecal-to-urethral route from being used.",
+      "zh": "女童尿道口與肛門距離很近，由後往前擦拭會把大腸桿菌等腸道菌叢直接帶過尿道口；由前往後擦拭則能避免這條糞便至尿道的傳播路徑。"
+     }
     }
    ],
    "pdf_pages": [
@@ -40,23 +48,43 @@
    "points": [
     {
      "en": "Immune (antigen-antibody) inflammatory injury of glomeruli, typically after group A beta-hemolytic strep: pharyngitis 1-2 weeks before, or skin infection 3-6 weeks before.",
-     "zh": "腎絲球之免疫（抗原抗體）發炎損傷，多見於A群乙型溶血性鏈球菌感染後：咽炎後1-2週，或皮膚感染後3-6週。"
+     "zh": "腎絲球之免疫（抗原抗體）發炎損傷，多見於A群乙型溶血性鏈球菌感染後：咽炎後1-2週，或皮膚感染後3-6週。",
+     "why": {
+      "en": "The strep doesn't infect the kidney directly — it takes time for the body to raise antibodies against the streptococcal antigen, and those antigen-antibody complexes then lodge in the glomerular basement membrane and trigger complement-driven inflammation there, which is why symptoms lag the throat or skin infection by weeks rather than appearing immediately.",
+      "zh": "鏈球菌並非直接感染腎臟——身體需要時間對鏈球菌抗原產生抗體，這些抗原抗體複合物隨後沉積在腎絲球基底膜，引發補體介導的發炎反應，因此症狀會在咽喉或皮膚感染後延遲數週才出現，而非立即發生。"
+     }
     },
     {
      "en": "Findings: periorbital/facial edema worse in the morning, decreased urine, cola-colored urine (hematuria), hypertension, proteinuria, elevated BUN/creatinine, elevated ASO titer.",
-     "zh": "表現：晨間較明顯的眼周/臉部水腫、尿量減少、可樂色尿（血尿）、高血壓、蛋白尿、BUN/肌酸酐上升、ASO升高。"
+     "zh": "表現：晨間較明顯的眼周/臉部水腫、尿量減少、可樂色尿（血尿）、高血壓、蛋白尿、BUN/肌酸酐上升、ASO升高。",
+     "why": {
+      "en": "Periorbital tissue is loose and low-pressure, so fluid that redistributed there during overnight recumbency hasn't yet been reabsorbed or shifted downward by gravity once the child gets up — which is why the puffiness is worst on waking and eases through the day. The cola color comes from red cells and their breakdown products leaking through glomerular capillaries damaged by the inflammation.",
+      "zh": "眼周組織鬆弛、壓力低，夜間平躺時液體容易堆積在此處，起床後尚未被重新吸收或因重力往下移，因此水腫在清晨最明顯，白天會逐漸減輕。可樂色尿則是因發炎受損的腎絲球毛細血管讓紅血球及其分解產物滲漏所致。"
+     }
     },
     {
      "en": "Complications: kidney failure, hypertensive encephalopathy, pulmonary edema, heart failure, seizures.",
-     "zh": "併發症：腎衰竭、高血壓腦病變、肺水腫、心衰竭、癲癇。"
+     "zh": "併發症：腎衰竭、高血壓腦病變、肺水腫、心衰竭、癲癇。",
+     "why": {
+      "en": "All of these trace back to one problem: the inflamed glomeruli can't filter normally, so sodium and water are retained and intravascular volume rises. That volume overload raises blood pressure high enough to injure the brain (encephalopathy, seizures) and overwhelms the heart and lungs (heart failure, pulmonary edema), rather than each complication having a separate cause.",
+      "zh": "這些併發症其實源於同一個問題：發炎的腎絲球無法正常過濾，造成鈉與水滯留、血管內容積上升。這股容積過多會使血壓升高到足以傷害腦部（腦病變、癲癇），並使心臟與肺臟負荷不了（心衰竭、肺水腫），而非每種併發症各有獨立原因。"
+     }
     },
     {
      "en": "Care: VS, I&O, urine characteristics, daily weight (same time, scale, clothing), limited activity, sodium (and potassium if oliguric) restriction, diuretics, antihypertensives, antibiotics for persistent strep, seizure precautions.",
-     "zh": "照護：生命徵象、I&O、尿液性狀、每日體重（同時間、同磅秤、同衣著）、限制活動、限鈉（少尿時限鉀）、利尿劑、降壓藥、持續鏈球菌感染給抗生素、癲癇防護。"
+     "zh": "照護：生命徵象、I&O、尿液性狀、每日體重（同時間、同磅秤、同衣著）、限制活動、限鈉（少尿時限鉀）、利尿劑、降壓藥、持續鏈球菌感染給抗生素、癲癇防護。",
+     "why": {
+      "en": "Because the damaged glomeruli can't excrete sodium or potassium normally, letting the child eat a regular diet would keep adding what the kidneys can no longer clear — restricting intake, rather than relying on the kidneys, is what keeps levels safe until glomerular function recovers.",
+      "zh": "由於受損的腎絲球無法正常排出鈉與鉀，若照常飲食等同持續攝入腎臟已無法清除的物質；在腎絲球功能恢復前，靠限制攝取而非依賴腎臟排除，才能維持電解質安全。"
+     }
     },
     {
      "en": "Daily weight is the most useful measure of fluid balance; teach parents to treat sore throat, URI and skin infections promptly.",
-     "zh": "每日體重是評估體液平衡最有用的方法；教導家長及早處理喉嚨痛、上呼吸道與皮膚感染。"
+     "zh": "每日體重是評估體液平衡最有用的方法；教導家長及早處理喉嚨痛、上呼吸道與皮膚感染。",
+     "why": {
+      "en": "Prompt treatment of strep throat and skin infections lowers the bacterial antigen load the immune system has to respond to, which is thought to reduce the chance that antigen-antibody complexes form in large enough amounts to trigger another round of glomerular injury.",
+      "zh": "及早治療鏈球菌咽喉炎與皮膚感染可降低免疫系統須應對的細菌抗原量，一般認為這有助於減少抗原抗體複合物大量形成、再度引發腎絲球損傷的機會。"
+     }
     }
    ],
    "pdf_pages": [
@@ -72,19 +100,35 @@
    "points": [
     {
      "en": "Classic tetrad: massive proteinuria, hypoalbuminemia, hyperlipidemia, edema.",
-     "zh": "典型四聯：大量蛋白尿、低白蛋白血症、高血脂、水腫。"
+     "zh": "典型四聯：大量蛋白尿、低白蛋白血症、高血脂、水腫。",
+     "why": {
+      "en": "These four findings form one causal chain: glomerular damage lets protein leak into the urine (proteinuria); the resulting protein loss lowers plasma albumin (hypoalbuminemia), which drops the oncotic pressure holding fluid in the vessels, so fluid shifts into tissue (edema); the liver, sensing low oncotic pressure, ramps up lipoprotein synthesis to compensate, which is what drives the hyperlipidemia.",
+      "zh": "這四項表現其實是同一條因果鏈：腎絲球受損使蛋白質漏入尿中（蛋白尿）；蛋白質流失使血漿白蛋白下降（低白蛋白血症），降低了將液體留在血管內的膠體滲透壓，使液體轉移至組織間隙（水腫）；肝臟偵測到膠體滲透壓降低，便代償性增加脂蛋白合成，這正是造成高血脂的原因。"
+     }
     },
     {
      "en": "Findings: weight gain, periorbital edema worse in morning, leg/labial/scrotal edema, ascites, dark frothy urine, normal or low BP, lethargy, pallor.",
-     "zh": "表現：體重增加、晨間眼周水腫、腿/陰唇/陰囊水腫、腹水、深色泡沫尿、血壓正常或偏低、倦怠、蒼白。"
+     "zh": "表現：體重增加、晨間眼周水腫、腿/陰唇/陰囊水腫、腹水、深色泡沫尿、血壓正常或偏低、倦怠、蒼白。",
+     "why": {
+      "en": "Blood pressure stays normal or low here, unlike in glomerulonephritis, because the fluid loss is intravascular — it has shifted out into the tissues as edema rather than being retained in the vessels — so the circulating volume the heart pumps is actually reduced, not expanded. The frothy appearance of the urine comes from protein acting like a surfactant, which traps air bubbles as urine is passed.",
+      "zh": "此處血壓正常或偏低，與腎絲球腎炎不同，原因是液體流失發生在血管內——液體轉移到組織間隙形成水腫，而非滯留於血管中——因此心臟實際泵送的循環血容積是減少而非增加。尿液呈泡沫狀，則是因蛋白質如同表面活性劑，使排尿時容易包住氣泡。"
+     }
     },
     {
      "en": "Goals: reduce urinary protein loss, reduce edema, prevent infection.",
-     "zh": "目標：減少尿蛋白流失、減輕水腫、預防感染。"
+     "zh": "目標：減少尿蛋白流失、減輕水腫、預防感染。",
+     "why": {
+      "en": "The same urinary protein leak that causes the edema also lets immunoglobulins escape into the urine, so the child has less circulating antibody to fight infection — combined with the immunosuppression from corticosteroid treatment, this is why infection prevention is treated as a primary goal, not a side concern.",
+      "zh": "造成水腫的同一種尿蛋白滲漏，也會使免疫球蛋白隨尿液流失，導致循環中可對抗感染的抗體減少；再加上類固醇治療本身帶來的免疫抑制，這就是為何預防感染會被列為主要目標，而非次要考量。"
+     }
     },
     {
      "en": "Treatment: corticosteroids started at diagnosis, immunosuppressants for relapse/non-response, diuretics, salt-poor albumin for severe edema; sodium restriction during massive edema.",
-     "zh": "治療：確診即開始類固醇；復發/無反應加免疫抑制劑；利尿劑；嚴重水腫用低鹽白蛋白；大量水腫時限鈉。"
+     "zh": "治療：確診即開始類固醇；復發/無反應加免疫抑制劑；利尿劑；嚴重水腫用低鹽白蛋白；大量水腫時限鈉。",
+     "why": {
+      "en": "Most childhood nephrotic syndrome is minimal change disease, which responds strongly to corticosteroids because steroids reduce the glomerular capillary permeability that is letting protein leak through — this is why steroids, not antibiotics or surgery, are the first-line treatment. Salt-poor albumin works by briefly restoring the plasma oncotic pressure that low albumin took away, pulling edema fluid back into the vessels so diuretics have something to act on.",
+      "zh": "兒童腎病症候群多為微小變化型腎病，對類固醇反應良好，因為類固醇能降低腎絲球毛細血管的通透性，減少蛋白質滲漏——這正是類固醇而非抗生素或手術成為第一線治療的原因。低鹽白蛋白的作用，則是短暫恢復因低白蛋白而流失的血漿膠體滲透壓，將水腫液拉回血管內，讓利尿劑有作用的對象。"
+     }
     },
     {
      "en": "Monitor urine specific gravity and protein; teach home urine protein testing, infection signs, avoiding infectious contacts.",
@@ -104,19 +148,35 @@
    "points": [
     {
      "en": "Acute kidney injury in infants and children 6 months-5 years, linked to bacterial toxins, chemicals and viruses.",
-     "zh": "6個月至5歲嬰幼兒的急性腎損傷，與細菌毒素、化學物質、病毒有關。"
+     "zh": "6個月至5歲嬰幼兒的急性腎損傷，與細菌毒素、化學物質、病毒有關。",
+     "why": {
+      "en": "The implicated bacterial toxins damage the endothelial lining of small kidney blood vessels, which triggers platelets to clump and form microscopic clots right there in the glomerular capillaries — it is this clot formation, not a direct bacterial infection of the kidney, that ultimately produces the acute kidney injury.",
+      "zh": "相關細菌毒素會損傷腎臟小血管的內皮細胞層，促使血小板在腎絲球微血管處凝集形成微小血栓——正是這些血栓的形成，而非細菌直接感染腎臟，最終導致急性腎損傷。"
+     }
     },
     {
      "en": "Triad: hemolytic anemia, thrombocytopenia, kidney failure; also CNS signs, hemorrhagic findings, oliguria/anuria.",
-     "zh": "三聯徵：溶血性貧血、血小板低下、腎衰竭；並有中樞神經症狀、出血表現、少尿/無尿。"
+     "zh": "三聯徵：溶血性貧血、血小板低下、腎衰竭；並有中樞神經症狀、出血表現、少尿/無尿。",
+     "why": {
+      "en": "All three parts of the triad come from the same microthrombi: red cells are mechanically torn apart as they squeeze past the clots (hemolytic anemia), platelets are used up building the clots (thrombocytopenia), and the clots themselves plug the glomerular capillaries and cut kidney blood flow (kidney failure). The same process in brain vessels explains the CNS signs, and the low platelet count explains the bruising and bleeding.",
+      "zh": "三聯徵的三個部分皆來自同一組微血栓：紅血球擠過血栓時被機械性撕裂（溶血性貧血），血小板因形成血栓而被消耗（血小板低下），血栓本身堵塞腎絲球微血管並阻斷腎臟血流（腎衰竭）。同樣的過程發生在腦部血管即造成中樞神經症狀，血小板低下則說明瘀斑與出血的原因。"
+     }
     },
     {
      "en": "Labs: high BUN/creatinine, low Hgb/Hct, high reticulocytes, proteinuria, hematuria, casts.",
-     "zh": "檢驗：BUN/肌酸酐高、Hgb/Hct低、網狀紅血球高、蛋白尿、血尿、尿圓柱。"
+     "zh": "檢驗：BUN/肌酸酐高、Hgb/Hct低、網狀紅血球高、蛋白尿、血尿、尿圓柱。",
+     "why": {
+      "en": "Reticulocytes rise because the bone marrow is working overtime to replace red cells that are being destroyed faster than normal by the ongoing hemolysis — a high reticulocyte count is the marrow's compensatory response, not a separate problem.",
+      "zh": "網狀紅血球升高，是因骨髓正加班生產紅血球，以補充因持續溶血而被破壞速度加快的紅血球——網狀紅血球偏高是骨髓的代償反應，並非另一個獨立問題。"
+     }
     },
     {
      "en": "Care: strict fluid balance, fluid restriction if anuric, dialysis if worsening, infection prevention, nutrition, blood transfusion cautiously to avoid fluid overload.",
-     "zh": "照護：嚴格體液平衡、無尿時限水、惡化時透析、預防感染、營養、謹慎輸血避免液體過量。"
+     "zh": "照護：嚴格體液平衡、無尿時限水、惡化時透析、預防感染、營養、謹慎輸血避免液體過量。",
+     "why": {
+      "en": "When the kidneys are anuric or severely oliguric, they cannot excrete the extra volume a blood transfusion adds to the circulation, so transfusing too quickly can push the child into fluid overload, pulmonary edema and worsened hypertension — hence the caution, even though the anemia itself needs correcting.",
+      "zh": "當腎臟無尿或嚴重少尿時，無法排出輸血所增加的循環容積，若輸血過快可能使孩子陷入液體過量、肺水腫並使高血壓惡化——因此即使貧血本身需要矯正，仍須謹慎輸血。"
+     }
     }
    ],
    "pdf_pages": [
@@ -131,23 +191,43 @@
    "points": [
     {
      "en": "Urine flows backward from bladder to ureters/kidneys; primary type from faulty ureter-bladder valve, secondary from bladder outlet blockage.",
-     "zh": "尿液由膀胱逆流至輸尿管/腎臟；原發性為輸尿管膀胱瓣膜缺陷，續發性為膀胱出口阻塞。"
+     "zh": "尿液由膀胱逆流至輸尿管/腎臟；原發性為輸尿管膀胱瓣膜缺陷，續發性為膀胱出口阻塞。",
+     "why": {
+      "en": "Normally the ureter enters the bladder through an oblique, tunnel-like path in the bladder wall that gets compressed shut as the bladder fills — a natural one-way valve. In primary VUR that tunnel is too short, so it can't be compressed closed under pressure, and urine (often infected) is pushed backward toward the kidney, which is how reflux leads to kidney scarring over time.",
+      "zh": "正常輸尿管以斜向、隧道狀方式穿過膀胱壁，當膀胱充盈時此通道會被壓扁閉合，形成天然的單向瓣膜。原發性VUR是因此隧道過短，無法在壓力下被壓閉，導致（常帶有感染的）尿液被往回推向腎臟，這就是逆流長期導致腎臟瘢痕化的原因。"
+     }
     },
     {
      "en": "Risk: bladder exstrophy, family history, neurogenic bladder (e.g., spina bifida).",
-     "zh": "危險因子：膀胱外翻、家族史、神經性膀胱（如脊柱裂）。"
+     "zh": "危險因子：膀胱外翻、家族史、神經性膀胱（如脊柱裂）。",
+     "why": {
+      "en": "A neurogenic bladder, as in spina bifida, often voids against uncoordinated sphincter contraction, generating abnormally high pressure inside the bladder — pressure the ureterovesical valve mechanism was never built to withstand, so it fails and urine refluxes upward.",
+      "zh": "如脊柱裂等神經性膀胱常因排尿時括約肌收縮不協調，使膀胱內壓異常升高——這種壓力超出輸尿管膀胱瓣膜機制原本能承受的範圍，因而失效並導致尿液逆流。"
+     }
     },
     {
      "en": "Diagnosis: ultrasound, voiding cystourethrogram; recurrent UTI is the common presentation.",
-     "zh": "診斷：超音波、排尿性膀胱尿道攝影；常見表現為反覆UTI。"
+     "zh": "診斷：超音波、排尿性膀胱尿道攝影；常見表現為反覆UTI。",
+     "why": {
+      "en": "Reflux gives bacteria a direct path from the bladder up into the ureters and kidney, bypassing the one-way protection the valve normally provides — which is why recurrent UTIs, especially kidney infections, are usually what prompts the workup that uncovers the reflux in the first place.",
+      "zh": "逆流讓細菌有直接途徑從膀胱上行至輸尿管與腎臟，繞過瓣膜原本提供的單向防護——這正是反覆泌尿道感染（尤其是腎臟感染）通常會成為促使進一步檢查、進而發現逆流的原因。"
+     }
     },
     {
      "en": "Treatment: prophylactic antibiotics, Deflux injection, or surgical repair; teach fluids, avoid juice/soda, warm towel for discomfort.",
-     "zh": "治療：預防性抗生素、Deflux注射或手術修補；教導多喝水、避免果汁與汽水、溫毛巾緩解不適。"
+     "zh": "治療：預防性抗生素、Deflux注射或手術修補；教導多喝水、避免果汁與汽水、溫毛巾緩解不適。",
+     "why": {
+      "en": "The Deflux gel works by bulking up the tissue around the ureteral opening from the outside, narrowing and lengthening the tunnel so it can once again be compressed shut as the bladder fills — essentially rebuilding the valve mechanically. Juice and soda are avoided because their acidity and sugar content irritate the bladder lining, worsening urgency and discomfort in a bladder that's already inflamed from reflux-related infection.",
+      "zh": "Deflux凝膠的作用是從外部增厚輸尿管開口周圍組織，使隧道變窄變長，讓它在膀胱充盈時再次能被壓閉——相當於以機械方式重建瓣膜。避免果汁與汽水，是因為其酸性與含糖成分會刺激膀胱黏膜，使本已因逆流相關感染而發炎的膀胱更容易產生急迫感與不適。"
+     }
     },
     {
      "en": "Many children outgrow mild primary reflux as the ureterovesical junction matures; surgery is reserved for severe or persistent reflux to protect the kidneys.",
-     "zh": "輕度原發性逆流常隨輸尿管膀胱接口發育成熟而自行緩解；嚴重或持續的逆流才需手術以保護腎臟。"
+     "zh": "輕度原發性逆流常隨輸尿管膀胱接口發育成熟而自行緩解；嚴重或持續的逆流才需手術以保護腎臟。",
+     "why": {
+      "en": "As a child grows, the submucosal ureteral tunnel lengthens along with the rest of the bladder, which increases the tunnel's length-to-diameter ratio — the very thing needed for the tunnel to compress shut properly — so mild reflux can resolve simply with time and growth, without any surgery.",
+      "zh": "隨著孩子成長，輸尿管黏膜下隧道會與膀胱一起增長，使隧道的長度與直徑比例提高——這正是隧道能被正常壓閉所需的條件——因此輕度逆流常能單靠成長與時間自行緩解，不需手術。"
+     }
     }
    ],
    "pdf_pages": [
@@ -167,7 +247,11 @@
     },
     {
      "en": "Primary: never dry; nocturnal enuresis is common and usually outgrown. Secondary: wetting after established continence; check for UTI, diabetes.",
-     "zh": "原發性：從未乾爽；夜間遺尿常見，多會自行好轉。續發性：已控制後又發生；需排除UTI、糖尿病。"
+     "zh": "原發性：從未乾爽；夜間遺尿常見，多會自行好轉。續發性：已控制後又發生；需排除UTI、糖尿病。",
+     "why": {
+      "en": "Secondary enuresis is checked for UTI and diabetes because both mechanically overwhelm bladder control that was already working: a UTI irritates the bladder wall and triggers urgency/frequency, while diabetes causes an osmotic diuresis that produces far more urine than a previously continent bladder was ever asked to hold.",
+      "zh": "續發性遺尿需排除UTI與糖尿病，因為兩者都會以機械方式壓垮本來正常運作的膀胱控制：UTI會刺激膀胱壁誘發急迫感與頻尿，而糖尿病則因滲透性利尿產生遠超過原本膀胱容量的尿量。"
+     }
     },
     {
      "en": "Daytime (diurnal) enuresis is a separate category from nighttime wetting; daytime wetting after toilet training also warrants the same infection/pathology workup.",
@@ -175,7 +259,11 @@
     },
     {
      "en": "Care: urinalysis/culture, limit fluids at night, void before bed, reward systems, conditioning (alarms), desmopressin or anticholinergics.",
-     "zh": "照護：尿液分析/培養、夜間限水、睡前排尿、獎勵制度、行為制約（警報器）、desmopressin或抗膽鹼藥。"
+     "zh": "照護：尿液分析/培養、夜間限水、睡前排尿、獎勵制度、行為制約（警報器）、desmopressin或抗膽鹼藥。",
+     "why": {
+      "en": "Desmopressin mimics antidiuretic hormone, concentrating the urine overnight so the bladder doesn't fill past capacity before morning; anticholinergics instead block the parasympathetic signal that triggers detrusor contraction, calming an overactive bladder and increasing how much it can hold before it empties involuntarily.",
+      "zh": "desmopressin模擬抗利尿激素作用，使夜間尿液濃縮，讓膀胱在天亮前不致充盈超過容量；抗膽鹼藥則是阻斷觸發逼尿肌收縮的副交感神經訊號，平息過度活動的膀胱，增加其在不自主排空前所能容納的尿量。"
+     }
     }
    ],
    "pdf_pages": [
@@ -190,15 +278,27 @@
    "points": [
     {
      "en": "One or both testes not descended into the scrotum; not palpable or easily guided down.",
-     "zh": "單側或雙側睪丸未下降至陰囊；摸不到或無法輕易推入。"
+     "zh": "單側或雙側睪丸未下降至陰囊；摸不到或無法輕易推入。",
+     "why": {
+      "en": "The testes normally migrate from the abdomen through the inguinal canal into the scrotum under hormonal guidance before birth; left undescended, they sit in an environment 2-3°C warmer than the scrotum, and that extra heat is what later impairs sperm production and raises the risk of germ cell changes if the testis isn't brought down.",
+      "zh": "睪丸在出生前於荷爾蒙引導下，正常會由腹腔經腹股溝管移至陰囊；若未下降，睪丸便處於比陰囊高攝氏2-3度的環境，這股額外的熱度正是日後若未被移至陰囊，會損害精子生成並增加生殖細胞病變風險的原因。"
+     }
     },
     {
      "en": "Observe for spontaneous descent in the first 6 months; surgical correction (orchiopexy) usually at 6-12 months.",
-     "zh": "前6個月觀察是否自然下降；睪丸固定術通常於6-12個月進行。"
+     "zh": "前6個月觀察是否自然下降；睪丸固定術通常於6-12個月進行。",
+     "why": {
+      "en": "A postnatal surge of testosterone in the first months of life can still pull a borderline testis down spontaneously, which is why observation is reasonable early on; but once that hormonal window closes without descent, surgery is scheduled by 12 months to limit how long the testis spends in the warmer abdominal/inguinal environment.",
+      "zh": "出生後數月內的睪固酮激增，仍可能使邊緣位置的睪丸自行下降，這也是為何早期可先觀察；但一旦此荷爾蒙時機過去仍未下降，便安排於12個月內手術，以縮短睪丸暴露於較溫暖腹腔/腹股溝環境的時間。"
+     }
     },
     {
      "en": "Postop: monitor bleeding, infection, pain; teach home care and activity limits; offer counseling about fertility.",
-     "zh": "術後：監測出血、感染、疼痛；教導居家照護與活動限制；提供生育力諮詢。"
+     "zh": "術後：監測出血、感染、疼痛；教導居家照護與活動限制；提供生育力諮詢。",
+     "why": {
+      "en": "Activity is restricted after orchiopexy because the testis is held in its new scrotal position by an internal suture; vigorous movement can dislodge that suture before it has healed in place, letting the testis retract back upward and undoing the repair.",
+      "zh": "睪丸固定術後限制活動，是因為睪丸是靠體內縫線固定在新的陰囊位置；劇烈活動可能在縫線尚未癒合固定前將其鬆脫，使睪丸縮回原位，讓手術效果失效。"
+     }
     }
    ],
    "pdf_pages": [
@@ -214,15 +314,27 @@
    "points": [
     {
      "en": "Epispadias: urethral opening on dorsal penis (often with bladder exstrophy). Hypospadias: opening on ventral side below glans.",
-     "zh": "尿道上裂：開口在陰莖背側（常伴膀胱外翻）。尿道下裂：開口在龜頭下腹側。"
+     "zh": "尿道上裂：開口在陰莖背側（常伴膀胱外翻）。尿道下裂：開口在龜頭下腹側。",
+     "why": {
+      "en": "The two conditions actually come from different embryologic problems. Hypospadias results from incomplete fusion of the urethral folds along the ventral penile shaft during urethral tube formation. Epispadias has a different, more severe origin: it reflects abnormal positioning of the genital tubercle relative to the cloacal membrane, the same developmental defect that underlies bladder exstrophy — which is why epispadias so often occurs together with exstrophy, while hypospadias is typically an isolated anomaly.",
+      "zh": "這兩種情況其實源於不同的胚胎發育問題。尿道下裂是因胎兒發育時，陰莖軸腹側的尿道皺褶融合不完全所致。尿道上裂的起源則不同且更嚴重：它反映生殖隆突相對於泄殖腔膜的位置異常，與膀胱外翻背後相同的發育缺陷——這也是尿道上裂常與膀胱外翻同時出現，而尿道下裂通常為單獨發生的異常的原因。"
+     }
     },
     {
      "en": "Do not circumcise newborns; foreskin may be needed for repair. Surgery at 6-12 months, before toilet training.",
-     "zh": "新生兒勿行包皮環切，包皮可能用於重建。手術於6-12個月，在如廁訓練前進行。"
+     "zh": "新生兒勿行包皮環切，包皮可能用於重建。手術於6-12個月，在如廁訓練前進行。",
+     "why": {
+      "en": "Surgeons commonly use the infant's own dorsal foreskin tissue as the graft material to reconstruct the urethra, so circumcising at birth would remove the very tissue the repair depends on.",
+      "zh": "外科醫師常使用嬰兒自身的背側包皮組織作為重建尿道的移植材料，因此出生時若行包皮環切，將會移除修補手術所依賴的組織。"
+     }
     },
     {
      "en": "Postop: pressure dressing, stent/diversion, encourage fluids, monitor I&O, report no urine for 1 hour (kinked stent or sediment), anticholinergics for bladder spasms, antibiotics, no tub bath until stent removed.",
-     "zh": "術後：加壓敷料、導管/支架、鼓勵飲水、監測I&O、1小時無尿須通報（支架扭曲或沉積物）、抗膽鹼藥治膀胱痙攣、抗生素、支架拔除前不盆浴。"
+     "zh": "術後：加壓敷料、導管/支架、鼓勵飲水、監測I&O、1小時無尿須通報（支架扭曲或沉積物）、抗膽鹼藥治膀胱痙攣、抗生素、支架拔除前不盆浴。",
+     "why": {
+      "en": "While the repaired urethra heals, the stent is the only channel urine can drain through; if it kinks or gets blocked by sediment, urine has nowhere else to go and pressure builds behind the new repair, which is why even one hour without output is reported immediately rather than waited out.",
+      "zh": "在修補的尿道癒合期間，支架是尿液唯一能引流的通道；若支架扭曲或被沉積物阻塞，尿液便無處可去，壓力會在新修補處後方累積，因此即使只有1小時無尿排出也須立即通報，而非觀察等待。"
+     }
     }
    ],
    "pdf_pages": [
@@ -237,15 +349,27 @@
    "points": [
     {
      "en": "Bladder protrudes through a lower abdominal wall defect; epispadias and vesicoureteral reflux are associated; closure in first days of life.",
-     "zh": "膀胱經下腹壁缺損外露；伴尿道上裂與膀胱輸尿管逆流；出生後數日內閉合。"
+     "zh": "膀胱經下腹壁缺損外露；伴尿道上裂與膀胱輸尿管逆流；出生後數日內閉合。",
+     "why": {
+      "en": "The bladder, genital structures and lower abdominal wall all form from the same region of fetal tissue, so a defect severe enough to leave the bladder exposed usually disrupts that whole region at once — which is why epispadias and VUR appear alongside it rather than as coincidental, separate problems. Closure happens within days because exposed bladder mucosa is otherwise lost to drying, trauma and infection, and early closure gives the best chance of preserving tissue for later reconstruction.",
+      "zh": "膀胱、生殖器結構與下腹壁皆源自胎兒發育中同一區域的組織，因此嚴重到使膀胱外露的缺損，通常會同時破壞整個區域——這也是尿道上裂與膀胱輸尿管逆流常伴隨出現，而非各自獨立的巧合。出生後數日內便進行閉合，是因為外露的膀胱黏膜若不處理會因乾燥、創傷與感染而受損，早期閉合才能盡量保留組織供日後重建使用。"
+     }
     },
     {
      "en": "Protect exposed mucosa with sterile nonadherent covering (e.g., plastic wrap) to keep it moist; never petroleum jelly or dry gauze.",
-     "zh": "以無菌不沾黏敷料（如塑膠膜）覆蓋保持濕潤；不可用凡士林或乾紗布。"
+     "zh": "以無菌不沾黏敷料（如塑膠膜）覆蓋保持濕潤；不可用凡士林或乾紗布。",
+     "why": {
+      "en": "Petroleum jelly and dry gauze both eventually dry out and stick to the delicate bladder mucosa, so pulling them off at a dressing change tears the tissue along with the dressing; a nonadherent covering keeps the surface moist without bonding to it, so it can be removed without damaging what's underneath.",
+      "zh": "凡士林與乾紗布最終都會乾燥並黏附在脆弱的膀胱黏膜上，換藥時撕下敷料會連同組織一起扯裂；不沾黏敷料則能保持表面濕潤卻不與其黏合，移除時不會傷及底下組織。"
+     }
     },
     {
      "en": "Monitor urine output, infection, renal labs; give antibiotics; support parents.",
-     "zh": "監測尿量、感染、腎功能檢驗；給抗生素；支持家長。"
+     "zh": "監測尿量、感染、腎功能檢驗；給抗生素；支持家長。",
+     "why": {
+      "en": "Because bladder exstrophy comes with vesicoureteral reflux, the kidneys are already at risk from backflow of urine even before any surgical complication, so renal labs are tracked as a baseline risk from the underlying anomaly, not only as a postoperative precaution.",
+      "zh": "由於膀胱外翻常伴隨膀胱輸尿管逆流，腎臟即使在尚無手術併發症前，也已因尿液逆流而承受風險，因此監測腎功能檢驗是針對此先天異常本身的基礎風險，而不僅是術後注意事項。"
+     }
     },
     {
      "en": "STI screening for selected children/adolescents follows CDC guidelines.",
