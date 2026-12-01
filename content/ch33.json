@@ -17,19 +17,23 @@
    "points": [
     {
      "en": "Fever is 38.0 C (100.4 F) or higher; normal about 36.4-37.0 C. Fever in an infant under 1 month is an emergency: call the provider immediately.",
-     "zh": "發燒定義為 ≥38.0°C（100.4°F）；正常約 36.4–37.0°C。未滿 1 個月嬰兒發燒屬緊急，須立即聯絡醫師。"
+     "zh": "發燒定義為 ≥38.0°C（100.4°F）；正常約 36.4–37.0°C。未滿 1 個月嬰兒發燒屬緊急，須立即聯絡醫師。",
+     "why": {"en": "Young infants have an immature immune system and cannot localize infection, so fever may be the only clue to a serious bacterial infection such as sepsis or meningitis, which is why it triggers immediate evaluation rather than home management.", "zh": "新生兒免疫系統尚未成熟，無法將感染侷限化，因此發燒可能是敗血症或腦膜炎等嚴重細菌感染的唯一線索，這也是為何需要立即就醫評估而非居家處理。"}
     },
     {
      "en": "Signs: flushed warm skin, diaphoresis, chills, restlessness or lethargy.",
-     "zh": "徵象：皮膚潮紅溫熱、出汗、寒顫、躁動或嗜睡。"
+     "zh": "徵象：皮膚潮紅溫熱、出汗、寒顫、躁動或嗜睡。",
+     "why": {"en": "Flushed, warm skin and diaphoresis reflect peripheral vasodilation as the body dissipates heat, while chills occur earlier as the body shivers to generate heat and reach the newly raised hypothalamic set point.", "zh": "皮膚潮紅溫熱與出汗反映周邊血管擴張以散熱，而寒顫則出現在體溫上升階段，身體藉顫抖產熱以達到下丘腦新設定的體溫點。"}
     },
     {
      "en": "Remove excess clothing/blankets, cool room, circulate air; acetaminophen, or ibuprofen if older than 6 months; no aspirin (Reye syndrome).",
-     "zh": "脫去多餘衣被、降低室溫、增加通風；給予乙醯胺酚，或 6 個月以上給 ibuprofen；禁用阿斯匹靈（雷氏症候群）。"
+     "zh": "脫去多餘衣被、降低室溫、增加通風；給予乙醯胺酚，或 6 個月以上給 ibuprofen；禁用阿斯匹靈（雷氏症候群）。",
+     "why": {"en": "Reye syndrome involves salicylate-triggered mitochondrial injury in the liver and brain during a viral illness, causing fatty liver degeneration and encephalopathy, so aspirin is avoided specifically when a child has a viral fever.", "zh": "雷氏症候群是病毒感染期間水楊酸誘發肝臟與腦部的線粒體損傷，造成脂肪肝病變與腦病，因此孩童病毒性發燒時特別避免使用阿斯匹靈。"}
     },
     {
      "en": "Recheck temperature 30-60 minutes after antipyretic; encourage fluids; avoid cold sponge baths (shivering).",
-     "zh": "退燒藥後 30–60 分鐘再測體溫；鼓勵飲水；避免冷水擦浴（引發顫抖）。"
+     "zh": "退燒藥後 30–60 分鐘再測體溫；鼓勵飲水；避免冷水擦浴（引發顫抖）。",
+     "why": {"en": "Shivering increases metabolic rate and oxygen consumption to generate heat, which works against the cooling effort and can actually raise core temperature and energy demand instead of lowering it.", "zh": "顫抖會提高代謝率與耗氧量以產熱，反而抵消降溫效果，甚至可能使核心體溫與身體能量需求不降反升。"}
     }
    ],
    "pdf_pages": [
@@ -44,23 +48,28 @@
    "points": [
     {
      "en": "Infants/children are vulnerable: immature kidneys and more body water in extracellular fluid.",
-     "zh": "嬰幼兒易脫水：腎臟未成熟且細胞外液比例較高。"
+     "zh": "嬰幼兒易脫水：腎臟未成熟且細胞外液比例較高。",
+     "why": {"en": "Immature kidneys cannot concentrate urine efficiently to conserve water, and because a larger share of an infant's body water sits in the more easily lost extracellular compartment, fluid losses from vomiting, diarrhea, or fever deplete them faster than older children or adults.", "zh": "未成熟的腎臟無法有效濃縮尿液以保留水分，加上嬰兒體內水分較多分布在容易流失的細胞外液，因此嘔吐、腹瀉或發燒造成的體液流失比年長兒童或成人更快造成脫水。"}
     },
     {
      "en": "Table 33.1: mild 3-5% (infant) weight loss; moderate 6-9%; severe 10% or more. Severe: very fast pulse, hyperpnea, lethargy, absent tears, sunken fontanel, capillary refill over 4 sec, oliguria/anuria.",
-     "zh": "表 33.1：輕度體重減少 3–5%（嬰兒）；中度 6–9%；重度 ≥10%。重度：脈搏很快、深快呼吸、嗜睡、無淚、囪門凹陷、微血管再充填 >4 秒、少尿/無尿。"
+     "zh": "表 33.1：輕度體重減少 3–5%（嬰兒）；中度 6–9%；重度 ≥10%。重度：脈搏很快、深快呼吸、嗜睡、無淚、囪門凹陷、微血管再充填 >4 秒、少尿/無尿。",
+     "why": {"en": "As fluid loss worsens, the body compensates by raising heart rate and respiratory rate to preserve perfusion and blow off acid from the resulting metabolic acidosis, which is why pulse and breathing become progressively faster as dehydration advances from mild to severe.", "zh": "隨著體液流失加劇，身體會以增加心跳與呼吸速率來維持灌流，並代償性排出代謝性酸中毒產生的酸性物質，這也是為何脈搏與呼吸會隨脫水程度從輕度進展到重度而逐漸加快。"}
     },
     {
      "en": "Monitor weight, I&O, urine specific gravity, LOC, skin turgor, mucous membranes.",
-     "zh": "監測體重、輸出入量、尿比重、意識、皮膚彈性、黏膜。"
+     "zh": "監測體重、輸出入量、尿比重、意識、皮膚彈性、黏膜。",
+     "why": {"en": "Acute weight change is the most sensitive indicator of fluid balance in children because roughly 1 kg of weight lost or gained over a short period corresponds to about 1 liter of fluid, unlike adults where weight reflects longer-term changes.", "zh": "急性體重變化是兒童體液平衡最敏感的指標，因為短時間內體重增減約 1 公斤即對應約 1 公升的體液，這與成人體重反映較長期變化的情形不同。"}
     },
     {
      "en": "Mild-moderate: oral rehydration (Pedialyte); avoid carbonated drinks and apple juice. Severe: NPO and IV fluids.",
-     "zh": "輕中度：口服電解質液（如 Pedialyte）；避免碳酸飲料與蘋果汁。重度：禁食並靜脈輸液。"
+     "zh": "輕中度：口服電解質液（如 Pedialyte）；避免碳酸飲料與蘋果汁。重度：禁食並靜脈輸液。",
+     "why": {"en": "High-sugar fluids such as apple juice create an osmotic load in the gut that pulls more water into the bowel and can worsen diarrhea, while carbonated drinks produce gas and abdominal distention, so both work against rehydration.", "zh": "蘋果汁等高糖飲料會在腸道中形成滲透壓負荷，把更多水分拉入腸腔而加重腹瀉；碳酸飲料則會產氣造成腹脹，兩者都不利於補水治療。"}
     },
     {
      "en": "Before IV potassium confirm the child has voided and has adequate renal function.",
-     "zh": "給靜脈鉀前確認已排尿且腎功能足夠。"
+     "zh": "給靜脈鉀前確認已排尿且腎功能足夠。",
+     "why": {"en": "The kidneys are the main route for potassium excretion, so if a child is oliguric or anuric, infused potassium cannot be cleared and can accumulate to dangerous levels, risking life-threatening cardiac arrhythmias.", "zh": "腎臟是排鉀的主要途徑，若孩童少尿或無尿，輸入的鉀無法排出而可能堆積到危險濃度，造成致命性心律不整的風險。"}
     }
    ],
    "pdf_pages": [
@@ -76,19 +85,23 @@
    "points": [
     {
      "en": "Autosomal recessive; phenylalanine toxic to CNS. PKU: phenylalanine above 20 mg/dL; normal 0-2 mg/dL.",
-     "zh": "體染色體隱性；苯丙胺酸對中樞神經有毒性。PKU：苯丙胺酸 >20 mg/dL；正常 0–2 mg/dL。"
+     "zh": "體染色體隱性；苯丙胺酸對中樞神經有毒性。PKU：苯丙胺酸 >20 mg/dL；正常 0–2 mg/dL。",
+     "why": {"en": "PKU results from a deficient enzyme (phenylalanine hydroxylase) that normally converts phenylalanine to tyrosine; without it, phenylalanine accumulates and crosses into the brain, disrupting neurotransmitter synthesis and myelination, which is why uncontrolled levels cause permanent cognitive damage.", "zh": "PKU 是因缺乏苯丙胺酸羥化酶，無法將苯丙胺酸轉化為酪胺酸，使苯丙胺酸堆積並進入腦部，干擾神經傳導物質合成與髓鞘形成，這也是為何未控制的濃度會造成永久性認知損傷。"}
     },
     {
      "en": "Signs: vomiting, seizures, musty urine odor, intellectual disability; older: eczema, hypertonia, hypopigmentation, hyperactivity.",
-     "zh": "徵象：嘔吐、癲癇、尿液霉味、智能障礙；較大：濕疹、肌張力高、毛髮皮膚虹膜色素減退、過動。"
+     "zh": "徵象：嘔吐、癲癇、尿液霉味、智能障礙；較大：濕疹、肌張力高、毛髮皮膚虹膜色素減退、過動。",
+     "why": {"en": "The musty urine odor comes from phenylacetic acid, a breakdown byproduct of excess phenylalanine, and hypopigmentation occurs because high phenylalanine blocks tyrosinase, the enzyme needed to convert tyrosine into melanin.", "zh": "尿液霉味來自苯丙胺酸代謝產生的苯乙酸；皮膚毛髮色素減退則是因過高的苯丙胺酸會阻斷酪胺酸酶的作用，而此酶是將酪胺酸轉化為黑色素所必需的。"}
     },
     {
      "en": "Newborn screening after feeding begun; rescreen by 14 days if first test before 24 hours old.",
-     "zh": "新生兒篩檢須已開始餵奶；若 24 小時內採檢，14 天內再篩。"
+     "zh": "新生兒篩檢須已開始餵奶；若 24 小時內採檢，14 天內再篩。",
+     "why": {"en": "Phenylalanine only accumulates to detectable abnormal levels after the infant has ingested protein from breast milk or formula, so testing before feeding is established risks a false-negative result, which is why early screens must be repeated by 14 days.", "zh": "苯丙胺酸只有在嬰兒攝取母乳或配方奶中的蛋白質後才會累積到可偵測的異常濃度，若在開始餵食前採檢可能出現假陰性，這也是為何過早篩檢須在 14 天內再篩一次。"}
     },
     {
      "en": "Restrict phenylalanine: meats, dairy, aspartame; use special formula; allowed cereals, pasta, rice, fruits, vegetables; follow-up and social support.",
-     "zh": "限制苯丙胺酸：肉類、乳製品、阿斯巴甜；使用特殊配方奶；可吃穀類、麵、飯、蔬果；定期追蹤與社會資源。"
+     "zh": "限制苯丙胺酸：肉類、乳製品、阿斯巴甜；使用特殊配方奶；可吃穀類、麵、飯、蔬果；定期追蹤與社會資源。",
+     "why": {"en": "Aspartame is metabolized in the body into phenylalanine, adding to the dietary burden just like meat and dairy protein, and the special formula supplies the protein and calories needed for growth without the phenylalanine that ordinary protein sources carry.", "zh": "阿斯巴甜在體內會代謝生成苯丙胺酸，與肉類、乳製品中的蛋白質一樣會增加苯丙胺酸負擔；特殊配方奶則能提供生長所需的蛋白質與熱量，同時去除一般蛋白質來源中的苯丙胺酸。"}
     }
    ],
    "pdf_pages": [
@@ -104,15 +117,18 @@
    "points": [
     {
      "en": "Use BMI percentile for ages 2-20: overweight 85th to under 95th; obese above 95th; severe obesity 120% of 95th percentile or BMI 35 or more.",
-     "zh": "2–20 歲使用 BMI 百分位：過重 85th 至 <95th；肥胖 >95th；重度肥胖為 95th 的 120% 或 BMI ≥35。"
+     "zh": "2–20 歲使用 BMI 百分位：過重 85th 至 <95th；肥胖 >95th；重度肥胖為 95th 的 120% 或 BMI ≥35。",
+     "why": {"en": "Children's BMI normally changes with age and differs by sex as they grow, so percentile rankings relative to peers of the same age and sex are used instead of the fixed numeric cutoffs applied to adults.", "zh": "兒童的 BMI 會隨年齡增長而改變，且男女有別，因此採用與同齡同性別兒童比較的百分位，而非像成人一樣使用固定數值切點。"}
     },
     {
      "en": "Consequences: asthma, sleep apnea, joint problems, type 2 diabetes, hyperlipidemia, heart disease, adult obesity.",
-     "zh": "後果：氣喘、睡眠呼吸中止、關節問題、第二型糖尿病、高血脂、心臟病、成年肥胖。"
+     "zh": "後果：氣喘、睡眠呼吸中止、關節問題、第二型糖尿病、高血脂、心臟病、成年肥胖。",
+     "why": {"en": "Excess fat around the neck and upper airway narrows it enough to cause obstructive sleep apnea, extra weight mechanically stresses load-bearing joints, and the adipose tissue itself drives insulin resistance, which is why obesity raises the risk of type 2 diabetes along with these mechanical problems.", "zh": "頸部與上呼吸道周圍脂肪堆積會使氣道變窄而導致阻塞性睡眠呼吸中止；過重也會對承重關節造成機械性壓力；脂肪組織本身又會促成胰島素阻抗，這也是為何肥胖會同時增加第二型糖尿病與這些機械性問題的風險。"}
     },
     {
      "en": "Box 33.1: water instead of sugary drinks, more fruits/vegetables, 60 minutes activity daily, screen time limited to 60 minutes.",
-     "zh": "框 33.1：以水取代含糖飲料、多吃蔬果、每日活動 60 分鐘、螢幕時間限 60 分鐘。"
+     "zh": "框 33.1：以水取代含糖飲料、多吃蔬果、每日活動 60 分鐘、螢幕時間限 60 分鐘。",
+     "why": {"en": "Limiting screen time works less because screens themselves are harmful and more because the time displaces physical activity and is often paired with mindless snacking, both of which push the calorie balance toward weight gain.", "zh": "限制螢幕時間的效果較少是因為螢幕本身有害，而是因為這段時間排擠了身體活動，且常伴隨不自覺的零食攝取，兩者都使熱量攝取與消耗失衡而增加體重。"}
     }
    ],
    "pdf_pages": [
@@ -128,23 +144,28 @@
    "points": [
     {
      "en": "Type 1: beta-cell destruction and absolute insulin deficiency. Type 2: insulin resistance; overweight is the top childhood risk.",
-     "zh": "第一型：胰島 beta 細胞破壞，絕對缺乏胰島素。第二型：胰島素阻抗；過重為最大危險因子。"
+     "zh": "第一型：胰島 beta 細胞破壞，絕對缺乏胰島素。第二型：胰島素阻抗；過重為最大危險因子。",
+     "why": {"en": "Type 1 diabetes results from autoimmune destruction of the insulin-producing beta cells, leaving no insulin at all, whereas in type 2 diabetes excess body fat (especially visceral fat) releases inflammatory mediators and free fatty acids that impair insulin signaling in muscle and fat, which is why obesity drives insulin resistance rather than an absolute lack of insulin.", "zh": "第一型糖尿病是自體免疫破壞製造胰島素的 beta 細胞，導致完全沒有胰島素；第二型糖尿病則是過多體脂（尤其內臟脂肪）釋放發炎介質與游離脂肪酸，干擾肌肉與脂肪組織對胰島素的反應，這也是為何肥胖會造成胰島素阻抗而非絕對缺乏胰島素。"}
     },
     {
      "en": "Signs: polyuria, polydipsia, polyphagia, weight loss, fatigue, enuresis in toilet-trained child, vaginal candidiasis, fruity breath, blurred vision, slow healing. DKA can be first presentation.",
-     "zh": "徵象：多尿、多渴、多食、體重減輕、疲倦、已訓練如廁者遺尿、陰道念珠菌感染、水果味呼吸、視力模糊、傷口難癒。DKA 可能是首次表現。"
+     "zh": "徵象：多尿、多渴、多食、體重減輕、疲倦、已訓練如廁者遺尿、陰道念珠菌感染、水果味呼吸、視力模糊、傷口難癒。DKA 可能是首次表現。",
+     "why": {"en": "When blood glucose exceeds the kidney's reabsorption threshold, glucose spills into the urine and osmotically drags water with it, causing polyuria that triggers compensatory thirst (polydipsia); meanwhile cells starved of glucose because insulin cannot move it inside signal hunger (polyphagia) even as the body breaks down fat and protein for fuel, producing weight loss and the ketone byproduct that causes fruity breath, while glucose-rich tissues and urine favor yeast overgrowth causing candidiasis.", "zh": "當血糖超過腎臟回收閾值，葡萄糖會滲漏到尿中並以滲透方式帶出水分，造成多尿，進而引發代償性的多渴；同時因胰島素無法將葡萄糖送入細胞，細胞處於飢餓狀態而出現多食，身體轉而分解脂肪與蛋白質作為能量來源，造成體重減輕與產生具水果味的酮體，而富含葡萄糖的組織與尿液又有利念珠菌滋生，導致陰道念珠菌感染。"}
     },
     {
      "en": "Diet: three meals plus midafternoon and bedtime snacks, consistent carbohydrate; fat 30% or less; carry glucose tablets.",
-     "zh": "飲食：三餐加下午與睡前點心，碳水穩定；脂肪 ≤30%；隨身攜帶葡萄糖錠。"
+     "zh": "飲食：三餐加下午與睡前點心，碳水穩定；脂肪 ≤30%；隨身攜帶葡萄糖錠。",
+     "why": {"en": "Keeping carbohydrate intake consistent at each meal and snack matches the fixed insulin doses and timing the child receives, preventing mismatches between insulin action and glucose intake that cause hypoglycemia or hyperglycemia; fat is limited because children with diabetes already carry a higher lifetime cardiovascular risk.", "zh": "每餐與點心碳水化合物攝取量維持穩定，才能與固定劑量及時間給予的胰島素相配合，避免胰島素作用與碳水攝取不匹配而導致低血糖或高血糖；限制脂肪則是因糖尿病孩童本就有較高的終身心血管風險。"}
     },
     {
      "en": "Exercise: 10-15 g extra carbohydrate per 30-45 minutes of activity; check glucose before and after.",
-     "zh": "運動：每 30–45 分鐘活動加 10–15 g 碳水；運動前後測血糖。"
+     "zh": "運動：每 30–45 分鐘活動加 10–15 g 碳水；運動前後測血糖。",
+     "why": {"en": "Muscle activity increases glucose uptake into cells independent of insulin and also boosts insulin sensitivity, so exercising while still on a fixed insulin dose pulls blood glucose down faster, which is why extra carbohydrate is needed to prevent hypoglycemia during and after activity.", "zh": "肌肉活動會不依賴胰島素而增加細胞對葡萄糖的攝取，同時提升胰島素敏感度，因此在固定胰島素劑量下運動會使血糖下降更快，這也是為何運動期間與運動後需要額外補充碳水以預防低血糖。"}
     },
     {
      "en": "Long-term: growth failure, neuropathy, retinal and renal microvascular disease, cardiovascular disease.",
-     "zh": "長期併發症：生長遲緩、神經病變、視網膜與腎微血管病變、心血管疾病。"
+     "zh": "長期併發症：生長遲緩、神經病變、視網膜與腎微血管病變、心血管疾病。",
+     "why": {"en": "Chronic hyperglycemia glycates proteins and generates oxidative stress that damages the small vessels feeding the retina, kidneys, and peripheral nerves over years, which is why poorly controlled diabetes produces retinopathy, nephropathy, and neuropathy; persistent poor control also disrupts normal growth hormone and calorie use, slowing growth.", "zh": "長期高血糖會使蛋白質糖化並產生氧化壓力，逐年損害供應視網膜、腎臟與周邊神經的小血管，這也是為何控制不良的糖尿病會導致視網膜病變、腎病變與神經病變；持續控制不良也會干擾生長激素作用與熱量利用，進而使生長遲緩。"}
     }
    ],
    "pdf_pages": [
@@ -161,19 +182,23 @@
    "points": [
     {
      "en": "HbA1c every 3 months (reference under 6%). Never withhold insulin during illness; stress and infection raise insulin need.",
-     "zh": "每 3 個月測 HbA1c（參考值 <6%）。生病時不可停胰島素；感染與壓力使需求增加。"
+     "zh": "每 3 個月測 HbA1c（參考值 <6%）。生病時不可停胰島素；感染與壓力使需求增加。",
+     "why": {"en": "HbA1c reflects average glucose control over roughly the preceding 3 months because glucose binds irreversibly to hemoglobin for the life of the red blood cell, which is why it is checked on that schedule; illness and stress release cortisol and other counter-regulatory hormones that raise blood glucose and insulin resistance, so insulin needs go up, not down, during sickness.", "zh": "HbA1c 反映過去約 3 個月的平均血糖控制，因為葡萄糖會不可逆地與血色素結合，並持續存在於紅血球的生命週期中，這也是為何每 3 個月檢測一次；生病或壓力會釋放皮質醇等升糖的拮抗激素並增加胰島素阻抗，因此生病時胰島素需求是增加而非減少。"}
     },
     {
      "en": "Teach hypo/hyperglycemia recognition, glucagon IM/SC for unconscious child, spare insulin, MedicAlert.",
-     "zh": "教導辨識低/高血糖、無法進食者施打 glucagon（IM/SC）、備用胰島素、醫療警示手環。"
+     "zh": "教導辨識低/高血糖、無法進食者施打 glucagon（IM/SC）、備用胰島素、醫療警示手環。",
+     "why": {"en": "Glucagon raises blood glucose by triggering the liver to break down stored glycogen into glucose, and because it is injected rather than swallowed, it works even when a child is too unconscious to safely take anything by mouth.", "zh": "Glucagon 透過促使肝臟分解儲存的肝醣釋放葡萄糖來升高血糖，且因其為注射給藥而非口服，即使孩童意識不清無法安全由口進食時仍可使用。"}
     },
     {
      "en": "Blood glucose monitoring more accurate than urine; second-voided urine for ketones; test ketones when ill or glucose persistently over 200 mg/dL.",
-     "zh": "血糖監測比尿糖準確；尿酮用第二次排尿；生病或血糖持續 >200 mg/dL 時驗尿酮。"
+     "zh": "血糖監測比尿糖準確；尿酮用第二次排尿；生病或血糖持續 >200 mg/dL 時驗尿酮。",
+     "why": {"en": "Urine glucose only reflects levels after they have already exceeded the renal threshold and been filtered some time earlier, so it lags behind and is diluted by how concentrated the urine is, unlike a blood test that shows the current level directly; the second-voided sample is used for ketones because the first voiding may be stale urine that sat in the bladder and does not reflect the current state.", "zh": "尿糖只反映血糖超過腎臟閾值後、經過一段時間才被濾出的結果，因此會有時間延遲，且受尿液濃縮程度影響，不如血液檢測能直接反映當下血糖；驗酮則採第二次排尿，因為第一次排出的可能是先前囤積在膀胱內的舊尿，無法反映目前的狀態。"}
     },
     {
      "en": "Less painful finger sticks: warm finger, side of the pad, ring finger or thumb, light lancet pressure.",
-     "zh": "減輕採血疼痛：先溫手、取指腹側邊、用無名指或拇指、輕壓採血筆。"
+     "zh": "減輕採血疼痛：先溫手、取指腹側邊、用無名指或拇指、輕壓採血筆。",
+     "why": {"en": "The side of the fingertip has more capillaries and fewer nerve endings than the center of the pad, and warming the finger first causes vasodilation that increases blood flow, which together make the stick less painful and easier to get an adequate sample.", "zh": "指腹側邊的微血管較多、神經末梢較少，先溫手則會使血管擴張增加血流，兩者結合可減輕採血疼痛並更易取得足夠血量。"}
     }
    ],
    "pdf_pages": [
@@ -188,15 +213,18 @@
    "points": [
     {
      "en": "Hypoglycemia: under 70 mg/dL; sweating, tremors, hunger, headache, confusion, slurred speech, perioral tingling.",
-     "zh": "低血糖：<70 mg/dL；出汗、顫抖、飢餓、頭痛、意識混亂、口齒不清、口周麻刺。"
+     "zh": "低血糖：<70 mg/dL；出汗、顫抖、飢餓、頭痛、意識混亂、口齒不清、口周麻刺。",
+     "why": {"en": "Sweating, tremors, and hunger come from epinephrine release as the body's counter-regulatory response to falling glucose, while confusion, slurred speech, and perioral tingling reflect neuroglycopenia, since the brain depends almost entirely on glucose for fuel and malfunctions quickly when supply drops.", "zh": "出汗、顫抖與飢餓感是因血糖下降時身體釋放腎上腺素進行代償反應所致；意識混亂、口齒不清與口周麻刺則反映神經性低血糖，因為腦部幾乎完全依賴葡萄糖作為燃料，供應不足時很快就會出現功能障礙。"}
     },
     {
      "en": "Treat at once with fast sugar (1/2 cup juice, 2-3 glucose tablets, 1 tsp honey), then complex carbohydrate plus protein; if unconscious, glucose paste on gums, glucagon, IV dextrose in hospital.",
-     "zh": "立即給快速糖（1/2 杯果汁、2–3 顆葡萄糖錠、1 茶匙蜂蜜），再給複合碳水加蛋白質；昏迷則牙齦塗糖膏、glucagon、院內靜脈葡萄糖。"
+     "zh": "立即給快速糖（1/2 杯果汁、2–3 顆葡萄糖錠、1 茶匙蜂蜜），再給複合碳水加蛋白質；昏迷則牙齦塗糖膏、glucagon、院內靜脈葡萄糖。",
+     "why": {"en": "Fast-acting sugar raises blood glucose quickly, but it is absorbed and used up quickly too, so a follow-up complex carbohydrate and protein snack is needed to sustain the glucose level and prevent it from dropping again.", "zh": "快速糖能迅速提升血糖，但也會很快被吸收代謝掉，因此需要接著補充複合碳水與蛋白質以維持血糖，避免再次下降。"}
     },
     {
      "en": "Hyperglycemia: over 200 mg/dL; polyuria, polydipsia, blurred vision. Sick-day rules: always give insulin, test glucose every 4 hours, ketones each void, fluids, rest, call provider if vomiting, fruity breath, deep fast breathing, decreased LOC.",
-     "zh": "高血糖：>200 mg/dL；多尿、多渴、視力模糊。生病日原則：照打胰島素、至少每 4 小時測血糖、每次排尿驗酮、多喝水、休息；嘔吐、水果味呼吸、深快呼吸、意識下降須通知醫師。"
+     "zh": "高血糖：>200 mg/dL；多尿、多渴、視力模糊。生病日原則：照打胰島素、至少每 4 小時測血糖、每次排尿驗酮、多喝水、休息；嘔吐、水果味呼吸、深快呼吸、意識下降須通知醫師。",
+     "why": {"en": "Insulin is continued even without an appetite because illness raises stress hormones that drive glucose up regardless of food intake, so stopping insulin removes the only thing keeping glucose and ketone production in check and risks tipping into DKA.", "zh": "即使沒有食欲仍須持續給予胰島素，因為生病時壓力激素升高會使血糖上升，與進食量無關；停用胰島素會失去唯一能抑制血糖與酮體生成的因子，有陷入 DKA 的風險。"}
     }
    ],
    "pdf_pages": [
@@ -212,15 +240,18 @@
    "points": [
     {
      "en": "Severe insulin deficiency: glucose over 300 mg/dL, positive serum and urine ketones, metabolic acidosis; Kussmaul respirations, fruity breath, lethargy.",
-     "zh": "嚴重胰島素缺乏：血糖 >300 mg/dL、血尿酮陽性、代謝性酸中毒；Kussmaul 呼吸、水果味呼吸、嗜睡。"
+     "zh": "嚴重胰島素缺乏：血糖 >300 mg/dL、血尿酮陽性、代謝性酸中毒；Kussmaul 呼吸、水果味呼吸、嗜睡。",
+     "why": {"en": "Without insulin, cells cannot take up glucose for fuel, so the body breaks down fat instead, producing acidic ketone bodies that accumulate faster than they can be buffered, causing metabolic acidosis; Kussmaul respirations are the body's compensatory attempt to blow off CO2 and raise the blood pH.", "zh": "缺乏胰島素時細胞無法利用葡萄糖作為燃料，身體轉而分解脂肪，產生的酸性酮體堆積速度超過緩衝能力，造成代謝性酸中毒；Kussmaul 呼吸則是身體代償排出二氧化碳以提高血液酸鹼值的反應。"}
     },
     {
      "en": "First: restore volume with IV 0.9% or 0.45% saline; then IV regular insulin; dextrose added when glucose falls.",
-     "zh": "首要：以靜脈 0.9% 或 0.45% 生理食鹽水補充血容量；再給靜脈常規胰島素；血糖降低後加葡萄糖。"
+     "zh": "首要：以靜脈 0.9% 或 0.45% 生理食鹽水補充血容量；再給靜脈常規胰島素；血糖降低後加葡萄糖。",
+     "why": {"en": "Giving insulin before volume is restored can drop blood glucose and plasma osmolality too quickly relative to the brain's ability to adjust, especially while perfusion is still compromised, raising the risk of cerebral edema, which is why fluids are given first; dextrose is added later only once insulin has brought glucose down, to prevent it from dropping too low too fast.", "zh": "若在補液前就給胰島素，會使血糖與血漿滲透壓下降過快，超出腦部調適的速度，尤其在灌流仍不穩定時風險更高，進而提高腦水腫風險，這也是為何要先補液；葡萄糖則待胰島素使血糖下降後才加入，以避免血糖降得過快過低。"}
     },
     {
      "en": "Monitor potassium closely (falls with insulin); give potassium only if child is voiding; watch for fluid overload and cerebral edema; give oxygen as prescribed.",
-     "zh": "密切監測鉀（胰島素使鉀下降）；有排尿才補鉀；留意體液過多與腦水腫；依醫囑給氧。"
+     "zh": "密切監測鉀（胰島素使鉀下降）；有排尿才補鉀；留意體液過多與腦水腫；依醫囑給氧。",
+     "why": {"en": "Insulin drives potassium into cells along with glucose by stimulating the sodium-potassium pump, so as it corrects hyperglycemia, serum potassium can fall rapidly even though total body potassium is often already depleted from osmotic diuresis, risking dangerous hypokalemia and cardiac arrhythmias if not replaced once urine output confirms the kidneys can handle it.", "zh": "胰島素會刺激鈉鉀幫浦，使鉀隨葡萄糖一起進入細胞，因此在糾正高血糖的過程中，血鉀可能快速下降，即使體內總鉀量可能已因滲透性利尿而耗損，若不在確認腎臟能處理（有尿）後補鉀，將有危險性低血鉀與心律不整的風險。"}
     }
    ],
    "pdf_pages": [
