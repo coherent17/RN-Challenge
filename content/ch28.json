@@ -17,15 +17,27 @@
    "points": [
     {
      "en": "Dry and stimulate; suction mouth first then nose; skin-to-skin, warm blankets, hat, radiant warmer; wear gloves until the first bath; matching ID bracelets, footprints.",
-     "zh": "擦乾並刺激；先吸口再吸鼻；肌膚接觸、保暖毯、帽子、輻射保暖台；初次沐浴前戴手套；配戴相符手環、採足印。"
+     "zh": "擦乾並刺激；先吸口再吸鼻；肌膚接觸、保暖毯、帽子、輻射保暖台；初次沐浴前戴手套；配戴相符手環、採足印。",
+     "why": {
+      "en": "Suctioning the mouth before the nose avoids triggering a gasp reflex that could pull oral secretions into the airway, and gloves stay on until the first bath because the skin is still coated in blood and amniotic fluid.",
+      "zh": "先吸口再吸鼻可避免刺激鼻部引發的喘息反射，將口中分泌物吸入呼吸道；戴手套則是因為皮膚仍沾有血液與羊水，直到首次沐浴前都需防護。"
+     }
     },
     {
      "en": "Apgar scored at 1 and 5 minutes on heart rate, respiratory effort, muscle tone, reflex irritability, color (0-2 each). 8-10 support only; 4-7 stimulate, oxygen, rescore; 0-3 full resuscitation.",
-     "zh": "於1及5分鐘評估心率、呼吸、肌張力、反射、膚色（各0至2分）。8至10分僅需支持；4至7分刺激、給氧、再評分；0至3分需完整復甦。"
+     "zh": "於1及5分鐘評估心率、呼吸、肌張力、反射、膚色（各0至2分）。8至10分僅需支持；4至7分刺激、給氧、再評分；0至3分需完整復甦。",
+     "why": {
+      "en": "The 1-minute score reflects how the newborn tolerated labor and birth, while the 5-minute score reflects the response to any initial resuscitation — which is why a low score that improves by 5 minutes is far less worrying than one that doesn't.",
+      "zh": "1分鐘評分反映新生兒對生產過程的耐受程度，5分鐘評分則反映初步復甦處置的反應；因此若分數在5分鐘內回升，遠比分數未改善時更不令人擔心。"
+     }
     },
     {
      "en": "Transition period (first 6-8 hours): first reactivity, decreased responsiveness, second reactivity.",
-     "zh": "轉換期（前6至8小時）：第一反應期、反應遲鈍期、第二反應期。"
+     "zh": "轉換期（前6至8小時）：第一反應期、反應遲鈍期、第二反應期。",
+     "why": {
+      "en": "These predictable swings in alertness and vital signs reflect the newborn adjusting from placental to independent breathing and circulation, so a quiet, less responsive phase on its own is not a warning sign.",
+      "zh": "這些可預期的警醒度與生命徵象波動，反映新生兒從依賴胎盤轉換為獨立呼吸與循環的過程；因此單純的安靜、反應較弱期本身並非警訊。"
+     }
     }
    ],
    "pdf_pages": [
@@ -41,7 +53,11 @@
    "points": [
     {
      "en": "HR 110-160 (apical, 1 full min; 90-110 asleep, up to 180 crying); RR 30-60; axillary temp 97.7-<99.5 F (36.5-<37.5 C); BP 80-90/40-50 only if cardiac concern.",
-     "zh": "心率110至160次/分（心尖脈量1分鐘；睡眠90至110、哭泣可達180）；呼吸30至60次/分；腋溫36.5至未滿37.5°C（97.7至<99.5°F）；僅疑心臟問題時測血壓80至90/40至50。"
+     "zh": "心率110至160次/分（心尖脈量1分鐘；睡眠90至110、哭泣可達180）；呼吸30至60次/分；腋溫36.5至未滿37.5°C（97.7至<99.5°F）；僅疑心臟問題時測血壓80至90/40至50。",
+     "why": {
+      "en": "Heart rate and respirations are checked first, before the newborn is disturbed, because crying or handling can swing both numbers well outside their resting range and give a false abnormal reading.",
+      "zh": "心率與呼吸應在尚未干擾新生兒前先測量，因為哭鬧或處置都可能使數值大幅偏離靜息範圍，造成假性異常的結果。"
+     }
     },
     {
      "en": "Length 18-22 in (45-55 cm), weight 2500-4000 g, head circumference 33-35 cm.",
@@ -49,11 +65,19 @@
     },
     {
      "en": "Molding resolves in about 72 hr. Caput succedaneum crosses suture lines, resolves in days; cephalhematoma does not cross sutures, resolves in weeks (up to 6).",
-     "zh": "產瘤變形約72小時消退。產瘤跨越縫合線，數日消退；頭血腫不跨縫合線，需數週（至6週）吸收。"
+     "zh": "產瘤變形約72小時消退。產瘤跨越縫合線，數日消退；頭血腫不跨縫合線，需數週（至6週）吸收。",
+     "why": {
+      "en": "Caput succedaneum is just fluid swelling in the soft tissue over the bone, so it isn't blocked by the suture lines and resolves in days; cephalhematoma is blood trapped between the skull bone and its periosteum, which attaches right at the sutures, so the bleeding stays confined to one bone and takes weeks to reabsorb.",
+      "zh": "產瘤只是骨頭表面軟組織的液體腫脹，不受縫合線限制，故數日內消退；頭血腫則是血液積聚在顱骨與骨膜之間，而骨膜正附著於縫合線處，因此出血侵限於單一骨頭範圍，需數週才能吸收。"
+     }
     },
     {
      "en": "Anterior fontanel closes 12-18 months; posterior by 2-3 months. Eyes cross occasionally, red reflex present. Low-set ears suggest syndromes. Nose breathers; flaring means distress. Epstein pearls normal; thrush does not wipe off.",
-     "zh": "前囟門12至18個月閉合；後囟門2至3個月內閉合。眼睛偶爾斜視、有紅色反射。耳位低提示症候群。新生兒用鼻呼吸；鼻翼搧動代表窘迫。上顎珍珠腫正常；鵝口瘡擦不掉。"
+     "zh": "前囟門12至18個月閉合；後囟門2至3個月內閉合。眼睛偶爾斜視、有紅色反射。耳位低提示症候群。新生兒用鼻呼吸；鼻翼搧動代表窘迫。上顎珍珠腫正常；鵝口瘡擦不掉。",
+     "why": {
+      "en": "Newborns are obligate nose breathers, so flaring is them straining to pull in more air — the same distress sign checked throughout this chapter for RDS and sepsis. Thrush doesn't wipe off because it's an adherent fungal plaque on the mucosa, unlike ordinary milk residue.",
+      "zh": "新生兒以鼻呼吸為主，鼻翼搧動即代表用力吸入更多空氣——這也是本章呼吸窘迫症候群與敗血症評估時反覆出現的窘迫徵象。鵝口瘡擦不掉是因為它是黏附於黏膜上的真菌斑塊，與一般奶垢不同。"
+     }
     }
    ],
    "pdf_pages": [
@@ -69,19 +93,35 @@
    "points": [
     {
      "en": "Acrocyanosis normal early; central cyanosis is not. Vernix, lanugo, milia, Mongolian spots, stork bites normal. Harlequin sign may point to cardiac shunting or sepsis.",
-     "zh": "初期手腳發紺屬正常；中心性發紺不正常。胎脂、胎毛、粟粒疹、蒙古斑、鸛咬痕屬正常。小丑症狀可能代表心臟分流或敗血症。"
+     "zh": "初期手腳發紺屬正常；中心性發紺不正常。胎脂、胎毛、粟粒疹、蒙古斑、鸛咬痕屬正常。小丑症狀可能代表心臟分流或敗血症。",
+     "why": {
+      "en": "Acrocyanosis is just normal peripheral vasoconstriction while circulation adjusts after birth, whereas central cyanosis means the core isn't oxygenating well and needs prompt work-up. Harlequin sign is thought to reflect immature autonomic control of blood vessels, which is why it only raises concern for a cardiac shunt or sepsis when other findings point that way.",
+      "zh": "手腳發紺只是出生後循環調整期間正常的周邊血管收縮，而中心性發紺代表核心氧合不佳，需立即評估。小丑症狀被認為反映血管自主神經調節尚未成熟，因此只有在合併其他發現時，才需懷疑心臟分流或敗血症。"
+     }
     },
     {
      "en": "Cord has 2 arteries and 1 vein; a 2-vessel cord is linked to IUGR and anomalies. Cord clamp stays at least 24 hr; first meconium within 24 hr; first void within 24 hr.",
-     "zh": "臍帶有2條動脈1條靜脈；兩條血管者與子宮內生長遲滯及異常有關。臍夾至少保留24小時；24小時內排胎便與首次排尿。"
+     "zh": "臍帶有2條動脈1條靜脈；兩條血管者與子宮內生長遲滯及異常有關。臍夾至少保留24小時；24小時內排胎便與首次排尿。",
+     "why": {
+      "en": "A missing umbilical vessel often reflects a broader vascular or chromosomal developmental problem, which is why a two-vessel cord is linked to IUGR rather than being a concern by itself. Checking for first meconium and first void within 24 hours is really a screen for bowel or urinary tract obstruction, not just a hydration check.",
+      "zh": "臍帶血管數目不足，往往反映更廣泛的血管或染色體發育問題，這也是為何兩條血管的臍帶與子宮內生長遲滯有關，而非血管數目本身造成問題。檢查24小時內是否排出胎便與首次排尿，實際上是在篩檢腸道或泌尿道是否阻塞，而不只是評估水分狀態。"
+     }
     },
     {
      "en": "Port-wine stain stays; strawberry mark fades by 7-9 yr; stork bites fade by 2 yr; Mongolian spots fade in 1-2 yr.",
-     "zh": "葡萄酒斑不會消退；草莓狀血管瘤7至9歲消退；鸛咬痕2歲前消退；蒙古斑1至2年內消退。"
+     "zh": "葡萄酒斑不會消退；草莓狀血管瘤7至9歲消退；鸛咬痕2歲前消退；蒙古斑1至2年內消退。",
+     "why": {
+      "en": "Port-wine stains are a fixed capillary malformation, so they don't shrink with time, while strawberry marks are hemangiomas that actively grow blood vessels and then regress on their own — which is why one may need future surgery and the other usually just needs watching.",
+      "zh": "葡萄酒斑是固定的毛細血管畸形，不會隨時間縮小；草莓狀血管瘤則是會主動增生血管、之後再自行消退的血管瘤——這也是為何前者可能需日後手術，後者通常只需觀察。"
+     }
     },
     {
      "en": "Check clavicle fractures, hip dysplasia (Ortolani/Barlow), spinal dimples or hair tufts, symmetric movements. Jittery tremors may signal hypoglycemia, hypocalcemia, or drug withdrawal.",
-     "zh": "檢查鎖骨骨折、髖關節發育不良（Ortolani／Barlow）、脊柱凹陷或毛髮叢、動作對稱性。顫抖可能代表低血糖、低血鈣或藥物戒斷。"
+     "zh": "檢查鎖骨骨折、髖關節發育不良（Ortolani／Barlow）、脊柱凹陷或毛髮叢、動作對稱性。顫抖可能代表低血糖、低血鈣或藥物戒斷。",
+     "why": {
+      "en": "A dimple or hair tuft along the spine can mark an underlying opening in the vertebrae (spina bifida occulta) even when the skin over it looks intact. Jittery tremors are worth checking because they can be the first sign of the same hypoglycemia covered later in this chapter, not just a benign newborn quirk.",
+      "zh": "脊柱上的凹陷或毛髮叢，即使表面皮膚完整，也可能代表其下脊椎有缺損（隱性脊柱裂）。顫抖值得留意，因為它可能是本章後面提到的低血糖最早出現的徵象，而非單純新生兒的正常小動作。"
+     }
     }
    ],
    "pdf_pages": [
@@ -97,11 +137,19 @@
    "points": [
     {
      "en": "Respiratory distress: grunting, flaring, retractions, cyanosis, apnea over 15 sec. Bulb syringe: compress before insertion.",
-     "zh": "呼吸窘迫：呻吟、鼻翼搧動、肋間凹陷、發紺、呼吸中止超過15秒。吸球使用前先擠壓。"
+     "zh": "呼吸窘迫：呻吟、鼻翼搧動、肋間凹陷、發紺、呼吸中止超過15秒。吸球使用前先擠壓。",
+     "why": {
+      "en": "Compressing the bulb before inserting it means releasing it creates suction that pulls secretions out; inserting it uncompressed and then squeezing would instead push air and secretions further down the airway.",
+      "zh": "插入前先壓扁吸球，放開時才能產生吸力將分泌物吸出；若未壓扁就插入再擠壓，反而會把空氣與分泌物推得更深入呼吸道。"
+     }
     },
     {
      "en": "Physiologic jaundice appears after 24 hr (term) and peaks around day 5 (indirect bili 6-7 mg/dL); jaundice in the first 24 hr is pathologic. Prevent chilling; feed early.",
-     "zh": "生理性黃疸於24小時後出現（足月），約第5天最高（間接膽紅素6至7 mg/dL）；24小時內出現黃疸為病理性。避免受寒、儘早餵食。"
+     "zh": "生理性黃疸於24小時後出現（足月），約第5天最高（間接膽紅素6至7 mg/dL）；24小時內出現黃疸為病理性。避免受寒、儘早餵食。",
+     "why": {
+      "en": "Hypothermia causes acidosis that interferes with the liver's ability to conjugate and excrete bilirubin, and early feeding stimulates gut motility to move bilirubin-laden meconium out before it can be reabsorbed — both aimed at the hyperbilirubinemia risk covered later in this chapter.",
+      "zh": "體溫過低會造成酸中毒，干擾肝臟結合與排除膽紅素的能力；儘早餵食則能刺激腸道蠕動，讓含膽紅素的胎便儘快排出，避免被再吸收——這兩項措施都是為了預防本章後段提到的高膽紅素血症風險。"
+     }
     },
     {
      "en": "Vitamin K (phytonadione) 0.5-1 mg IM into the vastus lateralis prevents hemorrhagic disease because gut flora is absent.",
@@ -109,15 +157,27 @@
     },
     {
      "en": "Weight loss 5-10% in week 1, regain by 10-14 days; 6 wet diapers by day 4 (1 g = 1 mL).",
-     "zh": "第1週體重下降5至10%，10至14天恢復；第4天起每日6片濕尿布（1 g = 1 mL）。"
+     "zh": "第1週體重下降5至10%，10至14天恢復；第4天起每日6片濕尿布（1 g = 1 mL）。",
+     "why": {
+      "en": "This early drop reflects normal fluid loss and limited intake before feeding is fully established, not a feeding failure — which is why the goal is simply a return to birth weight, not preventing any loss at all.",
+      "zh": "這段早期體重下降反映正常的水分流失與哺乳尚未穩定建立前攝取量有限，並非餵食失敗——因此目標只是恢復到出生體重，而非完全避免體重下降。"
+     }
     },
     {
      "en": "IgG crosses placenta, IgA via colostrum; raised IgM suggests intrauterine infection. Eye prophylaxis (erythromycin 0.5%) within 1 hr to prevent ophthalmia neonatorum (gonorrhea).",
-     "zh": "IgG經胎盤傳遞、IgA來自初乳；IgM升高提示子宮內感染。1小時內給予紅黴素0.5%眼藥膏預防新生兒眼炎（淋病）。"
+     "zh": "IgG經胎盤傳遞、IgA來自初乳；IgM升高提示子宮內感染。1小時內給予紅黴素0.5%眼藥膏預防新生兒眼炎（淋病）。",
+     "why": {
+      "en": "IgM is too large to cross the placenta, so any IgM found in the newborn must have been made by the fetus's own immune system — which is exactly why a raised level points to an infection that was already present in utero.",
+      "zh": "IgM分子過大無法通過胎盤，因此新生兒體內出現的IgM必定是胎兒自身免疫系統所產生——這正是為何IgM升高會指向子宮內已存在的感染。"
+     }
     },
     {
      "en": "Cord care: keep dry and clean, fold diaper below cord, sponge baths until it falls off (10-14 days); moist, oozing, reddened base means infection. Circumcision: petroleum gauze, loose diaper, must void within 24 hr, yellow exudate normal; some blood tinge normal.",
-     "zh": "臍帶照護：保持乾燥清潔、尿布折在臍帶下方、掉落前（10至14天）以擦澡；潮濕、滲液、基部發紅提示感染。包皮環切：凡士林紗布、尿布寬鬆、24小時內須排尿；黃色滲出物屬正常；少許血跡正常。"
+     "zh": "臍帶照護：保持乾燥清潔、尿布折在臍帶下方、掉落前（10至14天）以擦澡；潮濕、滲液、基部發紅提示感染。包皮環切：凡士林紗布、尿布寬鬆、24小時內須排尿；黃色滲出物屬正常；少許血跡正常。",
+     "why": {
+      "en": "Folding the diaper below the cord keeps it dry, since trapped urine moisture is exactly what lets bacteria take hold and delays separation. The yellow exudate after circumcision is granulation tissue forming as the site heals, which is why it's expected rather than a sign of infection.",
+      "zh": "尿布折在臍帶下方可保持乾燥，因為滯留的尿液濕氣正是讓細菌滋生、延遲臍帶脫落的原因。包皮環切後的黃色滲出物是傷口癒合過程中形成的肉芽組織，因此屬於正常現象，而非感染徵象。"
+     }
     }
    ],
    "pdf_pages": [
@@ -133,19 +193,35 @@
    "points": [
     {
      "en": "Stomach <10 mL at birth, about 90 mL by day 10. Breastfeed every 2-3 hr, formula every 3-4 hr; burp; position right side after feeding but supine for sleep (SIDS prevention). Meconium first 24 hr, transitional stool, then seedy yellow (breast) or pale yellow-brown (formula).",
-     "zh": "出生時胃容量少於10 mL，約第10天達90 mL。母乳每2至3小時、配方奶每3至4小時；拍嗝；餵後右側臥，但睡覺一律仰臥（預防SIDS）。依序為胎便（24小時內）、過渡便、黃色顆粒便（母乳）或淺黃至淺褐便（配方奶）。"
+     "zh": "出生時胃容量少於10 mL，約第10天達90 mL。母乳每2至3小時、配方奶每3至4小時；拍嗝；餵後右側臥，但睡覺一律仰臥（預防SIDS）。依序為胎便（24小時內）、過渡便、黃色顆粒便（母乳）或淺黃至淺褐便（配方奶）。",
+     "why": {
+      "en": "Feeding frequency is paced to the newborn's tiny, fast-emptying stomach, and lying the baby on the right side after feeding uses gravity to help it empty — but sleep position must still be supine, because side-lying makes it too easy for the infant to roll onto the stomach, which raises SIDS risk.",
+      "zh": "餵食頻率是依新生兒胃容量小、排空快的特性而定；餵食後採右側臥則利用重力幫助胃排空——但睡眠時仍須仰臥，因為側臥很容易讓嬰兒翻成俯臥，提高SIDS風險。"
+     }
     },
     {
      "en": "PKU screening after 24 hr of formula/human milk.",
-     "zh": "PKU篩檢於攝入配方奶或母乳24小時後進行。"
+     "zh": "PKU篩檢於攝入配方奶或母乳24小時後進行。",
+     "why": {
+      "en": "The PKU test checks how the newborn's body is processing dietary protein, so it only gives an accurate result once enough protein has actually been ingested — testing too early risks a false negative.",
+      "zh": "PKU篩檢是檢測新生兒代謝蛋白質的能力，因此必須攝取足夠蛋白質後才能測得準確結果——太早篩檢可能出現假陰性。"
+     }
     },
     {
      "en": "Newborns do not shiver; use brown fat. Heat loss: evaporation (dry), radiation (away from cold walls), convection (no drafts), conduction (warm surfaces). Cold stress leads to hypoxia, hypoglycemia and acidosis. Axillary temp q30 min for 2 hr, q4h to 24 hr.",
-     "zh": "新生兒不會顫抖，靠棕色脂肪產熱。散熱方式：蒸發（擦乾）、輻射（遠離冰冷牆面）、對流（避免風）、傳導（暖墊）。受寒會導致缺氧、低血糖與酸中毒。腋溫前2小時每30分鐘一次，至24小時每4小時。"
+     "zh": "新生兒不會顫抖，靠棕色脂肪產熱。散熱方式：蒸發（擦乾）、輻射（遠離冰冷牆面）、對流（避免風）、傳導（暖墊）。受寒會導致缺氧、低血糖與酸中毒。腋溫前2小時每30分鐘一次，至24小時每4小時。",
+     "why": {
+      "en": "Because newborns generate heat by metabolizing brown fat rather than shivering, cold stress burns through oxygen and glucose faster than shivering would in an older child — which is exactly how it tips into the hypoxia, hypoglycemia, and acidosis listed here.",
+      "zh": "由於新生兒靠代謝棕色脂肪而非顫抖來產熱，受寒時消耗氧氣與葡萄糖的速度比年長兒顫抖產熱更快——這正是為何受寒會導致此處所列的缺氧、低血糖與酸中毒。"
+     }
     },
     {
      "en": "Reflexes: rooting/sucking (3-4 mo), tonic neck (3-4 mo), palmar grasp (3-4 mo), plantar grasp (8 mo), Moro (gone by 6 mo; persistence abnormal), startle (4 mo), Babinski (1 yr), stepping (3-4 mo), crawling (6 wk). Absence of normal reflexes needs neurologic evaluation.",
-     "zh": "反射：尋乳／吸吮（3至4個月）、頸張力（3至4個月）、手掌抓握（3至4個月）、足底抓握（8個月）、擁抱反射Moro（6個月消失；持續為異常）、驚嚇（4個月）、巴賓斯基（1歲）、踏步（3至4個月）、爬行（6週）。正常反射缺失需神經評估。"
+     "zh": "反射：尋乳／吸吮（3至4個月）、頸張力（3至4個月）、手掌抓握（3至4個月）、足底抓握（8個月）、擁抱反射Moro（6個月消失；持續為異常）、驚嚇（4個月）、巴賓斯基（1歲）、踏步（3至4個月）、爬行（6週）。正常反射缺失需神經評估。",
+     "why": {
+      "en": "These reflexes fade on a predictable schedule as the cortex matures and takes over from primitive brainstem/spinal circuits, which is why a reflex that's missing when expected, or still present well past its usual age, both point to the same concern — and is exactly why an absent Moro reflex later in this chapter is a red flag for intraventricular hemorrhage.",
+      "zh": "這些反射會隨大腦皮質發育成熟、逐漸取代原始腦幹／脊髓反射迴路而依可預期的時程消失；因此，反射在該出現時缺失，或在該消失的年齡後仍持續存在，都代表同樣的疑慮——這也是為何本章後面提到莫羅反射消失會被視為腦室內出血的警訊。"
+     }
     }
    ],
    "pdf_pages": [
@@ -162,15 +238,27 @@
    "points": [
     {
      "en": "Match ID bands, transport infant in bassinet (never carry), verify staff badges, crib away from door, never leave infant unattended or alone on elevated surface.",
-     "zh": "核對手環、以嬰兒車運送（不可抱著走）、確認工作人員識別證、嬰兒床遠離門口、不可獨留嬰兒或放在高處。"
+     "zh": "核對手環、以嬰兒車運送（不可抱著走）、確認工作人員識別證、嬰兒床遠離門口、不可獨留嬰兒或放在高處。",
+     "why": {
+      "en": "Each of these closes a different opportunity an abductor, or an accident, could exploit — from a mismatched ID to an unattended infant near an exit — which is why hospitals train staff on all of them together rather than relying on any single precaution.",
+      "zh": "這些措施各自防堵不同的風險缺口——從手環不符到無人看管的嬰兒靠近出口——因此醫院會同時訓練所有這些防護措施，而非只依賴單一項。"
+     }
     },
     {
      "en": "Formula or human milk is sufficient for 4-6 months; do not microwave bottles. Bathe in warm room, clean to dirty, eyes inner to outer canthus. Dress newborn in one more layer than parents.",
-     "zh": "配方奶或母乳足以供應4至6個月；勿用微波爐加熱奶瓶。在溫暖房間沐浴，由乾淨到髒、眼睛由內眥往外。穿著比父母多一層。"
+     "zh": "配方奶或母乳足以供應4至6個月；勿用微波爐加熱奶瓶。在溫暖房間沐浴，由乾淨到髒、眼睛由內眥往外。穿著比父母多一層。",
+     "why": {
+      "en": "Microwaving a bottle heats unevenly, so it can leave scalding-hot pockets even when the outside feels fine; dressing the newborn in an extra layer compensates for the same inability to shiver and generate heat covered in the thermoregulation section above.",
+      "zh": "微波加熱奶瓶會造成受熱不均，即使瓶外觸感正常，裡面仍可能有燙口的熱點；新生兒比父母多穿一層，則是為了彌補前面體溫調節一節提到、新生兒無法靠顫抖產熱的缺陷。"
+     }
     },
     {
      "en": "Uncircumcised: never forcibly retract foreskin; separation completes by 3-6 years.",
-     "zh": "未割包皮：切勿強行翻開包皮；3至6歲自然分離。"
+     "zh": "未割包皮：切勿強行翻開包皮；3至6歲自然分離。",
+     "why": {
+      "en": "The foreskin and glans start as one fused layer of cells that separates naturally over years, so forcing retraction before that happens tears tissue that isn't ready to come apart — causing the pain, bleeding, and infection risk this point warns against.",
+      "zh": "包皮與龜頭最初是黏合在一起的，需經數年才自然分離，若在分離完成前強行翻開，會撕裂尚未準備分開的組織——這正是導致疼痛、出血與感染風險的原因。"
+     }
     }
    ],
    "pdf_pages": [
@@ -186,19 +274,35 @@
    "points": [
     {
      "en": "Preterm (<37 wk): apnea, hypothermia, poor suck, thin skin, lanugo; keep in warmer, monitor VS q2-4h, girth, weight. Postterm (>42 wk): hypoglycemia, dry cracked skin, long nails, meconium staining.",
-     "zh": "早產（<37週）：呼吸中止、低體溫、吸吮差、皮膚薄、胎毛多；置於保暖設備、每2至4小時測生命徵象、腹圍、體重。過期產（>42週）：低血糖、皮膚乾裂、指甲長、胎便染色。"
+     "zh": "早產（<37週）：呼吸中止、低體溫、吸吮差、皮膚薄、胎毛多；置於保暖設備、每2至4小時測生命徵象、腹圍、體重。過期產（>42週）：低血糖、皮膚乾裂、指甲長、胎便染色。",
+     "why": {
+      "en": "Nearly every preterm finding here traces back to one cause: every organ system, not just the lungs, is still immature. Postterm findings point the other way — a placenta starting to fail past 42 weeks means less glucose supply (hence hypoglycemia), while the skin changes just reflect more time spent in utero without the vernix that normally protects it.",
+      "zh": "早產兒幾乎所有的表現都源自同一個原因：不只肺部，全身各系統都尚未成熟。過期產兒的表現則方向相反——超過42週後胎盤功能開始衰退，葡萄糖供應減少（因此出現低血糖），皮膚變化則單純反映胎兒在子宮內停留更久，卻已失去原本保護皮膚的胎脂。"
+     }
     },
     {
      "en": "SGA (<=10th percentile) and LGA (>=90th): both at risk for hypoglycemia; SGA also polycythemia, LGA birth trauma.",
-     "zh": "SGA（小於等於第10百分位）與LGA（大於等於第90百分位）：皆有低血糖風險；SGA另有紅血球增多症，LGA有產傷風險。"
+     "zh": "SGA（小於等於第10百分位）與LGA（大於等於第90百分位）：皆有低血糖風險；SGA另有紅血球增多症，LGA有產傷風險。",
+     "why": {
+      "en": "SGA and LGA infants are hypoglycemic for opposite reasons — SGA infants simply never built up enough glycogen reserves, while LGA infants (often from maternal diabetes, covered later) had too much insulin circulating in utero, which crashes their glucose once the placental sugar supply is cut at delivery. SGA's extra red blood cells are the fetus's compensation for chronic low oxygen in utero; LGA's birth trauma risk is just a size mismatch with the pelvis.",
+      "zh": "SGA與LGA新生兒低血糖的原因恰好相反——SGA是因為根本沒有足夠時間累積肝糖儲備，而LGA（常見於糖尿病母親，詳見後文）則是子宮內胰島素濃度過高，出生後臍帶剪斷、母體糖分供應中斷，血糖便迅速下降。SGA紅血球增多是胎兒對子宮內長期缺氧的代償；LGA的產傷風險則單純是體型與產道大小不匹配。"
+     }
     },
     {
      "en": "RDS: surfactant deficiency; grunting, flaring, seesaw breathing; surfactant therapy, lowest effective oxygen, eye exam for ROP; side/back position, neck slightly extended.",
-     "zh": "呼吸窘迫症候群：缺乏表面張力素；呻吟、鼻翼搧動、蹺蹺板式呼吸；給予表面張力素、使用最低有效氧濃度、檢查視網膜病變；側臥或仰臥、頸部微伸。"
+     "zh": "呼吸窘迫症候群：缺乏表面張力素；呻吟、鼻翼搧動、蹺蹺板式呼吸；給予表面張力素、使用最低有效氧濃度、檢查視網膜病變；側臥或仰臥、頸部微伸。",
+     "why": {
+      "en": "Without surfactant, alveoli tend to collapse between breaths, so grunting (exhaling against a partly closed glottis) and the seesaw chest-abdomen pattern are the newborn's own attempt to keep some pressure in the lungs. Oxygen is kept at the lowest effective level, and an eye exam is scheduled, because the supplemental oxygen used to treat RDS is itself the main risk factor for the retinopathy of prematurity covered next in this chapter.",
+      "zh": "缺乏表面張力素時，肺泡在兩次呼吸之間容易塌陷，因此呻吟聲（對著半閉聲門呼氣）與蹺蹺板式呼吸其實是新生兒自己試圖維持肺內壓力的方式。給予最低有效氧濃度並安排眼科檢查，是因為治療RDS所用的補充氧氣，正是本章接下來會提到的早產兒視網膜病變的主要危險因子。"
+     }
     },
     {
      "en": "Meconium aspiration: term/postterm, yellow-green staining; suction if depressed. BPD: oxygen-dependent >28 days. TTN: retained lung fluid, resolves in 24-48 hr.",
-     "zh": "胎便吸入：足月／過期產、黃綠染色；若活力差需氣管內抽吸。支氣管肺發育不良：依賴氧氣超過28天。暫時性呼吸急促：肺液吸收不全，24至48小時消退。"
+     "zh": "胎便吸入：足月／過期產、黃綠染色；若活力差需氣管內抽吸。支氣管肺發育不良：依賴氧氣超過28天。暫時性呼吸急促：肺液吸收不全，24至48小時消退。",
+     "why": {
+      "en": "Meconium released into the amniotic fluid before birth, often from fetal stress, gets aspirated with the first breaths and physically plugs small airways — a patchy, obstructive problem distinct from RDS's diffuse surfactant deficiency. BPD is essentially the lung injury left behind by the prolonged oxygen and ventilation often used to treat RDS, which is why it's defined by how long oxygen dependence lasts rather than by one test.",
+      "zh": "胎便在出生前因胎兒壓力等因素釋入羊水，隨第一口呼吸被吸入並阻塞小氣道，造成與RDS瀰漫性表面張力素缺乏不同的局部阻塞性問題。支氣管肺發育不良本質上是治療RDS時長期使用氧氣與呼吸器所遺留的肺部損傷，這也是為何它以依賴氧氣的時間長短來定義，而非單一檢測。"
+     }
     }
    ],
    "pdf_pages": [
@@ -215,15 +319,27 @@
    "points": [
     {
      "en": "IVH: prematurity, RDS; absent Moro, lethargy, apnea, shrill cry, seizures; midline head, elevate 30 degrees.",
-     "zh": "腦室內出血：早產、RDS；莫羅反射減弱或消失、嗜睡、呼吸中止、尖叫、抽搐；頭保持中線、抬高30度。"
+     "zh": "腦室內出血：早產、RDS；莫羅反射減弱或消失、嗜睡、呼吸中止、尖叫、抽搐；頭保持中線、抬高30度。",
+     "why": {
+      "en": "Keeping the head midline and elevated 30 degrees reduces venous pressure in the brain, limiting further bleeding — and because the Moro reflex normally stays present until about 6 months (see the reflexes above), its sudden disappearance here is a red flag rather than an expected, age-related loss.",
+      "zh": "頭保持中線並抬高30度能降低腦部靜脈壓力，減少出血進一步擴大——而由於莫羅反射正常應持續至約6個月大才消失（見前面反射一節），此處反射突然消失屬於警訊，而非正常的年齡性消退。"
+     }
     },
     {
      "en": "ROP: prematurity and prolonged oxygen; leukocoria; laser treatment.",
-     "zh": "早產兒視網膜病變：早產與長期用氧；白瞳症；雷射治療。"
+     "zh": "早產兒視網膜病變：早產與長期用氧；白瞳症；雷射治療。",
+     "why": {
+      "en": "Immature retinal blood vessels respond to high oxygen levels by growing abnormally once oxygen drops back down, so the risk comes specifically from oxygen exposure in a retina that hasn't finished developing its vessels — which is exactly why keeping oxygen at the lowest effective level (noted earlier for RDS) also helps prevent this.",
+      "zh": "尚未發育完全的視網膜血管，在暴露於高濃度氧氣後、氧氣濃度再下降時會異常增生，因此風險特別來自血管尚未發育完整的視網膜暴露於氧氣——這也是為何前面提到將氧氣維持在最低有效濃度（RDS處置）同時也有助於預防此病。"
+     }
     },
     {
      "en": "NEC: day 4-10, preterm; girth increase, absent bowel sounds, bile-stained vomit, bloody stool. No rectal temps; hold feeds, OG decompression, IV antibiotics and fluids.",
-     "zh": "壞死性腸炎：第4至10天、早產兒；腹圍增加、腸音減弱或消失、膽汁性嘔吐、血便。不測肛溫；禁食、胃管減壓、靜脈抗生素與輸液。"
+     "zh": "壞死性腸炎：第4至10天、早產兒；腹圍增加、腸音減弱或消失、膽汁性嘔吐、血便。不測肛溫；禁食、胃管減壓、靜脈抗生素與輸液。",
+     "why": {
+      "en": "Rectal temperatures are avoided because the bowel wall in NEC is already inflamed and fragile, and a rigid thermometer risks perforating it — the same perforation that the vital-sign monitoring here is watching for.",
+      "zh": "避免量肛溫是因為壞死性腸炎的腸壁已發炎且脆弱，堅硬的體溫計可能造成腸壁穿孔——這正是此處監測生命徵象所要提早發現的併發症。"
+     }
     }
    ],
    "pdf_pages": [
@@ -238,23 +354,43 @@
    "points": [
     {
      "en": "Evaluate bilirubin >12 mg/dL in term infant; kernicterus is the danger. Jaundice spreads head to toe; check in natural light with blanching. Early frequent feeding (every 2-4 hr; continue breastfeeding).",
-     "zh": "足月兒膽紅素大於12 mg/dL需評估；怕核黃疸。黃疸由頭向腳擴散；於自然光下按壓皮膚檢查。早期頻繁餵食（每2至4小時；持續哺乳）。"
+     "zh": "足月兒膽紅素大於12 mg/dL需評估；怕核黃疸。黃疸由頭向腳擴散；於自然光下按壓皮膚檢查。早期頻繁餵食（每2至4小時；持續哺乳）。",
+     "why": {
+      "en": "Unconjugated bilirubin is fat-soluble and can cross into the brain and deposit in brain cells (kernicterus), which is why it's treated as dangerous rather than just a cosmetic finding.",
+      "zh": "未結合型膽紅素具脂溶性，可穿入腦部並沉積於腦細胞（核黃疸），這也是為何它被視為危險而非單純外觀問題。"
+     }
     },
     {
      "en": "Phototherapy: expose skin, cover genitals, eye shields (remove each shift), photometer, extra fluids, skin temp, loose green stools, bronze baby syndrome, reposition q2h, turn lights off before drawing bilirubin, watch for rebound.",
-     "zh": "光照療法：暴露皮膚、遮蓋生殖器、戴眼罩（每班移除檢查）、光度計、增加水分、監測皮膚溫度、綠色稀便、青銅寶寶症候群、每2小時翻身、抽血前關燈、注意反彈性升高。"
+     "zh": "光照療法：暴露皮膚、遮蓋生殖器、戴眼罩（每班移除檢查）、光度計、增加水分、監測皮膚溫度、綠色稀便、青銅寶寶症候群、每2小時翻身、抽血前關燈、注意反彈性升高。",
+     "why": {
+      "en": "Phototherapy works by converting the fat-soluble bilirubin deposited in the skin into water-soluble forms that can be excreted without liver conjugation — which is why so much of this list is about maximizing and accurately measuring light exposure, while still shielding the eyes and genitals from it.",
+      "zh": "光照療法的原理是將沉積於皮膚、具脂溶性的膽紅素轉化為可直接排出體外的水溶性形式，不需經肝臟結合——這也是為何這裡大部分措施都在於最大化並準確測量光照劑量，同時仍遮蔽眼睛與生殖器。"
+     }
     },
     {
      "en": "Erythroblastosis fetalis: Rh-negative mother, Rh-positive fetus; jaundice before 24 hr, anemia, edema; RhoGAM within 72 hr; exchange transfusion.",
-     "zh": "胎兒母細胞增多症：Rh陰性母親、Rh陽性胎兒；24小時內黃疸、貧血、水腫；72小時內給RhoGAM；換血治療。"
+     "zh": "胎兒母細胞增多症：Rh陰性母親、Rh陽性胎兒；24小時內黃疸、貧血、水腫；72小時內給RhoGAM；換血治療。",
+     "why": {
+      "en": "Maternal anti-Rh antibodies cross the placenta and destroy the fetus's Rh-positive red blood cells, which is both why jaundice shows up unusually early from the rapid hemolysis and why RhoGAM is given — not to treat this pregnancy, but to stop the mother's immune system from ever making those antibodies before a future one.",
+      "zh": "母體的抗Rh抗體通過胎盤破壞胎兒的Rh陽性紅血球，這解釋了為何黃疸會因快速溶血而異常提早出現；給予RhoGAM的目的也不是治療這次懷孕，而是阻止母體免疫系統在下一次懷孕前產生這些抗體。"
+     }
     },
     {
      "en": "Sepsis (e.g., group B strep): pallor, temperature instability, poor feeding, apnea, distention; cultures, antibiotics, warmth.",
-     "zh": "敗血症（如B群鏈球菌）：蒼白、體溫不穩、吸吮差、呼吸中止、腹脹；做培養、給抗生素、保暖。"
+     "zh": "敗血症（如B群鏈球菌）：蒼白、體溫不穩、吸吮差、呼吸中止、腹脹；做培養、給抗生素、保暖。",
+     "why": {
+      "en": "Temperature instability rather than a clear fever is typical because a newborn's immature thermoregulation can't reliably mount a fever response to infection, so sepsis is just as likely to show up as hypothermia.",
+      "zh": "敗血症常以體溫不穩而非明顯發燒呈現，是因為新生兒體溫調節機制尚未成熟，無法穩定對感染產生發燒反應，因此也可能表現為體溫過低。"
+     }
     },
     {
      "en": "Congenital syphilis: hepatosplenomegaly, palmar rash, snuffles; penicillin; contact precautions; gloves until 24 hr of antibiotics.",
-     "zh": "先天性梅毒：肝脾腫大、手掌皮疹、鼻塞（snuffles）；青黴素；接觸隔離；抗生素24小時內戴手套。"
+     "zh": "先天性梅毒：肝脾腫大、手掌皮疹、鼻塞（snuffles）；青黴素；接觸隔離；抗生素24小時內戴手套。",
+     "why": {
+      "en": "Gloves stay on until antibiotics have had 24 hours to work because the spirochete can still be present and transmissible in lesion secretions until then — the same contagious-until-treated logic used for other newborn infections in this chapter.",
+      "zh": "戴手套需持續到抗生素治療滿24小時，因為在此之前病灶分泌物中的梅毒螺旋體仍可能具傳染性——這與本章其他新生兒感染「治療前仍具傳染性」的邏輯相同。"
+     }
     }
    ],
    "pdf_pages": [
@@ -272,27 +408,51 @@
    "points": [
     {
      "en": "Addicted newborn: irritable, tremors, hypertonic, high-pitched cry, sneezing, poor feeding, fist-sucking, seizures. Swaddle, dim quiet room, small frequent feeds, seizure precautions.",
-     "zh": "藥物成癮新生兒：易怒、顫抖、肌張力高、高頻哭聲、打噴嚏、吸吮差、吸拳頭、抽搐。包裹、昏暗安靜環境、少量多餐、癲癇防護。"
+     "zh": "藥物成癮新生兒：易怒、顫抖、肌張力高、高頻哭聲、打噴嚏、吸吮差、吸拳頭、抽搐。包裹、昏暗安靜環境、少量多餐、癲癇防護。",
+     "why": {
+      "en": "These signs are the newborn's nervous system in withdrawal from a drug it had become dependent on in utero, which is why the interventions all aim to lower sensory input — a quieter, dimmer, more contained environment means less stimulation to trigger further irritability or seizures.",
+      "zh": "這些表現是新生兒神經系統對子宮內已產生依賴的藥物產生戒斷反應，因此處置重點都在降低感官刺激——安靜、昏暗、被包裹的環境能減少誘發更多易怒或抽搐的刺激。"
+     }
     },
     {
      "en": "FASD: short palpebral fissures, thin upper lip, flat philtrum and midface, abnormal palmar creases, heart defects; priority is feeding and weight gain monitoring, low stimulation.",
-     "zh": "胎兒酒精譜系障礙：眼裂短、上唇薄、人中平坦、中臉扁平、手掌紋異常、心臟缺損；優先監測餵食與體重，減少刺激。"
+     "zh": "胎兒酒精譜系障礙：眼裂短、上唇薄、人中平坦、中臉扁平、手掌紋異常、心臟缺損；優先監測餵食與體重，減少刺激。",
+     "why": {
+      "en": "Alcohol's effect on the developing brain often leaves these infants with an uncoordinated suck-swallow reflex, so feeding and weight gain become the most urgent, actionable concern — ahead of the facial features and heart defects, which are fixed findings rather than something nursing care can change.",
+      "zh": "酒精對發育中腦部的影響，常使這些嬰兒吸吮與吞嚥反射協調不良，因此餵食與體重增加是最迫切、且護理可介入改善的問題——相較之下，臉部特徵與心臟缺損屬於已固定的表現，非護理措施所能改變。"
+     }
     },
     {
      "en": "HIV-exposed newborn: standard precautions, no breastfeeding/chest-feeding, clean skin before injections, no circumcision until status known, PJP prophylaxis, antiretrovirals 6 weeks, delay live vaccines.",
-     "zh": "HIV暴露新生兒：標準防護、不哺乳、注射前清潔皮膚、確定感染狀態前不做包皮環切、預防肺囊蟲肺炎、抗反轉錄病毒藥物6週、延後活性疫苗。"
+     "zh": "HIV暴露新生兒：標準防護、不哺乳、注射前清潔皮膚、確定感染狀態前不做包皮環切、預防肺囊蟲肺炎、抗反轉錄病毒藥物6週、延後活性疫苗。",
+     "why": {
+      "en": "Live vaccines are delayed because the infant's actual HIV status isn't confirmed yet — giving a live vaccine to a truly infected, immunocompromised infant could cause the real disease instead of safe immunity.",
+      "zh": "延後接種活性疫苗是因為嬰兒實際的HIV感染狀態尚未確認——若對真正已感染、免疫力低下的嬰兒接種活性疫苗，可能引發真正的疾病，而非產生安全的免疫力。"
+     }
     },
     {
      "en": "Infant of diabetic mother: large, puffy, hypoglycemia, hyperbilirubinemia, RDS, hypocalcemia, birth trauma. Early feeding, glucose monitoring.",
-     "zh": "糖尿病母親的新生兒：體型大、浮腫、低血糖、高膽紅素血症、RDS、低血鈣、產傷。儘早餵食並監測血糖。"
+     "zh": "糖尿病母親的新生兒：體型大、浮腫、低血糖、高膽紅素血症、RDS、低血鈣、產傷。儘早餵食並監測血糖。",
+     "why": {
+      "en": "Maternal hyperglycemia crosses the placenta and drives the fetus's own pancreas to oversecrete insulin; that same fetal hyperinsulinism both builds excess fat (the large, puffy appearance, as with LGA infants above) and then crashes the glucose level once the placental sugar supply is cut at birth — which is why hypoglycemia, not size, is the priority.",
+      "zh": "母體高血糖會通過胎盤，刺激胎兒自身胰臟分泌過量胰島素；這種胎兒高胰島素血症同時造成脂肪堆積（體型大、浮腫，如前述LGA新生兒），也會在出生後母體糖分供應中斷時使血糖驟降——這正是為何低血糖而非體型大小才是處置的優先重點。"
+     }
     },
     {
      "en": "Hypoglycemia <45 mg/dL (normal 45-60 day 1; 50-90 after): jitteriness, high-pitched cry, apnea, seizures; early feeds or IV glucose.",
-     "zh": "低血糖小於45 mg/dL（第1天正常45至60；之後50至90）：顫抖、高頻哭聲、呼吸中止、抽搐；儘早餵食或靜脈給葡萄糖。"
+     "zh": "低血糖小於45 mg/dL（第1天正常45至60；之後50至90）：顫抖、高頻哭聲、呼吸中止、抽搐；儘早餵食或靜脈給葡萄糖。",
+     "why": {
+      "en": "The newborn brain relies almost entirely on glucose for fuel and has little reserve, so even a brief drop below these thresholds can produce the jitteriness, cry changes, and seizures listed here — the same glucose-starved mechanism behind the cold-stress and SGA/LGA hypoglycemia described earlier in this chapter.",
+      "zh": "新生兒腦部幾乎完全依賴葡萄糖作為能量來源，儲備量也很少，因此血糖短暫低於這些門檻就可能出現此處列出的顫抖、哭聲改變與抽搐——這與本章前面提到的受寒壓力及SGA/LGA低血糖，是同一種「腦部缺乏葡萄糖」的機轉。"
+     }
     },
     {
      "en": "Hypothyroidism: thick protruding tongue, hoarse cry, low tone, abdominal distention; thyroid replacement.",
-     "zh": "甲狀腺低下：舌大突出、哭聲沙啞、肌張力低、腹脹；甲狀腺素補充。"
+     "zh": "甲狀腺低下：舌大突出、哭聲沙啞、肌張力低、腹脹；甲狀腺素補充。",
+     "why": {
+      "en": "Thyroid hormone drives the body's overall metabolic rate and tissue maturation, so its deficiency slows multiple systems at once — the sluggish gut (distention), low muscle tone, and puffy, thick-tongued appearance all trace back to that single underlying cause.",
+      "zh": "甲狀腺素驅動全身代謝速率與組織成熟，因此其缺乏會同時拖慢多個系統——腸道蠕動變慢（腹脹）、肌張力低，以及浮腫、舌頭肥厚的外觀，都源自同一個根本原因。"
+     }
     }
    ],
    "pdf_pages": [
@@ -309,15 +469,27 @@
    "points": [
     {
      "en": "Mild obstruction: good air exchange, forceful cough; do not interfere. Severe: weak/no cough, high-pitched or no sound, cyanosis, cannot cry.",
-     "zh": "輕度阻塞：氣體交換良好、有力咳嗽；不要干預。重度：咳嗽無力或無聲、高頻或無聲音、發紺、無法哭。"
+     "zh": "輕度阻塞：氣體交換良好、有力咳嗽；不要干預。重度：咳嗽無力或無聲、高頻或無聲音、發紺、無法哭。",
+     "why": {
+      "en": "A forceful cough is the body's own most effective way to clear an object, so interfering with it could push the object deeper; severe obstruction's silence and lack of cough mean air isn't moving at all, so coughing can't work and someone must intervene immediately.",
+      "zh": "有力的咳嗽是身體自行清除異物最有效的方式，若此時干預反而可能把異物推得更深；重度阻塞的無聲與無法咳嗽，代表空氣完全無法流動，咳嗽已無效，必須立即介入處理。"
+     }
     },
     {
      "en": "Severe: 5 back slaps (head lower than chest, supported on forearm), then 5 chest thrusts (lower half of sternum); repeat; no blind finger sweeps; if unresponsive call for help and start CPR.",
-     "zh": "重度：5次背部拍擊（頭低於胸，以前臂支撐），再5次胸部推擠（胸骨下半）；重複進行；不可盲目手指清除；若無反應則求救並開始CPR。"
+     "zh": "重度：5次背部拍擊（頭低於胸，以前臂支撐），再5次胸部推擠（胸骨下半）；重複進行；不可盲目手指清除；若無反應則求救並開始CPR。",
+     "why": {
+      "en": "Infants get chest thrusts instead of adult-style abdominal thrusts because their abdominal organs, especially the liver, sit higher and are more exposed to injury; blind finger sweeps are avoided because without seeing the object, a finger can just as easily push it farther into the airway.",
+      "zh": "嬰兒使用胸部推擠而非成人式的腹部推擠，是因為嬰兒腹腔器官（尤其肝臟）位置較高、更容易受傷；盲目手指清除則因看不到異物位置，反而可能將異物推得更深入呼吸道，因此應避免。"
+     }
     },
     {
      "en": "Infant pulse check: brachial artery; infant = 1 year or younger.",
-     "zh": "嬰兒脈搏檢查：肱動脈；嬰兒指1歲或以下。"
+     "zh": "嬰兒脈搏檢查：肱動脈；嬰兒指1歲或以下。",
+     "why": {
+      "en": "The brachial artery is used instead of the carotid because an infant's short, chubby neck makes the carotid pulse hard to feel reliably.",
+      "zh": "嬰兒頸部短且有脂肪，不易準確觸摸到頸動脈搏動，因此改以肱動脈作為脈搏檢查部位。"
+     }
     }
    ],
    "pdf_pages": [
