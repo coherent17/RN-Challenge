@@ -21,11 +21,19 @@
     },
     {
      "en": "Pituitary is the master gland: anterior lobe makes ACTH, TSH, FSH, LH, GH, prolactin, MSH; posterior lobe stores oxytocin and ADH (vasopressin) made by the hypothalamus.",
-     "zh": "腦下垂體為主控腺體：前葉分泌ACTH、TSH、FSH、LH、GH、泌乳素、MSH；後葉儲存下視丘製造的oxytocin與ADH（vasopressin）。"
+     "zh": "腦下垂體為主控腺體：前葉分泌ACTH、TSH、FSH、LH、GH、泌乳素、MSH；後葉儲存下視丘製造的oxytocin與ADH（vasopressin）。",
+     "why": {
+      "en": "The posterior pituitary is not an independent gland but an extension of hypothalamic neurons, so it only stores and releases hormones made elsewhere — which is why damage to the hypothalamus itself, not just the pituitary, can disrupt ADH and oxytocin release.",
+      "zh": "後葉並非獨立腺體，而是下視丘神經元的延伸，因此它只是儲存並釋放別處製造的荷爾蒙；這也是為何即使下視丘本身受損，而非腦下垂體受損，也會影響ADH與催產素的釋放。"
+     }
     },
     {
      "en": "Adrenal cortex: glucocorticoids (cortisol) and mineralocorticoids (aldosterone: sodium retention, potassium excretion); medulla: epinephrine and norepinephrine.",
-     "zh": "腎上腺皮質：糖皮質素（cortisol）與礦物皮質素（aldosterone：留鈉排鉀）；髓質：epinephrine與norepinephrine。"
+     "zh": "腎上腺皮質：糖皮質素（cortisol）與礦物皮質素（aldosterone：留鈉排鉀）；髓質：epinephrine與norepinephrine。",
+     "why": {
+      "en": "Aldosterone achieves sodium retention and potassium excretion by driving a sodium-for-potassium exchange in the kidney's distal tubule and collecting duct, which is the same mechanism that makes aldosterone excess cause hypokalemia and aldosterone deficiency cause hyperkalemia.",
+      "zh": "Aldosterone是透過在腎臟遠曲小管與集尿管驅動鈉與鉀的交換而達到留鈉排鉀的效果，這也正是aldosterone過多造成低血鉀、不足造成高血鉀的同一機制。"
+     }
     },
     {
      "en": "Thyroid makes T3, T4 and calcitonin; parathyroid makes PTH (calcium and phosphorus); pancreas makes insulin and glucagon.",
@@ -33,7 +41,11 @@
     },
     {
      "en": "Negative feedback: rising target-gland hormone suppresses releasing hormones.",
-     "zh": "負回饋：標的腺體荷爾蒙上升會抑制其釋放荷爾蒙。"
+     "zh": "負回饋：標的腺體荷爾蒙上升會抑制其釋放荷爾蒙。",
+     "why": {
+      "en": "Because this feedback loop depends on the target gland responding normally, a tumor that secretes hormone autonomously escapes it entirely — which is exactly why suppression tests, such as overnight dexamethasone suppression, can reveal autonomous hyperfunction that normal regulation would otherwise have shut off.",
+      "zh": "由於這個負回饋迴路仰賴標的腺體正常反應，若腫瘤自主分泌荷爾蒙便會完全逃脫此調控；這正是為何夜間dexamethasone抑制試驗等抑制試驗，能揪出原本應被正常調控抑制、卻未被抑制的自主性功能亢進。"
+     }
     }
    ],
    "pdf_pages": [
@@ -49,27 +61,51 @@
    "points": [
     {
      "en": "Stimulation tests check for hypofunction (hormone fails to rise); suppression tests check for hyperfunction (hormone fails to fall). Overnight dexamethasone suppression helps identify Cushing's.",
-     "zh": "刺激試驗檢查功能低下（荷爾蒙未上升）；抑制試驗檢查功能亢進（荷爾蒙未下降）。夜間dexamethasone抑制試驗用於辨別庫欣氏症。"
+     "zh": "刺激試驗檢查功能低下（荷爾蒙未上升）；抑制試驗檢查功能亢進（荷爾蒙未下降）。夜間dexamethasone抑制試驗用於辨別庫欣氏症。",
+     "why": {
+      "en": "Dexamethasone normally suppresses pituitary ACTH release through negative feedback, lowering cortisol; failure of cortisol to fall shows the excess is being driven by a source that doesn't respond to normal feedback, such as a pituitary or adrenal tumor, which is how the test distinguishes Cushing's disease from normal regulation.",
+      "zh": "Dexamethasone正常會透過負回饋抑制腦下垂體ACTH釋放，使cortisol下降；若cortisol未如預期下降，代表過多的皮質醇來自不受正常回饋調控的來源（如腦下垂體或腎上腺腫瘤），這就是此試驗能辨別庫欣氏症與正常調控的原理。"
+     }
     },
     {
      "en": "Radioactive iodine uptake: about 3-19% at 2-4 hours, 11-30% at 24 hours; high in hyperthyroidism; contraindicated in pregnancy.",
-     "zh": "放射性碘攝取：2-4小時約3-19%、24小時約11-30%；甲亢時升高；懷孕禁用。"
+     "zh": "放射性碘攝取：2-4小時約3-19%、24小時約11-30%；甲亢時升高；懷孕禁用。",
+     "why": {
+      "en": "Uptake reflects how avidly the thyroid gland is trapping iodine to build new hormone, so an overactive gland pulls in more iodine (high uptake) while a gland already saturated with iodine, suppressed, or failing pulls in less, explaining the opposite patterns seen in hyperthyroidism versus iodine excess or hypothyroidism.",
+      "zh": "攝取率反映甲狀腺吸收碘以製造新荷爾蒙的積極程度，因此過度活躍的甲狀腺會吸收更多碘（攝取率升高），而已經碘飽和、受抑制或功能衰退的甲狀腺吸收較少，這也說明甲亢與碘過量或甲低呈現相反的檢查結果。"
+     }
     },
     {
      "en": "Total T4 5-12 mcg/dL; free T4 0.8-2.8 ng/dL; TSH 0.5-5.0 mIU/L: high TSH = primary hypothyroidism; low TSH = hyperthyroidism or secondary hypothyroidism.",
-     "zh": "總T4 5-12 mcg/dL；游離T4 0.8-2.8 ng/dL；TSH 0.5-5.0 mIU/L：TSH高=原發性甲低；TSH低=甲亢或次發性甲低。"
+     "zh": "總T4 5-12 mcg/dL；游離T4 0.8-2.8 ng/dL；TSH 0.5-5.0 mIU/L：TSH高=原發性甲低；TSH低=甲亢或次發性甲低。",
+     "why": {
+      "en": "TSH rises when the thyroid itself fails, because losing negative feedback lets the pituitary keep pouring out TSH trying to drive a gland that can't respond; TSH falls when hormone is already excessive (feedback shuts TSH off) or when the problem lies in the pituitary itself and it can't produce TSH at all.",
+      "zh": "當甲狀腺本身功能衰退時，因失去負回饋，腦下垂體會持續大量分泌TSH試圖驅動一個已無法反應的腺體，故TSH上升；而當荷爾蒙已經過多（回饋關閉TSH分泌）或問題出在腦下垂體本身無法製造TSH時，TSH便會下降。"
+     }
     },
     {
      "en": "Thyroid scan: avoid iodine-containing meds and contrast; NPO after midnight; contraindicated in pregnancy; fine needle aspiration for cytology.",
-     "zh": "甲狀腺掃描：避免含碘藥物與顯影劑；午夜後禁食；懷孕禁用；細針抽吸做細胞學檢查。"
+     "zh": "甲狀腺掃描：避免含碘藥物與顯影劑；午夜後禁食；懷孕禁用；細針抽吸做細胞學檢查。",
+     "why": {
+      "en": "Exogenous iodine from medications or contrast floods the gland and dilutes the radioactive tracer's uptake, producing a falsely low reading that no longer reflects the thyroid's true level of activity.",
+      "zh": "藥物或顯影劑中的外源性碘會灌滿腺體並稀釋放射性追蹤劑的攝取量，導致檢查結果假性偏低，無法反映甲狀腺真正的活性狀態。"
+     }
     },
     {
      "en": "HbA1c reflects glucose control over about 90 days, no fasting needed, normal under 6% in adults without diabetes.",
-     "zh": "HbA1c反映約90天血糖控制，無需空腹，無糖尿病成人正常小於6%。"
+     "zh": "HbA1c反映約90天血糖控制，無需空腹，無糖尿病成人正常小於6%。",
+     "why": {
+      "en": "Glucose binds irreversibly to hemoglobin for the entire lifespan of the red blood cell, so HbA1c reflects the average glucose exposure over roughly the preceding 90 days rather than the level at any single moment, which is why no fasting is required.",
+      "zh": "葡萄糖會與血紅素不可逆地結合，並持續存在於紅血球整個生命週期中，因此HbA1c反映的是過去約90天的平均血糖暴露，而非單一時間點的數值，這也是為何檢查無需空腹。"
+     }
     },
     {
      "en": "24-hour urine VMA, metanephrines and catecholamines for pheochromocytoma.",
-     "zh": "24小時尿液VMA、甲氧基腎上腺素與兒茶酚胺用於診斷嗜鉻細胞瘤。"
+     "zh": "24小時尿液VMA、甲氧基腎上腺素與兒茶酚胺用於診斷嗜鉻細胞瘤。",
+     "why": {
+      "en": "VMA, metanephrines and catecholamines are breakdown products of the excess catecholamines the tumor secretes, so their accumulation in a 24-hour urine collection reflects ongoing tumor activity even between the paroxysmal hypertensive episodes.",
+      "zh": "VMA、甲氧基腎上腺素與兒茶酚胺是腫瘤分泌過多兒茶酚胺的代謝產物，因此24小時尿液中累積的量能反映腫瘤持續的活性，即使在陣發性高血壓發作之間也能測得。"
+     }
     }
    ],
    "pdf_pages": [
@@ -85,19 +121,35 @@
    "points": [
     {
      "en": "Hypopituitarism: low GH, gonadotropins, TSH, ACTH or ADH from tumor, trauma, stroke; fatigue, low BP, infertility, headache and visual defects with tumors; replace deficient hormones.",
-     "zh": "腦下垂體功能低下：腫瘤、外傷、中風造成GH、性腺激素、TSH、ACTH或ADH不足；疲倦、低血壓、不孕，腫瘤可致頭痛與視野缺損；補充缺乏荷爾蒙。"
+     "zh": "腦下垂體功能低下：腫瘤、外傷、中風造成GH、性腺激素、TSH、ACTH或ADH不足；疲倦、低血壓、不孕，腫瘤可致頭痛與視野缺損；補充缺乏荷爾蒙。",
+     "why": {
+      "en": "Pituitary tumors sit directly beneath the optic chiasm, so as they enlarge they compress the crossing optic nerve fibers, which is why headache and visual field defects, not just hormone deficiency, point to a tumor as the cause of hypopituitarism.",
+      "zh": "腦下垂體腫瘤位於視交叉正下方，腫瘤增大時會壓迫交叉的視神經纖維，這也是為何頭痛與視野缺損，而不只是荷爾蒙不足，會提示腫瘤是腦下垂體功能低下的原因。"
+     }
     },
     {
      "en": "Acromegaly (excess GH in adults): large hands/feet, jaw protrusion, joint pain, oily skin, sweating, hypertension, heart disease, sleep apnea, hyperglycemia, colon polyps.",
-     "zh": "肢端肥大症（成人GH過多）：手腳增大、下顎突出、關節痛、油性皮膚、多汗、高血壓、心臟病、睡眠呼吸中止、高血糖、大腸息肉。"
+     "zh": "肢端肥大症（成人GH過多）：手腳增大、下顎突出、關節痛、油性皮膚、多汗、高血壓、心臟病、睡眠呼吸中止、高血糖、大腸息肉。",
+     "why": {
+      "en": "In adults the epiphyseal growth plates are already fused, so excess GH can no longer increase height; instead it thickens bone and soft tissue in the hands, feet and jaw, which is why acromegaly enlarges body parts rather than producing the tall stature seen when GH excess occurs before puberty (gigantism).",
+      "zh": "成人的骨骺生長板已閉合，過多的GH無法再增加身高，而是使手、腳與下顎的骨骼與軟組織增厚，這也是為何肢端肥大症表現為肢端增大，而非青春期前GH過多所造成的巨人症身高增加。"
+     }
     },
     {
      "en": "Hypophysectomy: transsphenoidal approach preferred; complications CSF leak, infection, diabetes insipidus, hypopituitarism.",
-     "zh": "腦下垂體切除：偏好經蝶竇途徑；併發症為腦脊髓液漏、感染、尿崩症、腦下垂體功能低下。"
+     "zh": "腦下垂體切除：偏好經蝶竇途徑；併發症為腦脊髓液漏、感染、尿崩症、腦下垂體功能低下。",
+     "why": {
+      "en": "Approaching through the nose and sphenoid sinus avoids opening the skull and retracting the brain, lowering the risk of bleeding and infection seen with craniotomy, but it does create a direct path from the nasal cavity to the space around the brain, which is why CSF leak is a specific risk of this route.",
+      "zh": "經鼻腔與蝶竇的手術途徑不需開顱或牽拉腦組織，降低了開顱手術的出血與感染風險，但也因此在鼻腔與腦周空間間形成直接通道，這就是為何腦脊髓液漏是此手術途徑特有的風險。"
+     }
     },
     {
      "en": "Postop: HOB elevated, avoid sneezing, coughing, blowing nose, straining; no toothbrush early; report clear nasal drainage (test for glucose), monitor urine output; lifelong ADH, cortisol, thyroid replacement if entire gland removed.",
-     "zh": "術後：抬高床頭，避免打噴嚏、咳嗽、擤鼻、用力；早期不刷牙；通報清澈鼻液（檢測葡萄糖）、監測尿量；全切除需終身補充ADH、cortisol、甲狀腺素。"
+     "zh": "術後：抬高床頭，避免打噴嚏、咳嗽、擤鼻、用力；早期不刷牙；通報清澈鼻液（檢測葡萄糖）、監測尿量；全切除需終身補充ADH、cortisol、甲狀腺素。",
+     "why": {
+      "en": "Straining, coughing or sneezing raises intracranial pressure right at the surgical opening near the sella turcica, risking bleeding or a CSF leak; clear nasal drainage that tests positive for glucose signals CSF rather than ordinary nasal mucus, because CSF (unlike nasal secretions) normally contains glucose.",
+      "zh": "用力、咳嗽或打噴嚏會在靠近蝶鞍的手術開口處升高顱內壓，增加出血或腦脊髓液漏的風險；清澈鼻液若葡萄糖檢測陽性，代表的是腦脊髓液而非一般鼻黏液，因為腦脊髓液（不同於鼻腔分泌物）本身含有葡萄糖。"
+     }
     }
    ],
    "pdf_pages": [
@@ -113,19 +165,35 @@
    "points": [
     {
      "en": "Diabetes insipidus: too little ADH (central) or kidney non-response (nephrogenic); large volumes of dilute urine, polydipsia, dehydration, low specific gravity, hypotension, tachycardia.",
-     "zh": "尿崩症：ADH不足（中樞性）或腎臟無反應（腎因性）；大量稀釋尿、多渴、脫水、尿比重低、低血壓、心搏過速。"
+     "zh": "尿崩症：ADH不足（中樞性）或腎臟無反應（腎因性）；大量稀釋尿、多渴、脫水、尿比重低、低血壓、心搏過速。",
+     "why": {
+      "en": "Without ADH acting on them (or if they can't respond to it), the kidney's collecting ducts fail to reabsorb water, so urine stays dilute and copious no matter how dehydrated the body becomes, which is why fluid losses and hypotension develop despite intense thirst.",
+      "zh": "若ADH不足或腎臟無法對其反應，腎臟集尿管便無法再吸收水分，因此無論身體多脫水，尿液仍維持大量且稀釋，這也是為何儘管極度口渴，仍會出現體液流失與低血壓。"
+     }
     },
     {
      "en": "DI care: replace fluids (hypotonic IV), strict I&O, weight, serum osmolality, desmopressin or vasopressin (watch for water intoxication), medical alert bracelet.",
-     "zh": "尿崩症照護：補充水分（低張靜脈輸液）、嚴格記錄出入量、體重、血清滲透壓、desmopressin或vasopressin（注意水中毒）、佩戴醫療警示手環。"
+     "zh": "尿崩症照護：補充水分（低張靜脈輸液）、嚴格記錄出入量、體重、血清滲透壓、desmopressin或vasopressin（注意水中毒）、佩戴醫療警示手環。",
+     "why": {
+      "en": "Desmopressin and vasopressin restore the kidney's ability to reabsorb water, so too much of either causes the kidneys to hold onto free water the body doesn't need, diluting serum sodium and risking water intoxication rather than the dehydration DI itself would cause.",
+      "zh": "Desmopressin與vasopressin會恢復腎臟再吸收水分的能力，因此劇量過多會使腎臟留住身體不需要的自由水，稀釋血鈉並造成水中毒風險，而非尿崩症本身所導致的脫水。"
+     }
     },
     {
      "en": "SIADH: excess ADH causes water retention, dilutional hyponatremia, concentrated scant urine, weight gain without edema, confusion, seizures.",
-     "zh": "SIADH：ADH過多造成水滯留、稀釋性低血鈉、尿少濃縮、無水腫體重增加、意識混亂、抽搐。"
+     "zh": "SIADH：ADH過多造成水滯留、稀釋性低血鈉、尿少濃縮、無水腫體重增加、意識混亂、抽搐。",
+     "why": {
+      "en": "Excess ADH makes the collecting ducts reabsorb water the body doesn't need, expanding blood volume and diluting serum sodium into hyponatremia, while so little water is left to reach the bladder that the urine that does form becomes scant and concentrated.",
+      "zh": "過多的ADH使集尿管再吸收身體不需要的水分，擴張血容積並稀釋血鈉造成低血鈉，同時因為能到達膀胱的水分變少，所形成的尿液便量少且濃縮。"
+     }
     },
     {
      "en": "SIADH care: fluid restriction (800-1000 mL/day if chronic), seizure precautions, HOB no more than 10 degrees, daily weight, hypertonic or normal saline, loop diuretic only if sodium at least 125 mEq/L, vasopressin antagonists.",
-     "zh": "SIADH照護：限水（慢性800-1000 mL/日）、抽搐防護、床頭最高抬高10度、每日體重、高張或生理食鹽水、鈉至少125 mEq/L才用袢利尿劑、vasopressin拮抗劑。"
+     "zh": "SIADH照護：限水（慢性800-1000 mL/日）、抽搐防護、床頭最高抬高10度、每日體重、高張或生理食鹽水、鈉至少125 mEq/L才用袢利尿劑、vasopressin拮抗劑。",
+     "why": {
+      "en": "Keeping the head of the bed no higher than 10 degrees maximizes venous return to the heart, and that fuller atrial filling stretches baroreceptors enough to help suppress ADH release; raising the head further lets blood pool in the lower body, reducing venous return and removing that suppression so baroreceptors drive even more ADH release. A loop diuretic is withheld until sodium is at least 125 mEq/L because furosemide also causes sodium loss, and adding that on top of already severe hyponatremia is unsafe before IV saline has brought the level into a safer range.",
+      "zh": "床頭抬高不超過10度能使靜脈回流達到最大，心房因此充盈更多，足以刺激壓力感受器來抑制ADH釋放；若床頭抬得更高，血液會因重力滯留於下半身，使靜脈回流減少、失去這個抑制作用，壓力感受器便會促使ADH釋放更多。袢利尿劑要等血鈉至少達125 mEq/L才給予，因為furosemide本身也會造成鈉流失，在原本已嚴重的低血鈉上再加上這個流失並不安全，需先以靜脈生理食鹽水將血鈉拉高到較安全的範圍。"
+     }
     }
    ],
    "pdf_pages": [
@@ -141,23 +209,43 @@
    "points": [
     {
      "en": "Addison's disease: cortical hypofunction (autoimmune): weakness, weight loss, hypotension, hypoglycemia, hyponatremia, hyperkalemia, bronze hyperpigmentation; lifelong glucocorticoid (and often mineralocorticoid) replacement.",
-     "zh": "艾迪森氏病：腎上腺皮質功能低下（自體免疫）：無力、體重減輕、低血壓、低血糖、低血鈉、高血鉀、皮膚古銅色；需終身糖皮質素（常加礦物皮質素）補充。"
+     "zh": "艾迪森氏病：腎上腺皮質功能低下（自體免疫）：無力、體重減輕、低血壓、低血糖、低血鈉、高血鉀、皮膚古銅色；需終身糖皮質素（常加礦物皮質素）補充。",
+     "why": {
+      "en": "Low cortisol removes negative feedback on the pituitary, which pours out more ACTH; because the same precursor molecule that makes ACTH also yields melanocyte-stimulating hormone, the excess ACTH drives the bronze skin pigmentation, while loss of aldosterone lets the kidneys lose sodium and retain potassium alongside the hypotension from reduced vascular tone.",
+      "zh": "皮質醇低下解除了對腦下垂體的負回饋，使ACTH大量分泌；由於製造ACTH的前驅物質同時也會生成黑色素細胞刺激素，過多的ACTH便造成皮膚古銅色沉著，而aldosterone不足則讓腎臟流失鈉、滯留鉀，並伴隨血管張力下降造成的低血壓。"
+     }
     },
     {
      "en": "Addisonian crisis: triggered by stress, infection, trauma, surgery, abrupt steroid stop; severe headache, abdominal/back pain, confusion, severe hypotension, shock; give IV hydrocortisone and fluids, bed rest, monitor Na, K, glucose.",
-     "zh": "艾迪森氏危象：由壓力、感染、外傷、手術、驟停類固醇誘發；劇烈頭痛、腹痛背痛、意識混亂、嚴重低血壓、休克；給予靜脈hydrocortisone與輸液、臥床休息、監測鈉鉀血糖。"
+     "zh": "艾迪森氏危象：由壓力、感染、外傷、手術、驟停類固醇誘發；劇烈頭痛、腹痛背痛、意識混亂、嚴重低血壓、休克；給予靜脈hydrocortisone與輸液、臥床休息、監測鈉鉀血糖。",
+     "why": {
+      "en": "Cortisol normally helps maintain vascular tone, supports the blood vessels' response to catecholamines, and sustains gluconeogenesis, so a sudden major stressor that outstrips what a failing adrenal gland can supply leaves the body without enough cortisol to compensate, causing vascular collapse, hypotension and hypoglycemia.",
+      "zh": "皮質醇平時能維持血管張力、支持血管對兒茶酚胺的反應並維持糖質新生，當突發的重大壓力超過衰竭的腎上腺所能供應的量時，身體便缺乏足夠皮質醇代償，導致血管崩潰、低血壓與低血糖。"
+     }
     },
     {
      "en": "Cushing's: excess cortisol; moon face, buffalo hump, truncal obesity with thin limbs, striae, bruising, hypertension, hyperglycemia, hypernatremia, hypokalemia, infection risk. Cushing's disease = pituitary ACTH source; syndrome includes exogenous steroids.",
-     "zh": "庫欣氏：皮質醇過多；月亮臉、水牛肩、軀幹肥胖四肢細、紫紋、易瘀青、高血壓、高血糖、高血鈉、低血鉀、易感染。庫欣氏病=腦下垂體ACTH來源；症候群含外源性類固醇。"
+     "zh": "庫欣氏：皮質醇過多；月亮臉、水牛肩、軀幹肥胖四肢細、紫紋、易瘀青、高血壓、高血糖、高血鈉、低血鉀、易感染。庫欣氏病=腦下垂體ACTH來源；症候群含外源性類固醇。",
+     "why": {
+      "en": "Chronic cortisol excess drives gluconeogenesis and insulin resistance (hyperglycemia), suppresses the inflammatory and immune response (infection risk, poor healing), and breaks down protein in the limbs while redistributing fat centrally, which is why the classic moon face, buffalo hump and truncal obesity with thin extremities all appear together.",
+      "zh": "慢性皮質醇過多會促進糖質新生並造成胰島素阻抗（高血糖），抑制發炎與免疫反應（感染風險、傷口癒合不良），並分解四肢蛋白質同時使脂肪集中到軀幹，這也是為何典型的月亮臉、水牛肩與軀幹肥胖四肢細會同時出現。"
+     }
     },
     {
      "en": "Cushing's care: monitor BP, glucose, I&O, weight; protect from infection and thrombi; hypophysectomy or adrenalectomy; stress-dose steroids after surgery.",
-     "zh": "庫欣氏照護：監測血壓、血糖、出入量、體重；預防感染與血栓；腦下垂體或腎上腺切除；術後壓力情況增加類固醇。"
+     "zh": "庫欣氏照護：監測血壓、血糖、出入量、體重；預防感染與血栓；腦下垂體或腎上腺切除；術後壓力情況增加類固醇。",
+     "why": {
+      "en": "Removing or suppressing the source of excess cortisol leaves the body temporarily unable to mount its own stress cortisol response, so exogenous stress-dose steroids after surgery substitute for what the adrenal glands would normally supply during the physical stress of the operation.",
+      "zh": "切除或抑制過多皮質醇的來源後，身體暫時無法自行產生壓力下所需的皮質醇反應，因此術後給予壓力劑量類固醇是在替代腎上腺在手術生理壓力下原本應提供的量。"
+     }
     },
     {
      "en": "Conn's (primary hyperaldosteronism): sodium and water retention, potassium loss: hypertension, hypokalemia, alkalosis, weakness, dysrhythmias, tetany; give potassium-sparing diuretics/aldosterone antagonists; adrenalectomy.",
-     "zh": "康氏症（原發性醛固酮過多）：留鈉水、失鉀：高血壓、低血鉀、鹼中毒、無力、心律不整、手足抽搐；給保鉀利尿劑/醛固酮拮抗劑；腎上腺切除。"
+     "zh": "康氏症（原發性醛固酮過多）：留鈉水、失鉀：高血壓、低血鉀、鹼中毒、無力、心律不整、手足抽搐；給保鉀利尿劑/醛固酮拮抗劑；腎上腺切除。",
+     "why": {
+      "en": "Excess aldosterone drives the kidney to retain sodium and water while continuously excreting both potassium and hydrogen ions, which is why hypokalemia and metabolic alkalosis appear together with the hypertension.",
+      "zh": "過多的aldosterone促使腎臟留鈉留水，同時持續排出鉀與氫離子，這也是為何低血鉀與代謝性鹼中毒會與高血壓同時出現。"
+     }
     }
    ],
    "pdf_pages": [
@@ -174,19 +262,35 @@
    "points": [
     {
      "en": "Catecholamine-secreting adrenal medulla tumor: paroxysmal hypertension, severe headache, palpitations, diaphoresis, flushing, tremor, hyperglycemia.",
-     "zh": "分泌兒茶酚胺的腎上腺髓質腫瘤：陣發性高血壓、劇烈頭痛、心悸、盜汗、臉潮紅、顫抖、高血糖。"
+     "zh": "分泌兒茶酚胺的腎上腺髓質腫瘤：陣發性高血壓、劇烈頭痛、心悸、盜汗、臉潮紅、顫抖、高血糖。",
+     "why": {
+      "en": "The tumor releases catecholamines in surges rather than continuously, producing the episodic (paroxysmal) hypertension, headache, palpitations and diaphoresis of an exaggerated fight-or-flight response, while hyperglycemia occurs because catecholamines stimulate glycogen breakdown and inhibit insulin release.",
+      "zh": "腫瘤是陣發性而非持續性地釋放兒茶酚胺，因此造成陣發性高血壓、頭痛、心悸與盜汗，如同過度放大的戰或逃反應；高血糖則是因為兒茶酚胺刺激糖原分解並抑制胰島素釋放。"
+     }
     },
     {
      "en": "Avoid triggers: abdominal palpation or pressure, smoking, caffeine, sudden position changes; quiet environment; alpha-blockers started 7-10 days before beta-blockers.",
-     "zh": "避免誘因：腹部觸診或壓迫、吸菸、咖啡因、突然變換姿勢；安靜環境；alpha阻斷劑須比beta阻斷劑早7-10天開始。"
+     "zh": "避免誘因：腹部觸診或壓迫、吸菸、咖啡因、突然變換姿勢；安靜環境；alpha阻斷劑須比beta阻斷劑早7-10天開始。",
+     "why": {
+      "en": "Alpha-blockade must come first because blocking beta receptors alone would leave the alpha-mediated vasoconstriction unopposed and worsen hypertension; abdominal palpation, smoking, caffeine and sudden position changes can all mechanically or chemically trigger a surge of catecholamine release that precipitates a hypertensive crisis.",
+      "zh": "必須先給alpha阻斷劑，因為單獨阻斷beta受體會讓alpha所致的血管收縮不受對抗，反而使高血壓惡化；腹部觸診、吸菸、咖啡因與突然變換姿勢都可能以機械性或化學性方式誘發兒茶酚胺大量釋放，進而引發高血壓危象。"
+     }
     },
     {
      "en": "Hypertensive crisis: semi-Fowler's, notify PHCP, oxygen, IV access with slow saline, IV antihypertensives.",
-     "zh": "高血壓危象：半坐臥、通知醫師、給氧、緩慢輸注生理食鹽水保持靜脈通路、靜脈降壓藥。"
+     "zh": "高血壓危象：半坐臥、通知醫師、給氧、緩慢輸注生理食鹽水保持靜脈通路、靜脈降壓藥。",
+     "why": {
+      "en": "Infusing saline slowly avoids rapidly expanding blood volume, which would raise cardiac preload and push an already dangerously high blood pressure even higher.",
+      "zh": "緩慢輸注生理食鹽水是為了避免快速擴張血容積，進一步提高心臟前負荷，使本已危險的高血壓更加惡化。"
+     }
     },
     {
      "en": "Adrenalectomy: bilateral = lifelong glucocorticoid and mineralocorticoid; unilateral = temporary replacement; watch hemorrhage, shock, hypotension, urine output under 30 mL/hr, paralytic ileus, adrenal insufficiency.",
-     "zh": "腎上腺切除：雙側=終身糖皮質素與礦物皮質素補充；單側=暫時補充；注意出血、休克、低血壓、尿量低於30 mL/小時、麻痺性腸阻塞、腎上腺功能不足。"
+     "zh": "腎上腺切除：雙側=終身糖皮質素與礦物皮質素補充；單側=暫時補充；注意出血、休克、低血壓、尿量低於30 mL/小時、麻痺性腸阻塞、腎上腺功能不足。",
+     "why": {
+      "en": "With bilateral removal no adrenal tissue remains to make cortisol or aldosterone at all, so replacement must be lifelong, whereas after a unilateral adrenalectomy the remaining gland can gradually hypertrophy and resume adequate hormone production, which is why replacement there is only temporary; abrupt loss of the tumor's catecholamine output can also cause sudden hypotension and cardiovascular collapse after surgery.",
+      "zh": "雙側切除後完全沒有腎上腺組織能分泌cortisol或aldosterone，因此需終身補充；而單側切除後，保留的腺體可逐漸代償肥大並恢復足夠的荷爾蒙分泌，這也是為何該情況只需暫時補充；腫瘤移除後兒茶酚胺驟然減少，也可能在術後造成突然的低血壓與心血管崩潰。"
+     }
     }
    ],
    "pdf_pages": [
@@ -202,27 +306,51 @@
    "points": [
     {
      "en": "Hypothyroidism: low T4, high TSH (primary): fatigue, cold intolerance, weight gain, bradycardia, constipation, dry skin, myxedema; levothyroxine; avoid sedatives and opioids; warmth; watch overdose (tachycardia, chest pain, nervousness).",
-     "zh": "甲狀腺功能低下：T4低、TSH高（原發性）：疲倦、怕冷、體重增加、心搏過緩、便祕、皮膚乾燥、黏液水腫；levothyroxine；避免鎮靜劑與鴉片類；保暖；注意過量（心搏過速、胸痛、緊張）。"
+     "zh": "甲狀腺功能低下：T4低、TSH高（原發性）：疲倦、怕冷、體重增加、心搏過緩、便祕、皮膚乾燥、黏液水腫；levothyroxine；避免鎮靜劑與鴉片類；保暖；注意過量（心搏過速、胸痛、緊張）。",
+     "why": {
+      "en": "Thyroid hormone normally sustains the metabolic rate that clears drugs and drives respiration, so in hypothyroidism drug clearance slows and respiratory sensitivity increases, letting sedatives and opioids accumulate and potentially precipitate respiratory depression and myxedema coma.",
+      "zh": "甲狀腺素平時維持負責藥物代謝與驅動呼吸的代謝率，因此甲狀腺功能低下時藥物代謝變慢、呼吸敏感度增加，使鎮靜劑與鴉片類藥物容易蓄積，可能誘發呼吸抑制與黏液水腫昏迷。"
+     }
     },
     {
      "en": "Myxedema coma: hypotension, bradycardia, hypothermia, hyponatremia, hypoglycemia, respiratory failure; secure airway, IV levothyroxine, IV fluids and glucose, corticosteroids, warm gently.",
-     "zh": "黏液水腫昏迷：低血壓、心搏過緩、體溫過低、低血鈉、低血糖、呼吸衰竭；確保氣道、靜脈levothyroxine、輸液與葡萄糖、皮質類固醇、緩慢保暖。"
+     "zh": "黏液水腫昏迷：低血壓、心搏過緩、體溫過低、低血鈉、低血糖、呼吸衰竭；確保氣道、靜脈levothyroxine、輸液與葡萄糖、皮質類固醇、緩慢保暖。",
+     "why": {
+      "en": "Severe, prolonged thyroid hormone deficiency slows metabolism throughout the body enough to drop core temperature, heart rate and respiratory drive to dangerous levels, and the reduced metabolic rate also impairs glucose production, which is why hypoglycemia appears alongside the hypothermia and bradycardia.",
+      "zh": "嚴重且長期的甲狀腺素缺乏會使全身代謝率降到足以使體溫、心跳與呼吸驅動力降至危險程度，代謝率下降也會削弱葡萄糖的生成，這也是為何低血糖會與體溫過低、心搏過緩同時出現。"
+     }
     },
     {
      "en": "Hyperthyroidism (Graves' disease): T3/T4 high, TSH low; nervousness, tremor, heat intolerance, weight loss, diarrhea, tachycardia, exophthalmos, goiter.",
-     "zh": "甲狀腺功能亢進（葛瑞夫茲氏病）：T3/T4高、TSH低；緊張、顫抖、怕熱、體重減輕、腹瀉、心搏過速、突眼、甲狀腺腫。"
+     "zh": "甲狀腺功能亢進（葛瑞夫茲氏病）：T3/T4高、TSH低；緊張、顫抖、怕熱、體重減輕、腹瀉、心搏過速、突眼、甲狀腺腫。",
+     "why": {
+      "en": "In Graves' disease, autoimmune antibodies that stimulate the TSH receptor overdrive the thyroid gland while also causing inflammation and swelling of the tissue behind the eyes, which pushes the eyeball forward and produces exophthalmos.",
+      "zh": "葛瑞夫茲氏病中，刺激TSH受體的自體免疫抗體不僅過度驅動甲狀腺，也會造成眼球後方組織發炎腫脹，將眼球向前推出而形成突眼。"
+     }
     },
     {
      "en": "Treatment: methimazole or propylthiouracil, iodides, propranolol, radioactive iodine, subtotal thyroidectomy; cool quiet environment, high-calorie diet; exophthalmos: HOB up, artificial tears, dark glasses, tape lids at night.",
-     "zh": "治療：methimazole或propylthiouracil、碘劑、propranolol、放射性碘、甲狀腺次全切除；涼爽安靜環境、高熱量飲食；突眼：抬高床頭、人工淚液、深色眼鏡、夜間貼合眼瞼。"
+     "zh": "治療：methimazole或propylthiouracil、碘劑、propranolol、放射性碘、甲狀腺次全切除；涼爽安靜環境、高熱量飲食；突眼：抬高床頭、人工淚液、深色眼鏡、夜間貼合眼瞼。",
+     "why": {
+      "en": "Antithyroid drugs block new hormone synthesis but can't touch hormone already stored in the gland, so iodides are added because high-dose iodine paradoxically inhibits release of that stored hormone and shrinks the gland's vascularity, while propranolol controls the tachycardia and tremor caused by excess thyroid hormone acting on adrenergic receptors.",
+      "zh": "抗甲狀腺藥物能阻斷新荷爾蒙合成，卻無法影響腺體內已儲存的荷爾蒙，因此加上碘劑，因為高劇量碘反而會抑制已儲存荷爾蒙的釋放並減少腺體血流；propranolol則用於控制過多甲狀腺素作用於腎上腺素受體所造成的心搏過速與顫抖。"
+     }
     },
     {
      "en": "Thyroid storm: fever, tachycardia, systolic hypertension, agitation, delirium; give antithyroid drugs, iodides, propranolol, glucocorticoids, cooling blanket, acetaminophen (not aspirin).",
-     "zh": "甲狀腺風暴：發燒、心搏過速、收縮壓高、躁動、譫妄；給抗甲狀腺藥、碘劑、propranolol、糖皮質素、降溫毯、acetaminophen（避免阿斯匹靈）。"
+     "zh": "甲狀腺風暴：發燒、心搏過速、收縮壓高、躁動、譫妄；給抗甲狀腺藥、碘劑、propranolol、糖皮質素、降溫毯、acetaminophen（避免阿斯匹靈）。",
+     "why": {
+      "en": "Salicylates such as aspirin displace thyroid hormone from its binding proteins, raising the level of free, active hormone and worsening the thyrotoxic state, which is why acetaminophen is used for fever control instead.",
+      "zh": "阿斯匹靈等salicylate類藥物會將甲狀腺素從結合蛋白上置換下來，提高游離、具活性的荷爾蒙濃度，使甲狀腺毒性狀態惡化，這也是為何改用acetaminophen來退燒。"
+     }
     },
     {
      "en": "Thyroidectomy postop: semi-Fowler's, support neck, tracheostomy set and suction at bedside, monitor hoarseness, laryngeal nerve damage, bleeding behind the neck, hypocalcemia with tetany (Chvostek, Trousseau), calcium gluconate ready.",
-     "zh": "甲狀腺切除術後：半坐臥、支托頸部、床邊備氣切包與抽吸、監測聲音沙啞、喉返神經損傷、頸後出血、低血鈣手足抽搐（Chvostek、Trousseau徵象）、備calcium gluconate。"
+     "zh": "甲狀腺切除術後：半坐臥、支托頸部、床邊備氣切包與抽吸、監測聲音沙啞、喉返神經損傷、頸後出血、低血鈣手足抽搐（Chvostek、Trousseau徵象）、備calcium gluconate。",
+     "why": {
+      "en": "The parathyroid glands sit on or embedded in the thyroid and can be inadvertently removed or traumatized during thyroid surgery, so without enough PTH to mobilize calcium, serum calcium falls and neuromuscular excitability rises, producing the tingling, cramps and positive Chvostek/Trousseau signs of tetany.",
+      "zh": "副甲狀腺附著或嵌於甲狀腺上，甲狀腺手術時可能不慎被切除或受損，若PTH不足以動員鈣質，血鈣便會下降、神經肌肉興奮性上升，造成麻刺感、抽筋及Chvostek、Trousseau徵象陽性的手足抽搐。"
+     }
     }
    ],
    "pdf_pages": [
@@ -239,19 +367,35 @@
    "points": [
     {
      "en": "Hypoparathyroidism (often after thyroidectomy): hypocalcemia, hyperphosphatemia, tingling, cramps, positive Chvostek/Trousseau, laryngospasm, seizures.",
-     "zh": "副甲狀腺功能低下（常見於甲狀腺切除後）：低血鈣、高血磷、麻刺感、抽筋、Chvostek/Trousseau陽性、喉痙攣、抽搐。"
+     "zh": "副甲狀腺功能低下（常見於甲狀腺切除後）：低血鈣、高血磷、麻刺感、抽筋、Chvostek/Trousseau陽性、喉痙攣、抽搐。",
+     "why": {
+      "en": "Without PTH, calcium isn't pulled from bone or reabsorbed by the kidney and phosphorus isn't excreted, so serum calcium falls while phosphorus rises; because calcium normally stabilizes nerve and muscle cell membranes, the resulting hypocalcemia raises neuromuscular excitability and produces tingling, cramps and tetany.",
+      "zh": "缺乏PTH時，鈣質不會從骨骼動員出來或被腎臟再吸收，磷也不會被排出，因此血鈣下降而血磷上升；由於鈣能穩定神經與肌肉細胞膜，隨之而來的低血鈣會提高神經肌肉興奮性，造成麻刺感、抽筋與手足抽搐。"
+     }
     },
     {
      "en": "Care: IV calcium gluconate, seizure precautions, tracheostomy set, high-calcium low-phosphorus diet, calcium and vitamin D, phosphate binders.",
-     "zh": "照護：靜脈calcium gluconate、抽搐防護、備氣切包、高鈣低磷飲食、鈣與維生素D、磷結合劑。"
+     "zh": "照護：靜脈calcium gluconate、抽搐防護、備氣切包、高鈣低磷飲食、鈣與維生素D、磷結合劑。",
+     "why": {
+      "en": "Vitamin D enhances calcium absorption from the GI tract, so giving it alongside calcium corrects the deficit more effectively, while phosphate binders trap dietary phosphate in the gut so it leaves in the stool instead of being absorbed, helping correct the hyperphosphatemia that accompanies PTH deficiency.",
+      "zh": "維生素D能增強胃腸道對鈣的吸收，因此與鈣同時補充能更有效糾正缺乏；磷結合劑則將飲食中的磷鎖在腸道內隨糞便排出而非被吸收，有助於改善PTH不足所伴隨的高血磷。"
+     }
     },
     {
      "en": "Hyperparathyroidism: hypercalcemia, low phosphorus, bone pain and fractures, renal stones, constipation, weakness, dysrhythmias.",
-     "zh": "副甲狀腺功能亢進：高血鈣、低血磷、骨痛與骨折、腎結石、便祕、無力、心律不整。"
+     "zh": "副甲狀腺功能亢進：高血鈣、低血磷、骨痛與骨折、腎結石、便祕、無力、心律不整。",
+     "why": {
+      "en": "PTH excess pulls calcium out of bone (causing bone pain and fractures) and makes the kidney reabsorb calcium while wasting phosphorus, so the resulting hypercalcemia supersaturates urine with calcium, leading to renal stones, and high calcium also slows gut motility, causing constipation.",
+      "zh": "PTH過多會從骨骼中動員鈣質（造成骨痛與骨折），並使腎臟再吸收鈣同時流失磷，因此造成的高血鈣使尿液中鈣過度飽和，導致腎結石；高血鈣也會減緩腸道蠕動，造成便祕。"
+     }
     },
     {
      "en": "Care: fluids, furosemide, IV saline, calcitonin, bisphosphonates, move gently, parathyroidectomy; postop watch hypocalcemic crisis, hoarseness.",
-     "zh": "照護：補水、furosemide、靜脈生理食鹽水、降鈣素、雙磷酸鹽、輕柔移動、副甲狀腺切除；術後注意低血鈣危象與聲音沙啞。"
+     "zh": "照護：補水、furosemide、靜脈生理食鹽水、降鈣素、雙磷酸鹽、輕柔移動、副甲狀腺切除；術後注意低血鈣危象與聲音沙啞。",
+     "why": {
+      "en": "Furosemide, unlike thiazide diuretics, promotes renal calcium excretion, which is why it's chosen to lower calcium; calcitonin and bisphosphonates both work by inhibiting osteoclast-driven bone resorption, which is why they stop calcium being released from bone; and gentle handling matters because hypercalcemia has already weakened bone, raising fracture risk with ordinary movement.",
+      "zh": "furosemide不同於thiazide類利尿劑，能促進腎臟排鈣，這也是為何用它來降低血鈣；降鈣素與雙磷酸鹽都透過抑制破骨細胞主導的骨質再吸收來發揮作用，因此能阻止鈣從骨骼釋出；而因高血鈣已使骨骼變得脆弱，一般移動也可能增加骨折風險，故需輕柔搬動。"
+     }
     }
    ],
    "pdf_pages": [
@@ -267,23 +411,43 @@
    "points": [
     {
      "en": "Type 1: nearly absolute insulin deficiency from beta cell destruction (ketosis-prone); type 2: insulin resistance or relative deficiency. Metabolic syndrome: abdominal obesity, hyperglycemia, hypertension, high triglycerides, low HDL.",
-     "zh": "第1型：胰島β細胞破壞造成幾近絕對胰島素缺乏（易酮症）；第2型：胰島素阻抗或相對不足。代謝症候群：腹部肥胖、高血糖、高血壓、高三酸甘油酯、低HDL。"
+     "zh": "第1型：胰島β細胞破壞造成幾近絕對胰島素缺乏（易酮症）；第2型：胰島素阻抗或相對不足。代謝症候群：腹部肥胖、高血糖、高血壓、高三酸甘油酯、低HDL。",
+     "why": {
+      "en": "In type 1 there's essentially no insulin at all, so the body can't use glucose for fuel and instead breaks down fat, producing ketones and acidosis; in type 2, enough insulin is usually still present to prevent fat breakdown, which is why ketoacidosis is rare even when glucose control is poor.",
+      "zh": "第1型幾乎完全沒有胰島素，身體因此無法利用葡萄糖作為燃料，轉而分解脂肪，產生酮體與酸中毒；第2型通常仍有足夠胰島素可阻止脂肪分解，這也是為何即使血糖控制不良，酮酸中毒仍較少見。"
+     }
     },
     {
      "en": "Classic signs: polyuria, polydipsia, polyphagia, blurred vision, slow healing, infections; weight loss common in type 1.",
-     "zh": "典型症狀：多尿、多渴、多食、視力模糊、傷口癒合慢、感染；體重減輕多見於第1型。"
+     "zh": "典型症狀：多尿、多渴、多食、視力模糊、傷口癒合慢、感染；體重減輕多見於第1型。",
+     "why": {
+      "en": "Hyperglycemia overwhelms the kidneys' ability to reabsorb glucose, so it spills into urine and drags water with it (osmotic diuresis), causing polyuria that triggers compensatory thirst (polydipsia); because cells still can't take up the glucose flooding the blood, the body signals hunger (polyphagia), and in type 1 it keeps breaking down fat and muscle for fuel, causing weight loss despite eating more.",
+      "zh": "高血糖超過腎臟再吸收葡萄糖的能力，葡萄糖便溢入尿液並帶走水分（滲透性利尿），造成多尿並引發代償性口渴（多渴）；由於細胞仍無法利用血中氾濫的葡萄糖，身體便發出飢餓訊號（多食），第1型病人也持續分解脂肪與肌肉作為燃料，因此即使吃得更多，體重仍會減輕。"
+     }
     },
     {
      "en": "Diet: consistent timing and amounts, carbohydrate counting for intensive insulin therapy.",
-     "zh": "飲食：進食時間與份量一致，強化胰島素治療可用碳水化合物計算。"
+     "zh": "飲食：進食時間與份量一致，強化胰島素治療可用碳水化合物計算。",
+     "why": {
+      "en": "Insulin doses, especially fixed regimens, are matched to an expected amount and timing of food intake, so varying the timing or amount of carbohydrate without adjusting insulin creates mismatches that swing glucose too high or too low.",
+      "zh": "胰島素劑量，特別是固定劑量方案，是依照預期的進食時間與份量來配對的，若未同步調整胰島素而改變碳水化合物的時間或份量，便會造成配對不一致，使血糖忽高忽低。"
+     }
     },
     {
      "en": "Exercise lowers glucose; check glucose before, during, after; do not exercise if glucose above 250 mg/dL with ketones (type 1); avoid injecting insulin into the limb about to be exercised.",
-     "zh": "運動降血糖；運動前中後監測血糖；血糖大於250 mg/dL且有酮體（第1型）時不運動；避免將胰島素注射於即將運動的肢體。"
+     "zh": "運動降血糖；運動前中後監測血糖；血糖大於250 mg/dL且有酮體（第1型）時不運動；避免將胰島素注射於即將運動的肢體。",
+     "why": {
+      "en": "Exercise increases glucose uptake into muscle independent of insulin, which is why it lowers blood glucose, but it also speeds absorption of insulin from a recently injected site, so injecting into a limb about to be exercised risks a faster, larger insulin effect and hypoglycemia; exercising with high glucose and ketones is avoided because, without enough insulin on board, exercise can push the liver to release even more glucose while cells still can't use it, worsening both hyperglycemia and ketosis.",
+      "zh": "運動能不依賴胰島素而增加肌肉對葡萄糖的攝取，這也是運動降血糖的原因；但運動也會加速近期注射部位胰島素的吸收，因此將胰島素注射於即將運動的肢體會有較快且較強胰島素作用而導致低血糖的風險；血糖過高且有酮體時避免運動，是因為胰島素不足時運動反而會促使肝臟釋出更多葡萄糖，而細胞仍無法利用，使高血糖與酮症更加惡化。"
+     }
     },
     {
      "en": "Urine glucose is not reliable for monitoring; test urine ketones during illness or glucose over 250 mg/dL on two checks in type 1.",
-     "zh": "尿糖不可靠，不用於監測；生病或第1型連續兩次血糖大於250 mg/dL時檢測尿酮。"
+     "zh": "尿糖不可靠，不用於監測；生病或第1型連續兩次血糖大於250 mg/dL時檢測尿酮。",
+     "why": {
+      "en": "Urine only reflects glucose that spilled over the renal threshold sometime before the bladder was last emptied, so it lags well behind and doesn't correspond to the current blood glucose level, which is why fingerstick or sensor monitoring is used instead.",
+      "zh": "尿液只能反映膀胱上次排空前某段時間內超過腎臟閾值而溢出的葡萄糖，因此會明顯落後，無法對應當下的血糖數值，這也是為何改用指尖血糖或感測器監測。"
+     }
     }
    ],
    "pdf_pages": [
@@ -300,23 +464,43 @@
    "points": [
     {
      "en": "Insulin treats type 1 and some type 2; never withhold during illness or stress. Know peak times for hypoglycemia risk. Only regular insulin (and rapid-acting) may be given IV.",
-     "zh": "胰島素用於第1型及部分第2型；生病或壓力時不可停用。需了解高峰時間以預防低血糖。僅短效（regular）及速效胰島素可靜脈給予。"
+     "zh": "胰島素用於第1型及部分第2型；生病或壓力時不可停用。需了解高峰時間以預防低血糖。僅短效（regular）及速效胰島素可靜脈給予。",
+     "why": {
+      "en": "Illness and stress raise cortisol and catecholamines, counter-regulatory hormones that push glucose up, so insulin needs typically increase (not decrease) during illness; withholding it can precipitate diabetic ketoacidosis even in a client who isn't eating normally.",
+      "zh": "生病與壓力會提升皮質醇與兒茶酚胺等反調節荷爾蒙，使血糖上升，因此生病時胰島素需求通常會增加而非減少；即使病人無法正常進食，停用胰島素仍可能誘發糖尿病酮酸中毒。"
+     }
     },
     {
      "en": "Local allergy at the site; lipodystrophy from repeated site use: rotate within one anatomical area, sites 1.5 inches apart, not the same site for 2-3 weeks.",
-     "zh": "局部過敏；重複注射同一處造成脂肪營養不良：在同一解剖區輪替，間隔1.5吋，2-3週內不重複同一處。"
+     "zh": "局部過敏；重複注射同一處造成脂肪營養不良：在同一解剖區輪替，間隔1.5吋，2-3週內不重複同一處。",
+     "why": {
+      "en": "Repeated injections into the same spot scar the local tissue into fatty, fibrous deposits that absorb insulin erratically and unpredictably, so rotating sites prevents this inconsistent absorption, which could otherwise cause unpredictable swings in glucose control.",
+      "zh": "重複注射同一部位會使局部組織纖維化並形成脂肪堆積，導致胰島素吸收變得不穩定、不可預測，因此輪替注射部位可避免這種不穩定吸收所造成的血糖控制不穩。"
+     }
     },
     {
      "en": "Dawn phenomenon: morning hyperglycemia from GH and cortisol; adjust insulin dose or timing.",
-     "zh": "黎明現象：因生長激素與皮質醇造成晨間高血糖；調整胰島素劑量或時間。"
+     "zh": "黎明現象：因生長激素與皮質醇造成晨間高血糖；調整胰島素劑量或時間。",
+     "why": {
+      "en": "GH and cortisol are both counter-regulatory hormones that normally surge in the early morning hours as part of the body's diurnal rhythm, and because this rise occurs without any preceding hypoglycemia, the morning hyperglycemia reflects the hormone surge outpacing available insulin, which is why the fix is more insulin or a timing change rather than a bedtime snack.",
+      "zh": "生長激素與皮質醇都是反調節荷爾蒙，依晝夜節律在凌晨自然升高，由於這個上升並非由先前的低血糖引發，晨間高血糖反映的是這波荷爾蒙上升超過了可用胰島素的量，這也是為何治療是增加胰島素劑量或調整時間，而非睡前加點心。"
+     }
     },
     {
      "en": "Somogyi effect: nighttime hypoglycemia (2-3 a.m.) triggers counterregulatory hormones and morning hyperglycemia; night sweats, headaches, nightmares; decrease insulin or add bedtime snack.",
-     "zh": "蘇木吉效應：夜間2-3點低血糖引發反調節荷爾蒙造成晨間高血糖；盜汗、頭痛、惡夢；減少胰島素或睡前加點心。"
+     "zh": "蘇木吉效應：夜間2-3點低血糖引發反調節荷爾蒙造成晨間高血糖；盜汗、頭痛、惡夢；減少胰島素或睡前加點心。",
+     "why": {
+      "en": "Insulin's effect peaks overnight and causes hypoglycemia around 2-3 a.m., which the body answers with a surge of counter-regulatory hormones that overshoot and raise glucose by morning, so decreasing the evening insulin dose (rather than increasing it) treats the real problem, which is the nocturnal hypoglycemia driving the rebound.",
+      "zh": "胰島素作用在夜間達到高峰，造成凌晨2-3點的低血糖，身體則以反調節荷爾蒙大量湧升來回應，導致清晨血糖矯枉過正而升高，因此減少晚間胰島素劑量（而非增加）才能處理真正的問題——引發反彈的夜間低血糖。"
+     }
     },
     {
      "en": "Insulin pump: continuous basal rate plus meal bolus; rapid or regular insulin; change needle/catheter every 2-3 days; skin sensor monitors glucose. Pancreas transplant is done in limited clients, often with kidney.",
-     "zh": "胰島素幫浦：持續基礎量加餐前大量；速效或短效胰島素；每2-3天更換針頭/導管；皮膚感測器監測血糖。胰臟移植用於少數病人，常與腎臟移植同時。"
+     "zh": "胰島素幫浦：持續基礎量加餐前大量；速效或短效胰島素；每2-3天更換針頭/導管；皮膚感測器監測血糖。胰臟移植用於少數病人，常與腎臟移植同時。",
+     "why": {
+      "en": "NPH and other intermediate or long-acting insulins are cloudy suspensions that would crystallize and clog a pump's catheter, so only the clear, rapid-acting or regular insulins, buffered to resist crystallization, can be used in a continuous infusion pump.",
+      "zh": "NPH等中長效胰島素是混濁懸浮液，會結晶並阻塞幫浦的導管，因此只有經緩衝處理以防止結晶的清澈速效或短效胰島素，才能用於連續輸注幫浦。"
+     }
     }
    ],
    "pdf_pages": [
@@ -333,27 +517,51 @@
    "points": [
     {
      "en": "Hypoglycemia: glucose under 70 mg/dL; mild (sweating, tremor, tachycardia, hunger), moderate (confusion, slurred speech, irritability), severe (unarousable, seizures). Beta-blockers, older age and frequent episodes cause hypoglycemia unawareness.",
-     "zh": "低血糖：血糖低於70 mg/dL；輕度（出汗、顫抖、心搏過速、飢餓）、中度（混亂、口齒不清、易怒）、重度（無法喚醒、抽搐）。Beta阻斷劑、高齡與頻繁發作可造成低血糖無感。"
+     "zh": "低血糖：血糖低於70 mg/dL；輕度（出汗、顫抖、心搏過速、飢餓）、中度（混亂、口齒不清、易怒）、重度（無法喚醒、抽搐）。Beta阻斷劑、高齡與頻繁發作可造成低血糖無感。",
+     "why": {
+      "en": "Beta-blockers mask the adrenergic warning symptoms, like tachycardia and tremor, because those symptoms are mediated by the very receptors the drugs block, and repeated hypoglycemic episodes blunt the counter-regulatory hormone response over time, so these clients lose the early warning signs before glucose drops to a dangerous level.",
+      "zh": "Beta阻斷劑會掩蓋心搏過速、顫抖等交感神經警示症狀，因為這些症狀正是由被藥物阻斷的受體所媒介；反覆的低血糖發作也會隨時間削弱反調節荷爾蒙反應，因此這類病人在血糖降到危險程度前，便已失去早期警示徵象。"
+     }
     },
     {
      "en": "15/15 rule: give 15 g fast carbohydrate (1/2 cup juice, glucose gel), recheck in 15 minutes, repeat; if altered consciousness give glucagon IM/SC or 25-50 mL of 50% dextrose IV; follow with a complex carbohydrate and protein snack. Never give oral food to a semiconscious client.",
-     "zh": "15/15原則：給15 g速效碳水化合物（1/2杯果汁、葡萄糖膠），15分鐘後複測並重複；意識改變時給glucagon肌注/皮下或靜脈50%葡萄糖25-50 mL；之後給複合碳水加蛋白質點心。意識不清者不可口服進食。"
+     "zh": "15/15原則：給15 g速效碳水化合物（1/2杯果汁、葡萄糖膠），15分鐘後複測並重複；意識改變時給glucagon肌注/皮下或靜脈50%葡萄糖25-50 mL；之後給複合碳水加蛋白質點心。意識不清者不可口服進食。",
+     "why": {
+      "en": "Glucagon raises blood glucose by triggering the liver to break down stored glycogen, which works even without any oral intake, and IV dextrose delivers glucose straight into the bloodstream, which is why these routes are used when a client can't safely swallow — oral food risks aspiration in someone with altered consciousness.",
+      "zh": "Glucagon是透過促使肝臟分解儲存的糖原來升高血糖，即使完全不經口進食也能發揮作用；靜脈葡萄糖則是直接將葡萄糖送入血流，這也是為何當病人無法安全吞嚥時改用這些途徑——意識改變者口服進食有吸入性風險。"
+     }
     },
     {
      "en": "DKA (type 1): hyperglycemia, ketosis, acidosis, dehydration; Kussmaul respirations, fruity breath, abdominal pain; glucose over 300, pH under 7.35, HCO3 under 15, ketones positive; sudden onset.",
-     "zh": "DKA（第1型）：高血糖、酮症、酸中毒、脫水；Kussmaul呼吸、水果味呼氣、腹痛；血糖大於300、pH低於7.35、HCO3低於15、酮體陽性；起病急。"
+     "zh": "DKA（第1型）：高血糖、酮症、酸中毒、脫水；Kussmaul呼吸、水果味呼氣、腹痛；血糖大於300、pH低於7.35、HCO3低於15、酮體陽性；起病急。",
+     "why": {
+      "en": "Kussmaul respirations are the body's attempt to blow off CO2 and raise blood pH, compensating for the metabolic acidosis caused by ketone (acid) buildup, while the fruity breath comes from acetone, a volatile ketone, being exhaled directly from the lungs.",
+      "zh": "Kussmaul呼吸是身體試圖排出CO2以提高血液pH值，藉此代償因酮體（酸性物質）堆積所造成的代謝性酸中毒；水果味呼氣則來自具揮發性的酮體——丙酮，直接經肺部呼出。"
+     }
     },
     {
      "en": "DKA treatment: fluids first (0.9% or 0.45% saline), then IV regular insulin by pump, replace potassium once urine output adequate (K falls quickly), add dextrose when glucose 250-300 mg/dL, cardiac monitoring, watch for cerebral edema if glucose drops too fast.",
-     "zh": "DKA治療：先補液（0.9%或0.45%食鹽水），再以幫浦靜脈給regular insulin，尿量足夠後補鉀（鉀快速下降），血糖降至250-300 mg/dL時加葡萄糖，心電圖監測，血糖降太快注意腦水腫。"
+     "zh": "DKA治療：先補液（0.9%或0.45%食鹽水），再以幫浦靜脈給regular insulin，尿量足夠後補鉀（鉀快速下降），血糖降至250-300 mg/dL時加葡萄糖，心電圖監測，血糖降太快注意腦水腫。",
+     "why": {
+      "en": "Acidosis drives potassium out of cells into the blood even though total body potassium is already depleted, so as insulin and fluids correct the acidosis and drive potassium back into cells, serum potassium falls rapidly and must be replaced; dextrose is added once glucose nears 250-300 mg/dL to keep it from falling too fast, because a too-rapid drop can pull water osmotically into brain cells and cause cerebral edema.",
+      "zh": "酸中毒會使鉀從細胞內移出到血液中，即使體內鉀總量其實已經耗損，因此當胰島素與輸液糾正酸中毒並將鉀送回細胞內時，血鉀會迅速下降而需要補充；血糖降至250-300 mg/dL時加入葡萄糖，是為了避免血糖降得太快，因為太快下降會以滲透方式將水分拉入腦細胞，造成腦水腫。"
+     }
     },
     {
      "en": "HHS (type 2, older): glucose over 800 mg/dL, osmolarity over 350, no ketosis or acidosis, gradual onset, severe dehydration and neurological changes; treat with careful fluids (heart failure risk), electrolytes, insulin.",
-     "zh": "HHS（第2型、老年）：血糖大於800 mg/dL、滲透壓大於350、無酮症或酸中毒、逐漸發作、嚴重脫水與神經症狀；謹慎補液（心衰風險）、電解質、胰島素。"
+     "zh": "HHS（第2型、老年）：血糖大於800 mg/dL、滲透壓大於350、無酮症或酸中毒、逐漸發作、嚴重脫水與神經症狀；謹慎補液（心衰風險）、電解質、胰島素。",
+     "why": {
+      "en": "Because enough endogenous insulin remains to prevent fat breakdown and ketone formation, unlike the absolute insulin deficiency in DKA, the hyperglycemia in HHS can climb unchecked for days without the early warning of acidosis, letting glucose and osmolarity reach extreme levels before it's recognized, and the resulting profound osmotic diuresis causes severe dehydration and neurological changes from the shrinkage of brain cells in a hyperosmolar state.",
+      "zh": "由於仍有足夠的內生胰島素能阻止脂肪分解與酮體形成，不同於DKA的絕對胰島素缺乏，HHS的高血糖可在數日內不受控制地持續上升，卻沒有酸中毒的早期警訊，使血糖與滲透壓在被發現前便已達到極端程度，隨之而來的嚴重滲透性利尿造成重度脫水，高滲透壓狀態下腦細胞萎縮也引起神經症狀改變。"
+     }
     },
     {
      "en": "Sick-day rules: continue insulin, check glucose and ketones every 3-4 hours, sip fluids every 30-60 minutes, call PHCP if glucose above 250-300, ketonuria over 24 hours, unable to eat or drink for 4 hours.",
-     "zh": "生病期間守則：持續使用胰島素、每3-4小時測血糖與尿酮、每30-60分鐘小口喝水、血糖大於250-300、酮尿超過24小時、4小時無法進食飲水須通知醫師。"
+     "zh": "生病期間守則：持續使用胰島素、每3-4小時測血糖與尿酮、每30-60分鐘小口喝水、血糖大於250-300、酮尿超過24小時、4小時無法進食飲水須通知醫師。",
+     "why": {
+      "en": "Illness raises counter-regulatory hormones that increase insulin needs even when a client can't eat normally, so insulin must continue rather than stop, and checking glucose and ketones every few hours catches early warning signs of impending DKA before it becomes severe.",
+      "zh": "生病時反調節荷爾蒙會升高，即使病人無法正常進食，胰島素需求仍會增加，因此必須持續使用胰島素而非停用，每隔數小時監測血糖與酮體則能在DKA惡化之前及早發現警訊。"
+     }
     }
    ],
    "pdf_pages": [
@@ -371,23 +579,43 @@
    "points": [
     {
      "en": "Retinopathy: microaneurysms, macular edema, retinal detachment, cataracts; laser photocoagulation, vitrectomy; control BP and glucose.",
-     "zh": "視網膜病變：微動脈瘤、黃斑水腫、視網膜剝離、白內障；雷射光凝、玻璃體切除；控制血壓與血糖。"
+     "zh": "視網膜病變：微動脈瘤、黃斑水腫、視網膜剝離、白內障；雷射光凝、玻璃體切除；控制血壓與血糖。",
+     "why": {
+      "en": "Chronically high glucose damages the walls of small retinal blood vessels, weakening them so they balloon into microaneurysms that can leak fluid (macular edema) or rupture (hemorrhage) and triggering abnormal, fragile new vessel growth, which is why controlling blood pressure and glucose slows the disease's progression.",
+      "zh": "長期高血糖會損害視網膜小血管壁，使其變得脆弱而形成微動脈瘤，可能滲漏液體（黃斑水腫）或破裂出血，並刺激異常脆弱的新生血管增生，這也是為何控制血壓與血糖能延緩病程進展。"
+     }
     },
     {
      "en": "Nephropathy: microalbuminuria first; restrict protein, sodium, potassium; avoid nephrotoxic drugs; dialysis or transplant.",
-     "zh": "腎病變：先出現微量白蛋白尿；限制蛋白質、鈉、鉀；避免腎毒性藥物；透析或移植。"
+     "zh": "腎病變：先出現微量白蛋白尿；限制蛋白質、鈉、鉀；避免腎毒性藥物；透析或移植。",
+     "why": {
+      "en": "Chronic hyperglycemia damages the glomerular capillaries' filtering membrane, letting protein (albumin) leak into urine well before overt kidney failure develops, which is why microalbuminuria is the earliest detectable sign; restricting dietary protein reduces the glomeruli's filtration workload, and nephrotoxic drugs are avoided because already-damaged kidneys have little reserve to tolerate further injury.",
+      "zh": "慢性高血糖會損害腎小球的過濾膜，使蛋白質（白蛋白）在明顯腎衰竭發生前便已滲入尿液，這也是為何微量白蛋白尿是最早可偵測的徵象；限制飲食蛋白質能減輕腎小球的過濾負擔，而避免腎毒性藥物則是因為已受損的腎臟幾乎沒有餘裕承受進一步傷害。"
+     }
     },
     {
      "en": "Neuropathy: peripheral (distal feet), autonomic (orthostatic hypotension, gastroparesis, neurogenic bladder, impotence, hypoglycemia unawareness), focal (cranial nerves III, VI diplopia).",
-     "zh": "神經病變：周邊型（遠端足部）、自主神經型（姿勢性低血壓、胃輕癱、神經性膀胱、陽痿、低血糖無感）、局部型（第III、VI腦神經造成複視）。"
+     "zh": "神經病變：周邊型（遠端足部）、自主神經型（姿勢性低血壓、胃輕癱、神經性膀胱、陽痿、低血糖無感）、局部型（第III、VI腦神經造成複視）。",
+     "why": {
+      "en": "Chronic hyperglycemia damages both the small blood vessels supplying peripheral nerves and the nerve fibers themselves, and because the longest nerves (to the feet) are affected first, sensory loss begins distally; autonomic nerve damage disrupts the reflexes that normally raise blood pressure on standing (causing orthostatic hypotension) and regulate gut motility (gastroparesis) and bladder emptying (neurogenic bladder).",
+      "zh": "慢性高血糖會損害供應周邊神經的小血管以及神經纖維本身，由於最長的神經（通往足部者）最先受影響，感覺喪失會從遠端開始；自主神經受損則會破壞原本在站立時升高血壓的反射（造成姿勢性低血壓），並干擾腸道蠕動（胃輕癱）與膀胱排空（神經性膀胱）的調控。"
+     }
     },
     {
      "en": "Foot care: inspect daily, wash with warm water and dry well, no soaks, moisturize but not between toes, cotton socks, well-fitting shoes never barefoot, cut nails straight, no corn treatment or heating pads.",
-     "zh": "足部照護：每日檢查、溫水清洗徹底擦乾、不泡腳、保濕但趾縫不塗、棉襪、合腳鞋且不赤腳、指甲剪平、不自行處理雞眼、不用熱敷墊。"
+     "zh": "足部照護：每日檢查、溫水清洗徹底擦乾、不泡腳、保濕但趾縫不塗、棉襪、合腳鞋且不赤腳、指甲剪平、不自行處理雞眼、不用熱敷墊。",
+     "why": {
+      "en": "Peripheral neuropathy blunts protective sensation, so a client may not feel burns, cuts or pressure injuries as they happen, which is why avoiding heating pads, going barefoot, or soaking (which macerates skin) prevents injuries that would go unnoticed on feet whose poor circulation also heals them slowly.",
+      "zh": "周邊神經病變會削弱保護性感覺，病人可能無法及時感覺到灼傷、割傷或壓力性損傷，這也是為何避免熱敷墊、赤腳行走或泡腳（會使皮膚軟化）能預防這些在循環不良、癒合緩慢的足部上容易被忽略的傷害。"
+     }
     },
     {
      "en": "Surgery: check with PHCP about withholding oral agents or insulin; metformin may be stopped 48 hours before and restarted after renal function is normal; IV glucose and insulin postoperatively; frequent glucose checks; higher risk for cardiovascular, renal problems and poor healing.",
-     "zh": "手術：向醫師確認口服藥或胰島素是否停用；metformin可能術前48小時停藥，待腎功能正常再恢復；術後給靜脈葡萄糖與胰島素；頻繁監測血糖；心血管、腎臟併發症與傷口癒合不良風險較高。"
+     "zh": "手術：向醫師確認口服藥或胰島素是否停用；metformin可能術前48小時停藥，待腎功能正常再恢復；術後給靜脈葡萄糖與胰島素；頻繁監測血糖；心血管、腎臟併發症與傷口癒合不良風險較高。",
+     "why": {
+      "en": "Metformin is cleared by the kidneys, and perioperative reductions in renal perfusion or contrast exposure can let it accumulate and trigger lactic acidosis, which is why it's held until kidney function is confirmed normal after surgery.",
+      "zh": "Metformin經腎臟排除，手術前後腎臟灌流減少或顯影劑暴露可能使其蓄積並誘發乳酸中毒，這也是為何要等術後確認腎功能正常才恢復使用。"
+     }
     }
    ],
    "pdf_pages": [
