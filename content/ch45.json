@@ -17,11 +17,19 @@
    "points": [
     {
      "en": "Cancer is uncontrolled growth of cells that lost normal growth control; it can impair immunity, blood production, GI, motor/sensory and respiratory function.",
-     "zh": "癌症是失去生長控制的細胞不受控增生，可損害免疫、造血、胃腸、運動感覺與呼吸功能。"
+     "zh": "癌症是失去生長控制的細胞不受控增生，可損害免疫、造血、胃腸、運動感覺與呼吸功能。",
+     "why": {
+      "en": "Because cancer cells lose the normal signals that limit proliferation and literally replace or crowd out functioning tissue wherever they grow, the specific problems a client develops simply mirror which organ system the tumor has invaded.",
+      "zh": "由於癌細胞失去抑制增生的正常訊號，並在生長處直接取代或擠壓正常組織，病人出現的問題其實反映腫瘤侵犯的是哪個器官系統。"
+     }
     },
     {
      "en": "Metastasis: local seeding, bloodborne (most common), lymphatic spread.",
-     "zh": "轉移途徑：局部播種、血行性（最常見）、淋巴性。"
+     "zh": "轉移途徑：局部播種、血行性（最常見）、淋巴性。",
+     "why": {
+      "en": "Tumors induce their own blood supply (angiogenesis), and this rich capillary network gives malignant cells the easiest access into the systemic circulation, which is why bloodborne spread is the most common route of metastasis.",
+      "zh": "腫瘤會誘導自身長出血管（血管新生），這套密集的毛細血管網讓惡性細胞最容易進入全身循環，因此血行性轉移是最常見的轉移途徑。"
+     }
     },
     {
      "en": "Solid tumors arise in organs; hematological cancers (leukemia, lymphoma, myeloma) arise from blood-forming tissue.",
@@ -29,11 +37,19 @@
     },
     {
      "en": "Grading (I-IV) describes cell differentiation under the microscope; staging (0-IV) describes size, spread and metastasis. Stage 0 = in situ, stage IV = distant metastasis.",
-     "zh": "分級（I-IV）描述顯微鏡下細胞分化程度；分期（0-IV）描述大小、擴散與轉移。0期=原位癌，IV期=遠處轉移。"
+     "zh": "分級（I-IV）描述顯微鏡下細胞分化程度；分期（0-IV）描述大小、擴散與轉移。0期=原位癌，IV期=遠處轉移。",
+     "why": {
+      "en": "Grading reflects how far a tumor's cells have drifted from their normal, well-organized parent tissue, and the less differentiated (higher-grade) they are, the fewer normal growth controls remain, which is why high-grade tumors tend to grow and spread faster.",
+      "zh": "分級反映腫瘤細胞偏離正常、分化良好母組織的程度；分化越差（級別越高），殘留的生長控制機制越少，因此高級別腫瘤通常生長與擴散更快。"
+     }
     },
     {
      "en": "Risks: chemical, physical (radiation, UV), viral (EBV, HBV, HPV), H. pylori, tobacco, obesity, diet, genetics, age, immunosuppression.",
-     "zh": "危險因子：化學物質、物理因素（輻射、紫外線）、病毒（EBV、HBV、HPV）、幽門螺旋桿菌、菸草、肥胖、飲食、遺傳、年齡、免疫抑制。"
+     "zh": "危險因子：化學物質、物理因素（輻射、紫外線）、病毒（EBV、HBV、HPV）、幽門螺旋桿菌、菸草、肥胖、飲食、遺傳、年齡、免疫抑制。",
+     "why": {
+      "en": "Immunosuppression raises cancer risk because the immune system normally performs surveillance, recognizing and destroying abnormal cells before they can establish a tumor; when that surveillance is impaired, malignant clones can survive and grow unchecked.",
+      "zh": "免疫抑制會提高癌症風險，因為免疫系統原本會持續監視並消滅異常細胞，防止腫瘤形成；當這種監視功能受損時，惡性細胞株便能存活並不受控制地增生。"
+     }
     },
     {
      "en": "Early detection: mammography, Pap test, stool occult blood, colonoscopy, breast and testicular self-exam, skin checks, and the nine CAUTION-US warning signs.",
@@ -41,7 +57,11 @@
     },
     {
      "en": "Biopsy is the definitive diagnosis; types are needle, incisional, excisional and staging. Frozen section gives results in minutes; permanent paraffin section takes about 24 hours but is clearer.",
-     "zh": "切片為確診方法；類型有針吸、切開、全切除與分期切片。冷凍切片數分鐘出結果；石蠟永久切片約24小時但較清晰。"
+     "zh": "切片為確診方法；類型有針吸、切開、全切除與分期切片。冷凍切片數分鐘出結果；石蠟永久切片約24小時但較清晰。",
+     "why": {
+      "en": "Frozen sections trade some tissue detail for speed because rapid freezing can distort cell architecture, which is acceptable for a quick intraoperative decision, whereas paraffin fixation preserves cellular detail for an accurate definitive diagnosis but takes about a day to process.",
+      "zh": "冷凍切片為求速度而犧牲部分組織細節，因為快速冷凍會使細胞結構變形，適合術中快速判斷；而石蠟固定能保留細胞細節以利確診，但需約一天處理時間。"
+     }
     },
     {
      "en": "Other tests: CBC, CT/PET, MRI, tumor markers (CEA, alpha-fetoprotein), bone marrow exam, endoscopy; invasive procedures need informed consent.",
@@ -49,15 +69,27 @@
     },
     {
      "en": "Cancer pain arises from bone destruction, organ obstruction, nerve compression, infiltration, inflammation and anxiety.",
-     "zh": "癌痛源於骨破壞、器官阻塞、神經壓迫、組織浸潤、發炎與焦慮。"
+     "zh": "癌痛源於骨破壞、器官阻塞、神經壓迫、組織浸潤、發炎與焦慮。",
+     "why": {
+      "en": "Bone destruction is especially painful because the periosteum covering bone is richly supplied with pain fibers, so lytic lesions that stretch or erode it trigger pain disproportionate to the size of the lesion.",
+      "zh": "骨破壞特別疼痛，是因為覆蓋骨骼的骨膜含有豐富的痛覺神經纖維，溶骨性病灶只要撐開或侵蝕骨膜，便會引發與病灶大小不成比例的劇痛。"
+     }
     },
     {
      "en": "Pain is what the client says it is. Most cancer pain is controlled with around-the-clock oral opioids; mild pain uses acetaminophen/NSAIDs; severe pain uses morphine, hydromorphone, methadone; neuropathic pain may need anticonvulsants or antidepressants.",
-     "zh": "疼痛以病人主訴為準。多數癌痛可用口服鴉片類藥物定時給予控制；輕度用acetaminophen/NSAIDs；重度用morphine、hydromorphone、methadone；神經痛可用抗癲癇藥或抗憂鬱藥。"
+     "zh": "疼痛以病人主訴為準。多數癌痛可用口服鴉片類藥物定時給予控制；輕度用acetaminophen/NSAIDs；重度用morphine、hydromorphone、methadone；神經痛可用抗癲癇藥或抗憂鬱藥。",
+     "why": {
+      "en": "Around-the-clock dosing keeps pain from building back up between doses rather than chasing it after it returns, while neuropathic pain responds poorly to opioids alone because it arises from damaged nerve signaling rather than tissue injury, which is why anticonvulsants or antidepressants that calm abnormal nerve firing are added.",
+      "zh": "定時給藥可避免疼痛在藥效消退後反彈，而不是等疼痛出現才追著治療；神經痛對單用鴉片類反應較差，因為其成因是受損神經的異常放電而非組織損傷，因此需加入能抑制異常神經放電的抗癲癇藥或抗憂鬱藥。"
+     }
     },
     {
      "en": "Use equianalgesic charts when changing routes; add relaxation, imagery, biofeedback, massage, heat/cold.",
-     "zh": "更換給藥途徑時使用等效鎮痛換算表；加入放鬆、意象、生理回饋、按摩與冷熱敷。"
+     "zh": "更換給藥途徑時使用等效鎮痛換算表；加入放鬆、意象、生理回饋、按摩與冷熱敷。",
+     "why": {
+      "en": "Different routes of the same opioid are absorbed and metabolized differently, so switching routes without converting the dose using an equianalgesic chart can leave the client underdosed and in pain, or overdosed and at risk for respiratory depression.",
+      "zh": "同一種鴉片類藥物經不同途徑給藥時吸收與代謝速率不同，若更換途徑卻未用等效鎮痛換算表調整劑量，可能造成劑量不足而疼痛未緩解，或劇量過多而有呼吸抑制風險。"
+     }
     }
    ],
    "pdf_pages": [
@@ -74,23 +106,43 @@
    "points": [
     {
      "en": "Surgery types: prophylactic, curative, control (debulking), palliative, reconstructive. Risks include pain, infection, bleeding, thromboembolism and body image grief.",
-     "zh": "手術類型：預防性、根治性、控制性（減積）、緩和性、重建性。風險包括疼痛、感染、出血、血栓與身體意象失落。"
+     "zh": "手術類型：預防性、根治性、控制性（減積）、緩和性、重建性。風險包括疼痛、感染、出血、血栓與身體意象失落。",
+     "why": {
+      "en": "Debulking a tumor that cannot be fully removed still helps because fewer remaining cancer cells means a smaller burden for chemotherapy or radiation to destroy, and shrinking the mass can also restore blood flow and drug delivery to the area.",
+      "zh": "即使無法完全切除腫瘤，減積手術仍有幫助，因為殘留的癌細胞越少，化療或放療需要消滅的負荷就越小；縮小腫塊也能改善該區域的血流與藥物輸送。"
+     }
     },
     {
      "en": "Chemotherapy is systemic and harms rapidly dividing normal cells (skin, hair, GI lining, sperm, bone marrow); combinations are timed around the nadir. See Chapter 46.",
-     "zh": "化療為全身性，傷害快速分裂的正常細胞（皮膚、毛髮、胃腸黏膜、精子、骨髓）；組合療程依最低點（nadir）安排。詳見第46章。"
+     "zh": "化療為全身性，傷害快速分裂的正常細胞（皮膚、毛髮、胃腸黏膜、精子、骨髓）；組合療程依最低點（nadir）安排。詳見第46章。",
+     "why": {
+      "en": "Chemotherapy drugs work by targeting features of rapidly dividing cells, which is exactly what makes cancer cells vulnerable, but normal tissues that also divide quickly (skin, hair follicles, gut lining, sperm, marrow) share that same vulnerability, which is why those are the tissues damaged as side effects; staggering drugs around the shared nadir avoids compounding marrow suppression from multiple agents at once.",
+      "zh": "化療藥物是針對快速分裂細胞的特性發揮作用，這正是癌細胞的弱點，但皮膚、毛囊、腸黏膜、精子與骨髓等同樣快速分裂的正常組織也共享這個弱點，因此成為副作用發生的部位；將用藥時間錯開最低點（nadir）可避免多種藥物同時疊加骨髓抑制。"
+     }
     },
     {
      "en": "External beam radiation: client is not radioactive; teach skin care (no lotions or powders unless prescribed, mild soap, pat dry, avoid sun, do not wash off markings). Fatigue is the most common side effect.",
-     "zh": "外部放射治療：病人不具放射性；皮膚護理：未經處方不塗乳液粉劑、溫和肥皂、輕拍擦乾、避免日曬、勿洗掉標記。疲倦為最常見副作用。"
+     "zh": "外部放射治療：病人不具放射性；皮膚護理：未經處方不塗乳液粉劑、溫和肥皂、輕拍擦乾、避免日曬、勿洗掉標記。疲倦為最常見副作用。",
+     "why": {
+      "en": "External beam radiation passes through the client from an outside source and does not leave any radioactive material behind, which is why the client poses no radiation hazard to others; fatigue is thought to reflect the energy the body expends repairing cells damaged within the treatment field and clearing the inflammatory byproducts of that tissue injury, a systemic feeling of tiredness arising from a locally confined effect.",
+      "zh": "外部放射治療的輻射來自體外來源，照射後不會在病人體內留下放射性物質，因此病人不會對他人造成放射危害；疲倦可能反映身體為修復照射範圍內受損的細胞、並清除組織損傷產生的發炎副產物所消耗的能量，這種全身性的疲憊感其實源自局部範圍的損傷。"
+     }
     },
     {
      "en": "Brachytherapy: sealed source implants make the client radioactive but excreta are not; unsealed source (oral/IV) makes body fluids radioactive for about 48 hours.",
-     "zh": "近接治療：密封式植入使病人具放射性，但排泄物不具放射性；非密封式（口服/靜脈）使體液具放射性約48小時。"
+     "zh": "近接治療：密封式植入使病人具放射性，但排泄物不具放射性；非密封式（口服/靜脈）使體液具放射性約48小時。",
+     "why": {
+      "en": "A sealed source stays enclosed in a solid implant, so only radiation escapes outward while body fluids never contact the radioactive material; an unsealed source is given orally or IV and actually enters the bloodstream, so it is absorbed into and later excreted through body fluids, making those fluids radioactive until the source clears.",
+      "zh": "密封式放射源被封裝在固體植入物內，只有輻射會向外穿透，體液不會接觸到放射物質本身；非密封式則經口服或靜脈給予，會真正進入血液，因此被吸收並隨體液排出，使體液在放射源清除前具放射性。"
+     }
     },
     {
      "en": "Sealed implant precautions: private room, sign on door, 30 minutes per caregiver per shift, dosimeter badge, lead shielding, rotate staff, no pregnant staff, no children under 16 or pregnant visitors, visitors 6 feet away and 30 minutes/day, never touch a dislodged source (use long forceps into a lead container).",
-     "zh": "密封植入防護：單人房、門上警示、每位照護者每班30分鐘、佩戴劑量計、鉛屏蔽、輪替人員、懷孕者不可照護、16歲以下兒童與孕婦不可探視、訪客距離6呎且每日30分鐘、掉落放射源不可徒手碰觸（以長夾放入鉛容器）。"
+     "zh": "密封植入防護：單人房、門上警示、每位照護者每班30分鐘、佩戴劑量計、鉛屏蔽、輪替人員、懷孕者不可照護、16歲以下兒童與孕婦不可探視、訪客距離6呎且每日30分鐘、掉落放射源不可徒手碰觸（以長夾放入鉛容器）。",
+     "why": {
+      "en": "All of these measures apply the same basic radiation-safety principle of limiting time, increasing distance, and adding shielding, which together reduce the cumulative radiation dose absorbed by caregivers and visitors.",
+      "zh": "這些措施都是運用相同的輻射防護原則——縮短時間、增加距離、加強屏蔽——以降低照護者與訪客所累積吸收的輻射劑量。"
+     }
     },
     {
      "en": "After implant removal the client is not radioactive; cancer is not contagious.",
@@ -110,23 +162,43 @@
    "points": [
     {
      "en": "BMT or PBSCT replaces marrow destroyed by high-dose chemotherapy or radiation; used for leukemia, lymphoma, myeloma and neuroblastoma.",
-     "zh": "骨髓或周邊血幹細胞移植用以取代被高劑量化放療破壞的骨髓；用於白血病、淋巴瘤、骨髓瘤與神經母細胞瘤。"
+     "zh": "骨髓或周邊血幹細胞移植用以取代被高劑量化放療破壞的骨髓；用於白血病、淋巴瘤、骨髓瘤與神經母細胞瘤。",
+     "why": {
+      "en": "High-dose chemotherapy and total-body radiation are deliberately given at marrow-destroying doses to wipe out every malignant cell they can reach, but this also kills the client's healthy blood-forming stem cells, so a transplant is the only way to avoid fatal infection or hemorrhage from permanent marrow failure.",
+      "zh": "高劑量化療與全身放療是刻意以足以破壞骨髓的劑量給予，以盡可能清除惡性細胞，但這同時也會殺死病人健康的造血幹細胞，因此唯有移植才能避免因骨髓永久衰竭而導致的致命感染或出血。"
+     }
     },
     {
      "en": "Donor types: autologous (own cells, most common, harvested in remission and frozen), allogeneic (sibling/unrelated), syngeneic (identical twin).",
-     "zh": "捐贈類型：自體（最常見，緩解期採集冷凍）、異體（手足或非親屬）、同基因（同卵雙胞胎）。"
+     "zh": "捐贈類型：自體（最常見，緩解期採集冷凍）、異體（手足或非親屬）、同基因（同卵雙胞胎）。",
+     "why": {
+      "en": "Autologous cells are harvested during remission, when the marrow is as free of detectable malignant cells as possible, to lower the chance of reinfusing cancer along with the stem cells; because the cells are the client's own, autologous transplant also avoids the graft-versus-host reaction seen with donor cells.",
+      "zh": "自體幹細胞在緩解期採集，是因為此時骨髓中可偵測到的惡性細胞最少，可降低將癌細胞連同幹細胞一起輸回的風險；由於細胞來自病人本身，自體移植也不會出現異體細胞所引發的移植物抗宿主反應。"
+     }
     },
     {
      "en": "Steps: harvest (apheresis 4-6 hours, or iliac crest aspiration), conditioning regimen, infusion through central line like a transfusion, then engraftment when WBC, RBC and platelets begin to rise (2-5 weeks).",
-     "zh": "步驟：採集（血球分離4-6小時或髂骨抽取）、前處置（conditioning）、經中央靜脈如輸血般輸注、植入成功時白血球、紅血球、血小板開始回升（2-5週）。"
+     "zh": "步驟：採集（血球分離4-6小時或髂骨抽取）、前處置（conditioning）、經中央靜脈如輸血般輸注、植入成功時白血球、紅血球、血小板開始回升（2-5週）。",
+     "why": {
+      "en": "The conditioning regimen is deliberately immunosuppressive and marrow-ablative so that the recipient's immune system will not reject the incoming stem cells and so there is empty marrow space available for the new cells to settle into and engraft.",
+      "zh": "前處置方案刻意具有免疫抑制與骨髓清除作用，目的是讓受贈者的免疫系統不會排斥新輸入的幹細胞，同時清出空間讓新細胞能夠落地並成功植入。"
+     }
     },
     {
      "en": "Until engraftment the client has no natural immunity: infection, bleeding, neutropenia and thrombocytopenia are the main risks.",
-     "zh": "植入前病人無自然免疫力：主要風險為感染、出血、嗜中性球與血小板低下。"
+     "zh": "植入前病人無自然免疫力：主要風險為感染、出血、嗜中性球與血小板低下。",
+     "why": {
+      "en": "Because conditioning wipes out the precursors of white cells, red cells and platelets before the transplanted stem cells have had time to repopulate the marrow, the client is left with essentially no ongoing production of any blood cell line during this window, not just low white cells.",
+      "zh": "由於前處置在移植幹細胞尚未有時間重新填補骨髓之前，已先清除白血球、紅血球與血小板的前驅細胞，這段期間病人幾乎完全沒有任何血球系的持續生成，而不只是白血球偏低。"
+     }
     },
     {
      "en": "Complications: failure to engraft, graft-versus-host disease (allogeneic: donor cells attack recipient), hepatic veno-occlusive disease (RUQ pain, jaundice, ascites, weight gain, hepatomegaly).",
-     "zh": "併發症：植入失敗、移植物抗宿主病（異體：捐贈細胞攻擊受贈者）、肝靜脈阻塞症（右上腹痛、黃疸、腹水、體重增加、肝腫大）。"
+     "zh": "併發症：植入失敗、移植物抗宿主病（異體：捐贈細胞攻擊受贈者）、肝靜脈阻塞症（右上腹痛、黃疸、腹水、體重增加、肝腫大）。",
+     "why": {
+      "en": "Graft-versus-host disease occurs only in allogeneic transplants because the donor's immune cells are genetically distinct from the recipient's and recognize the recipient's tissues as foreign, mounting an attack against them even though the heavily immunosuppressed recipient cannot mount a matching rejection response of its own.",
+      "zh": "移植物抗宿主病只出現在異體移植，因為捐贈者的免疫細胞與受贈者基因不同，會將受贈者的組織視為外來物並發動攻擊；相對地，接受高度免疫抑制的受贈者卻無法產生相應的排斥反應。"
+     }
     }
    ],
    "pdf_pages": [
@@ -146,39 +218,75 @@
     },
     {
      "en": "Findings: anemia (pallor, fatigue, tachycardia), thrombocytopenia (petechiae, bleeding), fever, enlarged nodes/spleen/liver, bone pain; bone marrow biopsy shows blasts.",
-     "zh": "表現：貧血（蒼白、疲倦、心搏過速）、血小板低下（瘀點、出血）、發燒、淋巴結脾肝腫大、骨痛；骨髓切片可見芽細胞。"
+     "zh": "表現：貧血（蒼白、疲倦、心搏過速）、血小板低下（瘀點、出血）、發燒、淋巴結脾肝腫大、骨痛；骨髓切片可見芽細胞。",
+     "why": {
+      "en": "The marrow fills with proliferating immature blast cells that crowd out the normal precursors of red cells, platelets, and functional white cells, so despite the overgrowth of leukocytes, the client actually develops anemia, bleeding, and infection together, the classic pattern of marrow failure.",
+      "zh": "增生的不成熟芽細胞充滿骨髓，擠壓正常紅血球、血小板與功能性白血球前驅細胞的生長空間，因此儘管白血球數目增多，病人卻同時出現貧血、出血與感染，這正是骨髓衰竭的典型表現。"
+     }
     },
     {
      "en": "Infection is a leading cause of death: protective isolation, private room (HEPA if possible), strict hand hygiene, no fresh flowers or plants, neutropenic diet without raw fruits and vegetables, no rectal temperatures or invasive procedures, no live vaccines.",
-     "zh": "感染為主要死因：保護性隔離、單人房（可行時HEPA）、嚴格洗手、不放鮮花植物、嗜中性球低下飲食（不吃生鮮蔬果）、不測肛溫與避免侵入性處置、不打活性疫苗。"
+     "zh": "感染為主要死因：保護性隔離、單人房（可行時HEPA）、嚴格洗手、不放鮮花植物、嗜中性球低下飲食（不吃生鮮蔬果）、不測肛溫與避免侵入性處置、不打活性疫苗。",
+     "why": {
+      "en": "Although total white cell counts may look normal or even high, the circulating cells are mostly immature, nonfunctional blasts, so the client is functionally neutropenic; fresh produce, flowers, and standing water can carry molds and bacteria that a normal immune system clears easily but this one cannot, and a live vaccine could actually cause disease rather than protect against it.",
+      "zh": "即使白血球總數看起來正常甚至偏高，循環中的細胞大多是不成熟、無功能的芽細胞，病人實際上處於功能性嗜中性球低下狀態；生鮮蔬果、鮮花與積水可能帶有正常免疫系統能輕易清除但此時無法清除的黴菌與細菌，而活性疫苗反而可能引發疾病而非提供保護。"
+     }
     },
     {
      "en": "Bleeding: risk under 50,000/mm3, spontaneous under 20,000/mm3 (may need platelet transfusion); soft toothbrush, electric razor, stool softeners, avoid NSAIDs, no suppositories or enemas, pad side rails.",
-     "zh": "出血：低於50,000/mm3有風險，低於20,000/mm3可能自發性出血（可能需輸血小板）；軟毛牙刷、電動刮鬍刀、軟便劑、避免NSAIDs、不用栓劑灌腸、床欄加墊。"
+     "zh": "出血：低於50,000/mm3有風險，低於20,000/mm3可能自發性出血（可能需輸血小板）；軟毛牙刷、電動刮鬍刀、軟便劑、避免NSAIDs、不用栓劑灌腸、床欄加墊。",
+     "why": {
+      "en": "NSAIDs and aspirin are avoided because they inhibit platelet aggregation on top of an already low platelet count, compounding the bleeding risk, and rectal procedures or suppositories are avoided because the fragile rectal mucosa can tear and bleed with minimal trauma when platelets are this low.",
+      "zh": "NSAIDs與阿斯匹靈會抑制血小板凝集，在血小板本已偏低的情況下更加提高出血風險；而肛門處置或栓劑之所以避免使用，是因為血小板極低時，脆弱的直腸黏膜只要輕微創傷就可能破裂出血。"
+     }
     },
     {
      "en": "Mucositis care (Box 45.8): soft brush, rinse, avoid alcohol or glycerin mouthwash, soft bland warm foods. Fatigue: small frequent high-calorie meals and rest.",
-     "zh": "口腔黏膜炎照護（Box 45.8）：軟毛牙刷、漱口、避免含酒精或甘油漱口水、溫和軟質食物。疲倦：少量多餐高熱量並充分休息。"
+     "zh": "口腔黏膜炎照護（Box 45.8）：軟毛牙刷、漱口、避免含酒精或甘油漱口水、溫和軟質食物。疲倦：少量多餐高熱量並充分休息。",
+     "why": {
+      "en": "Mucositis develops because chemotherapy and the disease itself damage the rapidly dividing epithelial cells lining the mouth, leaving fragile, denuded mucosa; alcohol- or glycerin-based rinses are avoided because they are drying and irritating to this already compromised tissue and can worsen pain and delay healing.",
+      "zh": "口腔黏膜炎是因為化療與疾病本身損害口腔內快速分裂的上皮細胞，留下脆弱、裸露的黏膜；含酒精或甘油的漱口水之所以要避免，是因為它們會使這已受損的組織更乾燥、更刺激，加重疼痛並延緩癒合。"
+     }
     },
     {
      "en": "Chemotherapy phases: induction (remission), consolidation (cure), maintenance (stay in remission).",
-     "zh": "化療階段：誘導（緩解）、鞏固（治癒）、維持（保持緩解）。"
+     "zh": "化療階段：誘導（緩解）、鞏固（治癒）、維持（保持緩解）。",
+     "why": {
+      "en": "Induction kills the bulk of the rapidly dividing leukemic cells to achieve a visible remission, but a small number of malignant cells can persist below the level that testing can detect, so consolidation and maintenance phases are needed afterward to eradicate that residual disease and prevent relapse.",
+      "zh": "誘導治療可殺死大量快速分裂的白血病細胞以達到可見的緩解，但仍可能有少量惡性細胞殘留在檢測偵測不到的程度，因此之後需要鞏固與維持治療來消除這些殘存疾病，以預防復發。"
+     }
     },
     {
      "en": "Hodgkin's: Reed-Sternberg cells in nodes; cervical nodes first, fever, night sweats, weight loss, fatigue, painless nodes; PET/CT stage; early stage treated with external radiation, advanced with multiagent chemotherapy; discuss sperm banking.",
-     "zh": "何杰金氏：淋巴結出現Reed-Sternberg細胞；頸部淋巴結先受侵、發燒、盜汗、體重減輕、疲倦；以PET/CT分期；早期以外部放療，晚期多藥化療；討論精子保存。"
+     "zh": "何杰金氏：淋巴結出現Reed-Sternberg細胞；頸部淋巴結先受侵、發燒、盜汗、體重減輕、疲倦；以PET/CT分期；早期以外部放療，晚期多藥化療；討論精子保存。",
+     "why": {
+      "en": "The fever, night sweats, and weight loss of Hodgkin's lymphoma reflect cytokines released by the tumor's own inflammatory and immune activity rather than infection; sperm banking is discussed before treatment because the alkylating chemotherapy and pelvic radiation used against the disease commonly damage sperm-producing cells and can cause irreversible infertility.",
+      "zh": "何杰金氏淋巴瘤的發燒、盜汗與體重減輕，是腫瘤本身發炎與免疫活動所釋放的細胞激素所造成，而非感染；之所以要在治療前討論精子保存，是因為治療所用的烷化劑化療與骨盆放療常會損害精子生成細胞，可能造成不可逆的不孕。"
+     }
     },
     {
      "en": "Multiple myeloma: malignant plasma cells destroy bone; bone pain (ribs, spine, pelvis), pathological fractures, hypercalcemia, high uric acid, renal failure, recurrent infection, anemia.",
-     "zh": "多發性骨髓瘤：惡性漿細胞破壞骨骼；肋骨脊椎骨盆疼痛、病理性骨折、高血鈣、高尿酸、腎衰竭、反覆感染、貧血。"
+     "zh": "多發性骨髓瘤：惡性漿細胞破壞骨骼；肋骨脊椎骨盆疼痛、病理性骨折、高血鈣、高尿酸、腎衰竭、反覆感染、貧血。",
+     "why": {
+      "en": "Malignant plasma cells secrete factors that activate osteoclasts, driving the bone resorption responsible for both the lytic bone pain/fractures and the hypercalcemia as calcium spills out of dissolving bone; the same light chains that cause Bence Jones proteinuria can clog the renal tubules, and because the malignant clone crowds out normal plasma cells, overall antibody diversity falls even though total protein is high, explaining the recurrent infections.",
+      "zh": "惡性漿細胞分泌的因子會活化破骨細胞，促使骨質被分解，這同時造成溶骨性骨痛／骨折，也使骨骼釋出的鈣進入血液形成高血鈣；造成Bence Jones蛋白尿的同一種輕鏈也會堵塞腎小管，而惡性細胞株擠壓正常漿細胞的結果，使整體抗體多樣性下降，儘管總蛋白偏高，仍容易反覆感染。"
+     }
     },
     {
      "en": "Urine Bence Jones protein and bone marrow aspirate with immature plasma cells support diagnosis.",
-     "zh": "尿液Bence Jones蛋白與骨髓抽吸出現不成熟漿細胞可輔助診斷。"
+     "zh": "尿液Bence Jones蛋白與骨髓抽吸出現不成熟漿細胞可輔助診斷。",
+     "why": {
+      "en": "Bence Jones proteins are free immunoglobulin light chains produced by the malignant plasma cell clone; they are small enough to pass through the glomerulus and appear in the urine, which is why urine testing, not just serum protein studies, is used to detect them.",
+      "zh": "Bence Jones蛋白是惡性漿細胞株所製造的游離免疫球蛋白輕鏈，分子小到可通過腎小球而出現於尿液中，因此需以尿液檢測而非僅靠血清蛋白檢查來偵測。"
+     }
     },
     {
      "en": "Care: at least 2 L fluid per day, ambulation, handle gently to avoid fractures, IV fluids and diuretics for calcium, bisphosphonates, analgesics, monitor kidney function.",
-     "zh": "照護：每日至少2 L水分、鼓勵活動、輕柔搬動防骨折、靜脈輸液與利尿劑降鈣、雙磷酸鹽、止痛、監測腎功能。"
+     "zh": "照護：每日至少2 L水分、鼓勵活動、輕柔搬動防骨折、靜脈輸液與利尿劑降鈣、雙磷酸鹽、止痛、監測腎功能。",
+     "why": {
+      "en": "Generous fluid intake promotes renal excretion of the excess calcium and uric acid and dilutes the light chains, lowering the risk of cast nephropathy and calcium-related kidney injury; ambulation (rather than bed rest) is encouraged because immobility itself accelerates bone resorption, and bisphosphonates directly counter the problem by inhibiting the osteoclast activity that is destroying the bone.",
+      "zh": "大量補充水分能促進腎臟排出過多的鈣與尿酸，並稀釋輕鏈，降低管型腎病變與鈣相關腎損傷的風險；鼓勵活動（而非臥床）是因為臥床不動本身會加速骨質再吸收，而雙磷酸鹽則直接抑制破壞骨骼的破骨細胞活性，從根本上對抗問題。"
+     }
     }
    ],
    "pdf_pages": [
@@ -197,23 +305,43 @@
    "points": [
     {
      "en": "Testicular cancer (ages 15-40; cryptorchidism risk): painless swelling, heavy 'dragging' feeling; do monthly testicular self-exam after a warm shower; unilateral orchiectomy and possibly retroperitoneal node dissection; offer sperm banking; ice pack first 48 hours.",
-     "zh": "睪丸癌（15-40歲；隱睪症為危險因子）：無痛腫大、下墜感；溫水淋浴後每月自我檢查；單側睪丸切除與可能的腹膜後淋巴結清除；提供精子保存；術後前48小時冰敷。"
+     "zh": "睪丸癌（15-40歲；隱睪症為危險因子）：無痛腫大、下墜感；溫水淋浴後每月自我檢查；單側睪丸切除與可能的腹膜後淋巴結清除；提供精子保存；術後前48小時冰敷。",
+     "why": {
+      "en": "A warm shower relaxes the scrotal skin and cremaster muscle, making a subtle mass much easier to feel than when the scrotum is tense and contracted; an ice pack in the first 48 hours limits swelling and discomfort by causing local vasoconstriction and dampening the early inflammatory response.",
+      "zh": "溫水淋浴能放鬆陰囊皮膚與提睪肌，使細微腫塊比在陰囊緊縮時更容易被摸到；術後前48小時冰敷則藉由局部血管收縮、減緩早期發炎反應，以降低腫脹與不適。"
+     }
     },
     {
      "en": "Cervical cancer: HPV, smoking, early intercourse, multiple partners; painless postcoital bleeding and foul discharge; Pap test and HPV vaccine prevent; treatments include laser, cryosurgery (watery discharge several weeks, no tampons or intercourse), conization, hysterectomy and pelvic exenteration.",
-     "zh": "子宮頸癌：HPV、吸菸、初次性行為早、多重性伴侶；無痛性性交後出血與惡臭分泌物；抹片與HPV疫苗可預防；治療包括雷射、冷凍（數週水樣分泌物，避免棉條與性行為）、錐狀切除、子宮切除與骨盆腔臟器切除。"
+     "zh": "子宮頸癌：HPV、吸菸、初次性行為早、多重性伴侶；無痛性性交後出血與惡臭分泌物；抹片與HPV疫苗可預防；治療包括雷射、冷凍（數週水樣分泌物，避免棉條與性行為）、錐狀切除、子宮切除與骨盆腔臟器切除。",
+     "why": {
+      "en": "Postcoital bleeding occurs because abnormal cervical tissue is friable and bleeds easily with the minor trauma of intercourse; after cryosurgery, the frozen tissue undergoes necrosis and sloughs away as the cervix heals, which is why a watery discharge persists for weeks and tampons or intercourse are avoided to protect that healing surface from trauma or infection.",
+      "zh": "性交後出血是因為異常的子宮頸組織脆弱易碎，輕微的性交創傷即可致其出血；冷凍手術後，被冷凍的組織會因壞死而逐漸脫落以完成癒合，因此會有數週水樣分泌物，也因此要避免棉條與性行為以保護正在癒合中的傷面，避免創傷或感染。"
+     }
     },
     {
      "en": "After hysterectomy: monitor bleeding (more than one saturated pad per hour is excessive), SCDs, coughing and deep breathing, avoid lifting over 20 lb, no intercourse for 3-6 weeks. Pelvic exenteration: ileal conduit, colostomy, sexual counseling.",
-     "zh": "子宮切除術後：監測出血（每小時浸濕超過一片護墊為過量）、使用間歇壓迫裝置、咳嗽深呼吸、避免提超過20磅、3-6週內不性行為。骨盆臟器切除：迴腸導管、結腸造口、性諮詢。"
+     "zh": "子宮切除術後：監測出血（每小時浸濕超過一片護墊為過量）、使用間歇壓迫裝置、咳嗽深呼吸、避免提超過20磅、3-6週內不性行為。骨盆臟器切除：迴腸導管、結腸造口、性諮詢。",
+     "why": {
+      "en": "Lifting, straining, and intercourse are restricted because they raise intra-abdominal or pelvic pressure and place mechanical stress on the healing vaginal cuff or incision before it has regained its full strength, risking dehiscence or hemorrhage.",
+      "zh": "限制提重物、用力與性行為，是因為這些動作會增加腹內或骨盆腔壓力，對尚未完全癒合、強度未恢復的陰道縫合處或傷口造成機械性壓力，可能導致傷口裂開或出血。"
+     }
     },
     {
      "en": "Ovarian cancer: often silent until advanced, bloating, urinary frequency, CA-125; surgery with debulking plus chemotherapy, intraperitoneal chemotherapy.",
-     "zh": "卵巢癌：晚期前常無症狀，腹脹、頻尿、CA-125上升；手術減積加化療、腹腔內化療。"
+     "zh": "卵巢癌：晚期前常無症狀，腹脹、頻尿、CA-125上升；手術減積加化療、腹腔內化療。",
+     "why": {
+      "en": "Because the ovaries sit freely within the peritoneal cavity, a growing tumor can expand for a long time without pressing on any structure that would produce an early, localized symptom, so by the time vague symptoms like bloating appear, the disease is often already advanced; intraperitoneal chemotherapy exploits direct contact with the peritoneal surfaces where ovarian cancer typically spreads, delivering a much higher drug concentration there than IV therapy alone.",
+      "zh": "由於卵巢位於腹膜腔內可自由活動的空間，生長中的腫瘤可以在不壓迫任何會產生早期局部症狀的結構下持續擴大，因此等到腹脹等模糊症狀出現時，病程往往已進入晚期；腹腔內化療則是利用藥物直接接觸卵巢癌常轉移的腹膜表面，達到遠高於單純靜脈給藥的局部藥物濃度。"
+     }
     },
     {
      "en": "Endometrial cancer: postmenopausal abnormal bleeding; risk from estrogen, obesity, nulliparity, diabetes, hypertension; total hysterectomy with bilateral salpingo-oophorectomy; progesterone for estrogen-dependent tumors.",
-     "zh": "子宮內膜癌：停經後異常出血；危險因子為雌激素、肥胖、未生育、糖尿病、高血壓；全子宮與雙側輸卵管卵巢切除；雌激素依賴型可用黃體素。"
+     "zh": "子宮內膜癌：停經後異常出血；危險因子為雌激素、肥胖、未生育、糖尿病、高血壓；全子宮與雙側輸卵管卵巢切除；雌激素依賴型可用黃體素。",
+     "why": {
+      "en": "Unopposed estrogen exposure, whether from obesity's peripheral estrogen production, nulliparity's lack of progesterone-dominant pregnancy, or hormone therapy, drives proliferation of the endometrial lining without progesterone's normal counterbalancing effect, which is exactly why progesterone therapy works against estrogen-dependent tumors.",
+      "zh": "無論是肥胖者周邊組織產生的雌激素、未生育者缺乏黃體素主導的妊娠期，或是荷爾蒙治療，不受黃體素制衡的雌激素暴露都會刺激子宮內膜增生，這正是黃體素治療對雌激素依賴型腫瘤有效的原因。"
+     }
     }
    ],
    "pdf_pages": [
@@ -231,11 +359,19 @@
    "points": [
     {
      "en": "Risks: age over 65, family history, early menarche and late menopause, nulliparity, HRT, obesity. Findings: fixed, irregular, painless mass (upper outer quadrant), dimpling, peau d'orange, nipple retraction, axillary nodes.",
-     "zh": "危險因子：年齡大於65歲、家族史、初經早停經晚、未生育、荷爾蒙治療、肥胖。表現：固定、不規則、無痛腫塊（外上象限）、凹陷、橘皮樣皮膚、乳頭內縮、腋下淋巴結腫。"
+     "zh": "危險因子：年齡大於65歲、家族史、初經早停經晚、未生育、荷爾蒙治療、肥胖。表現：固定、不規則、無痛腫塊（外上象限）、凹陷、橘皮樣皮膚、乳頭內縮、腋下淋巴結腫。",
+     "why": {
+      "en": "Early menarche, late menopause, nulliparity, and HRT all increase lifetime exposure to estrogen, which drives proliferation of breast ductal tissue, explaining their shared risk; dimpling and nipple retraction occur because the invading tumor shortens and pulls on Cooper's ligaments that normally support the breast, while peau d'orange arises from a separate mechanism, tumor blockage of the dermal lymphatics, which traps fluid and swells the skin into an orange-peel texture where it remains tethered at hair follicles.",
+      "zh": "初經早、停經晚、未生育與荷爾蒙替代治療都會增加一生中雌激素的累積暴露，刺激乳腺管組織增生，因此共享相同的危險性；凹陷與乳頭內縮是因為侵犯性腫瘤牽拉並縮短支撐乳房的庫柏氏韌帶，使皮膚向內凹陷；橘皮樣皮膚則來自不同機轉，是腫瘤阻塞皮膚淋巴管使液體滯留、皮膚腫脹，而毛囊處仍受牽拉固定，形成橘皮狀紋理。"
+     }
     },
     {
      "en": "Breast self-exam 7-10 days after menses (postmenopausal on a set day monthly); trastuzumab for HER-2 positive tumors.",
-     "zh": "乳房自我檢查於月經後7-10天；停經者每月固定日期；HER-2陽性可用trastuzumab。"
+     "zh": "乳房自我檢查於月經後7-10天；停經者每月固定日期；HER-2陽性可用trastuzumab。",
+     "why": {
+      "en": "Performing BSE 7 to 10 days after menses avoids the hormone-related swelling and nodularity of the normal menstrual cycle, making a true abnormal mass easier to distinguish from benign fibrocystic change; trastuzumab works specifically against tumors that overexpress the HER-2 receptor, which drives the growth of those particular cancers.",
+      "zh": "在月經後7-10天進行乳房自我檢查，可避開正常月經週期帶來的荷爾蒙相關腫脹與結節感，較容易分辨真正異常腫塊與良性纖維囊腫變化；trastuzumab專門針對過度表現HER-2受體的腫瘤發揮作用，因為該受體正是驅動這類癌症生長的關鍵。"
+     }
     },
     {
      "en": "Procedures: lumpectomy, simple mastectomy, modified radical mastectomy (nodes removed).",
@@ -243,11 +379,19 @@
     },
     {
      "en": "Postoperative: semi-Fowler's, affected arm elevated above heart, manage Jackson-Pratt drain, deep breathing, monitor for lymphedema and fluid collection.",
-     "zh": "術後：半坐臥、患側手臂高於心臟、管理Jackson-Pratt引流、深呼吸、監測淋巴水腫與積液。"
+     "zh": "術後：半坐臥、患側手臂高於心臟、管理Jackson-Pratt引流、深呼吸、監測淋巴水腫與積液。",
+     "why": {
+      "en": "Elevating the affected arm above the heart uses gravity to assist venous and lymphatic return toward the trunk, which matters because axillary lymph node removal has already disrupted the arm's normal lymphatic drainage pathway, making it prone to fluid buildup.",
+      "zh": "將患側手臂抬高於心臟，是利用重力協助靜脈與淋巴液回流至軀幹，這點格外重要，因為腋下淋巴結切除已破壞手臂原本的淋巴引流途徑，使該側手臂容易積液。"
+     }
     },
     {
      "en": "No IVs, injections, BP or venipuncture in the affected arm; protect the arm, gloves for gardening, no tight jewelry, no heavy bag, medical alert bracelet.",
-     "zh": "患側手臂不可靜脈注射、注射、量血壓或抽血；保護手臂、園藝戴手套、避免緊束飾物、不提重物、佩戴醫療警示手環。"
+     "zh": "患側手臂不可靜脈注射、注射、量血壓或抽血；保護手臂、園藝戴手套、避免緊束飾物、不提重物、佩戴醫療警示手環。",
+     "why": {
+      "en": "With the axillary nodes that normally drain the arm removed, that arm can no longer clear infection, trauma, or fluid buildup the way it used to, so any needle stick, constriction, or injury on that side risks triggering or worsening lymphedema or cellulitis.",
+      "zh": "由於原本引流手臂淋巴液的腋下淋巴結已被切除，患側手臂已無法像以前一樣順利清除感染、創傷或積液，因此該側的任何穿刺、束縛或受傷都可能引發或加重淋巴水腫或蜂窩性組織炎。"
+     }
     }
    ],
    "pdf_pages": [
@@ -265,23 +409,43 @@
    "points": [
     {
      "en": "Esophageal: dysphagia, odynophagia; smoking, alcohol, reflux, Barrett's; watch aspiration and nutrition.",
-     "zh": "食道癌：吞嚥困難、吞嚥痛；吸菸、酒精、逆流、Barrett食道；注意吸入與營養。"
+     "zh": "食道癌：吞嚥困難、吞嚥痛；吸菸、酒精、逆流、Barrett食道；注意吸入與營養。",
+     "why": {
+      "en": "Chronic reflux injures the normal squamous lining of the lower esophagus, and Barrett's esophagus develops as the tissue adapts by replacing itself with a more acid-resistant columnar lining; this metaplastic tissue, however, is unstable and is a well-established precursor to dysplasia and adenocarcinoma.",
+      "zh": "長期胃酸逆流會損傷食道下段原有的鱗狀上皮，Barrett食道就是組織為適應而以較耐酸的柱狀上皮取代原本上皮的結果；然而這種化生組織並不穩定，是已確立的癌前病變，可能進展為異常增生與腺癌。"
+     }
     },
     {
      "en": "Gastric: H. pylori, smoked/salted foods; early indigestion, late weight loss, iron-deficiency anemia, epigastric mass; Billroth I and II or total gastrectomy; postoperative NG drainage bloody then brown then yellow; do not irrigate or remove NG tube; watch dumping, B12 deficiency.",
-     "zh": "胃癌：幽門螺旋桿菌、燻製鹽漬食物；早期消化不良，晚期體重減輕、缺鐵性貧血、上腹腫塊；Billroth I與II或全胃切除；術後鼻胃管引流液先血性再褐色後黃色；勿自行沖洗或拔除；注意傾倒症候群與B12缺乏。"
+     "zh": "胃癌：幽門螺旋桿菌、燻製鹽漬食物；早期消化不良，晚期體重減輕、缺鐵性貧血、上腹腫塊；Billroth I與II或全胃切除；術後鼻胃管引流液先血性再褐色後黃色；勿自行沖洗或拔除；注意傾倒症候群與B12缺乏。",
+     "why": {
+      "en": "Removing part or all of the stomach eliminates the acid and intrinsic-factor-producing cells needed to release iron from food and to absorb vitamin B12, which is why both iron-deficiency anemia and later B12 deficiency occur after gastrectomy; the NG drainage color progresses from fresh blood to the brown of older, partially digested blood and finally to normal bile-tinged fluid as the surgical site heals, which is also why the tube is never irrigated or removed without the surgeon, to avoid disturbing the fresh anastomosis.",
+      "zh": "切除部分或全部胃部，等於失去釋出食物中鐵質所需的胃酸與吸收維生素B12所需的內在因子細胞，因此胃切除後會先出現缺鐵性貧血，之後出現B12缺乏；鼻胃管引流液從鮮血轉為較舊、部分消化血液的褐色，最後變為正常的帶膽汁黃色液體，反映傷口逐漸癒合的過程，這也是為何未經外科醫師許可絕不可自行沖洗或拔除鼻胃管，以免干擾新鮮的吻合處。"
+     }
     },
     {
      "en": "Pancreatic: jaundice, clay stools, dark urine, weight loss, glucose intolerance, poor prognosis; Whipple procedure; monitor blood glucose.",
-     "zh": "胰臟癌：黃疸、陶土色便、深色尿、體重減輕、葡萄糖耐受不良、預後差；Whipple手術；監測血糖。"
+     "zh": "胰臟癌：黃疸、陶土色便、深色尿、體重減輕、葡萄糖耐受不良、預後差；Whipple手術；監測血糖。",
+     "why": {
+      "en": "A tumor in the head of the pancreas commonly obstructs the common bile duct, so bile cannot reach the intestine (producing clay-colored stool, since no bilirubin reaches the gut to form stercobilin) and instead backs up into the blood (causing jaundice and bilirubin spilling into the dark urine); glucose intolerance develops because the tumor or its surgical removal disrupts the insulin-producing islet cells embedded in the pancreas.",
+      "zh": "胰臟頭部的腫瘤常會阻塞總膽管，使膽汁無法進入腸道（因腸道缺乏膽紅素形成尿糖元，大便呈陶土色），膽汁反而回流入血（造成黃疸，膽紅素滲入尿液使尿色變深）；葡萄糖耐受不良則是因為腫瘤或其手術切除破壞了胰臟內負責分泌胰島素的胰島細胞。"
+     }
     },
     {
      "en": "Colorectal: blood in stool most common; ascending tumor = diarrhea, descending = constipation or ribbon stool, rectal = alternating; complications: perforation, obstruction, abscess, hemorrhage.",
-     "zh": "大腸直腸癌：糞便帶血最常見；升結腸=腹瀉，降結腸=便祕或細扁糞便，直腸=便祕腹瀉交替；併發症：穿孔、阻塞、膿瘍、出血。"
+     "zh": "大腸直腸癌：糞便帶血最常見；升結腸=腹瀉，降結腸=便祕或細扁糞便，直腸=便祕腹瀉交替；併發症：穿孔、阻塞、膿瘍、出血。",
+     "why": {
+      "en": "Stool is still liquid in the ascending colon because water has not yet been reabsorbed from it, so a tumor there causes diarrhea rather than obstruction; by the time stool reaches the descending colon it is already solid, so a narrowing tumor there squeezes it into constipation or a thin, ribbon-like shape instead.",
+      "zh": "糞便在升結腸仍呈液狀，因為水分尚未被吸收，因此該處的腫瘤會造成腹瀉而非阻塞；而糞便到達降結腸時已成形變硬，該處的腫瘤使腸腔變窄，反而擠壓出便祕或細扁如緞帶狀的糞便。"
+     }
     },
     {
      "en": "Colostomy: stoma should be red or pink, pale means low Hgb/Hct, dark blue/purple/black means ischemia - call surgeon; ascending colostomy liquid stool, descending near-formed; empty pouch at one-third full. Ileostomy: dark green then yellow liquid stool, risk dehydration.",
-     "zh": "結腸造口：造口應紅或粉紅，蒼白表示血紅素/血容比低，暗藍紫黑表示缺血須通知外科；升結腸造口為液狀便，降結腸接近成形；袋子1/3滿時倒空。迴腸造口：深綠後轉黃的液狀便，有脫水風險。"
+     "zh": "結腸造口：造口應紅或粉紅，蒼白表示血紅素/血容比低，暗藍紫黑表示缺血須通知外科；升結腸造口為液狀便，降結腸接近成形；袋子1/3滿時倒空。迴腸造口：深綠後轉黃的液狀便，有脫水風險。",
+     "why": {
+      "en": "A healthy stoma is red or pink because it is highly vascular mucosa; a dark, dusky, or black color signals that its blood supply has been cut off (ischemia or necrosis), which needs urgent surgical attention before the tissue dies. An ileostomy carries a greater dehydration risk than a colostomy because it bypasses the colon entirely, and the colon is normally where most water and electrolyte reabsorption from stool takes place.",
+      "zh": "健康的造口呈紅色或粉紅色，因為那是血流豐富的黏膜；若呈暗沉、暗藍或發黑，表示血液供應已中斷（缺血或壞死），須緊急通知外科處理以免組織壞死。迴腸造口比結腸造口更容易脫水，因為它完全繞過大腸，而大腸正是糞便中大部分水分與電解質被重新吸收的部位。"
+     }
     }
    ],
    "pdf_pages": [
@@ -299,23 +463,43 @@
    "points": [
     {
      "en": "Lung: smoking and pollutants; SCLC vs NSCLC; cough, hemoptysis, wheezing, hoarseness, weight loss, clubbing; diagnosed with imaging, bronchoscopy and sputum cytology.",
-     "zh": "肺癌：吸菸與污染；小細胞肺癌與非小細胞肺癌；咳嗽、咳血、喘鳴、聲音沙啞、體重減輕、杵狀指；以影像、支氣管鏡與痰液細胞學診斷。"
+     "zh": "肺癌：吸菸與污染；小細胞肺癌與非小細胞肺癌；咳嗽、咳血、喘鳴、聲音沙啞、體重減輕、杵狀指；以影像、支氣管鏡與痰液細胞學診斷。",
+     "why": {
+      "en": "Hoarseness can occur because a lung tumor or the mediastinal lymph nodes it has spread to can compress the recurrent laryngeal nerve, which loops near the chest before supplying the vocal cords, so a lung problem can present with a laryngeal symptom.",
+      "zh": "聲音沙啞的出現，是因為肺部腫瘤或其轉移的縱膈淋巴結可能壓迫喉返神經，而該神經在進入喉部支配聲帶之前，會先繞經胸腔附近，因此肺部的問題可能以喉部症狀表現。"
+     }
     },
     {
      "en": "Airway is the priority; Fowler's position, oxygen, humidification, high-calorie diet; thoracentesis or pleurodesis for malignant effusion.",
-     "zh": "氣道為優先；採Fowler's臥位、給氧、加濕、高熱量飲食；惡性肋膜積液可行胸腔穿刺或肋膜沾黏術。"
+     "zh": "氣道為優先；採Fowler's臥位、給氧、加濕、高熱量飲食；惡性肋膜積液可行胸腔穿刺或肋膜沾黏術。",
+     "why": {
+      "en": "Fowler's position lets gravity pull the diaphragm and abdominal contents downward, increasing the space available for lung expansion and easing the work of breathing; pleurodesis works by deliberately causing the two pleural layers to stick together, obliterating the space between them so fluid has nowhere left to reaccumulate.",
+      "zh": "採Fowler's臥位可利用重力使橫膈與腹腔內容物下降，增加肺部擴張的空間，減輕呼吸負擔；肋膜沾黏術則是刻意使兩層肋膜黏合，消除它們之間的空間，使積液無處再堆積。"
+     }
     },
     {
      "en": "Surgery: pneumonectomy, lobectomy, segmental resection. After pneumonectomy no chest tube drainage is usually used; fluid fills the space and consolidates, stabilizing the mediastinum. Avoid complete lateral turning per surgeon.",
-     "zh": "手術：全肺、肺葉、肺節切除。全肺切除通常不放胸管引流，積液會填滿並固化，穩定縱膈；依醫囑避免完全側臥。"
+     "zh": "手術：全肺、肺葉、肺節切除。全肺切除通常不放胸管引流，積液會填滿並固化，穩定縱膈；依醫囑避免完全側臥。",
+     "why": {
+      "en": "Turning is restricted after pneumonectomy because the surgeon needs to control how the fluid settling in the empty space affects the shifted mediastinum; without a second lung to buffer that space, a sudden or complete lateral turn could shift the mediastinum and heart or let fluid drain toward the remaining lung.",
+      "zh": "全肺切除後限制翻身角度，是因為外科醫師需要控制積液沉積在空腔中的方式，避免影響已偏移的縱膈；由於已無第二側肺臟可作緩衝，突然或完全側臥可能使縱膈與心臟移位，或使積液流向僅存的那側肺臟。"
+     }
     },
     {
      "en": "Laryngeal: smoking plus alcohol, persistent hoarseness, painless neck mass, dysphagia; total laryngectomy leaves a permanent stoma.",
-     "zh": "喉癌：吸菸加飲酒、持續聲音沙啞、無痛頸部腫塊、吞嚥困難；全喉切除留下永久性氣切造口。"
+     "zh": "喉癌：吸菸加飲酒、持續聲音沙啞、無痛頸部腫塊、吞嚥困難；全喉切除留下永久性氣切造口。",
+     "why": {
+      "en": "Smoking and alcohol act synergistically rather than just additively on the laryngeal mucosa, because alcohol increases the solubility and absorption of tobacco carcinogens into the tissue, which is why combined use raises risk far more than either habit alone; a total laryngectomy leaves a permanent stoma because the entire larynx and its connection between the throat and trachea are removed, so the trachea must be rerouted to open directly onto the neck.",
+      "zh": "吸菸與飲酒對喉部黏膜的作用是相乘而非單純相加，因為酒精會增加菸草致癌物在組織中的溶解與吸收，因此兩者合併使用的風險遠高於單獨使用任何一項；全喉切除會留下永久性造口，是因為整個喉部及其連接咽喉與氣管的結構都被移除，氣管必須改道直接開口於頸部。"
+     }
     },
     {
      "en": "Post-laryngectomy: high Fowler's, suction, airway patency, neck hemorrhage and edema, tube feedings, stoma guard and shower shield, humidity, fluids 3000 mL, medical alert bracelet.",
-     "zh": "喉切除術後：高坐臥、抽吸、維持氣道通暢、監測頸部出血與水腫、管灌飲食、造口護罩與淋浴護罩、增加環境濕度、每日液體3000 mL、佩戴醫療警示手環。"
+     "zh": "喉切除術後：高坐臥、抽吸、維持氣道通暢、監測頸部出血與水腫、管灌飲食、造口護罩與淋浴護罩、增加環境濕度、每日液體3000 mL、佩戴醫療警示手環。",
+     "why": {
+      "en": "After laryngectomy the trachea opens directly onto the neck with no nose or mouth left to filter, warm, and humidify incoming air or to keep out water and debris, which is exactly why a stoma guard and shower shield are needed and why added humidity and extra fluids are used to make up for the lost natural humidification the nose once provided.",
+      "zh": "喉切除後，氣管直接開口於頸部，不再有鼻腔或口腔可過濾、溫暖、加濕進入的空氣，也無法阻擋水與異物進入，這正是需要造口護罩與淋浴護罩的原因，也是要增加環境濕度與水分攝取，以彌補原本由鼻腔提供的自然加濕功能。"
+     }
     },
     {
      "en": "Speech options: esophageal speech, electrolarynx, tracheoesophageal fistula prosthesis.",
@@ -336,23 +520,43 @@
    "points": [
     {
      "en": "Slow-growing adenocarcinoma, risk rises after 50; early silent, later hard nodule on DRE, hematuria, obstruction, bone pain. PSA alone is not a screening test; used to monitor therapy; biopsy diagnoses.",
-     "zh": "生長緩慢的腺癌，50歲後風險上升；早期無症狀，後期直腸指診可摸到硬結節、血尿、阻塞、骨痛。PSA不可單獨作篩檢，用於追蹤治療；切片確診。"
+     "zh": "生長緩慢的腺癌，50歲後風險上升；早期無症狀，後期直腸指診可摸到硬結節、血尿、阻塞、骨痛。PSA不可單獨作篩檢，用於追蹤治療；切片確診。",
+     "why": {
+      "en": "PSA is not specific enough to serve as a stand-alone screening test because benign conditions such as BPH and prostatitis also raise it, but it works well for monitoring because a rising level after treatment reflects regrowth of the very tumor that was already being tracked.",
+      "zh": "PSA不夠特異，無法單獨作為篩檢工具，因為良性攝護腺肥大與攝護腺炎也會使其升高；但用於追蹤治療效果時卻很有用，因為治療後數值上升代表原本在追蹤的腫瘤再度生長。"
+     }
     },
     {
      "en": "Treatment: androgen suppression (hot flashes, low libido, osteoporosis), radiation, brachytherapy, orchiectomy, prostatectomy (retropubic, perineal, suprapubic), TURP for palliation.",
-     "zh": "治療：雄激素抑制（熱潮紅、性慾降低、骨質疏鬆）、放療、近接治療、睪丸切除、攝護腺切除（恥骨後、會陰、恥骨上）、TURP用於症狀緩解。"
+     "zh": "治療：雄激素抑制（熱潮紅、性慾降低、骨質疏鬆）、放療、近接治療、睪丸切除、攝護腺切除（恥骨後、會陰、恥骨上）、TURP用於症狀緩解。",
+     "why": {
+      "en": "Most prostate cancer cells are androgen-dependent, so suppressing androgens (through medication or orchiectomy) starves the tumor of the hormonal signal driving its growth, but it also removes testosterone's normal physiological roles elsewhere in the body, which is why it causes hot flashes, low libido, and bone loss.",
+      "zh": "多數攝護腺癌細胞依賴雄激素，因此抑制雄激素（藥物或睪丸切除）能切斷驅動腫瘤生長的荷爾蒙訊號，但同時也會移除睪固酮在身體其他部位的正常生理作用，因此會造成熱潮紅、性慾降低與骨質流失。"
+     }
     },
     {
      "en": "Post-TURP: watch for hemorrhage and TUR syndrome (hyponatremia/water intoxication: confusion, bradycardia, hypertension). Use sterile irrigation solution only.",
-     "zh": "TURP後：監測出血與TUR症候群（低血鈉/水中毒：意識混亂、心搏過緩、高血壓）。僅使用無菌沖洗液。"
+     "zh": "TURP後：監測出血與TUR症候群（低血鈉/水中毒：意識混亂、心搏過緩、高血壓）。僅使用無菌沖洗液。",
+     "why": {
+      "en": "TUR syndrome develops when large volumes of hypotonic, electrolyte-free irrigation fluid are absorbed into the venous sinuses opened up during the resection, diluting serum sodium and causing water intoxication and cerebral edema, which is exactly why only sterile, electrolyte-free irrigation solutions are used and absorbed volume is watched closely.",
+      "zh": "TUR症候群的發生，是因為手術過程中切開的靜脈竇吸收了大量低張、不含電解質的沖洗液，稀釋血鈉濃度，造成水中毒與腦水腫，這正是為何只能使用無菌、不含電解質的沖洗液，並須密切監測吸收量。"
+     }
     },
     {
      "en": "CBI with three-way catheter: keep urine pink; bright red with clots = arterial bleeding, increase CBI and call; burgundy = venous, traction may be applied; if obstruction, stop CBI and irrigate 30-50 mL saline if prescribed; do not release traction without order.",
-     "zh": "三腔導尿管膀胱持續灌洗：維持粉紅尿；鮮紅且有血塊=動脈出血，加快灌洗並通知醫師；暗紅=靜脈出血，可能施以導管牽引；阻塞時停止灌洗並依醫囑以30-50 mL生理食鹽水沖洗；未經醫囑不可放鬆牽引。"
+     "zh": "三腔導尿管膀胱持續灌洗：維持粉紅尿；鮮紅且有血塊=動脈出血，加快灌洗並通知醫師；暗紅=靜脈出血，可能施以導管牽引；阻塞時停止灌洗並依醫囑以30-50 mL生理食鹽水沖洗；未經醫囑不可放鬆牽引。",
+     "why": {
+      "en": "Increasing the irrigation rate when bleeding is brisk flushes clots out before they can plug the catheter and cause painful bladder distention, while traction on the catheter balloon presses it firmly against the prostatic fossa, tamponading the oozing venous bed from the inside.",
+      "zh": "出血明顯時加快沖洗速率，可在血塊堵塞導管並造成膀胱痛性擴張之前將其沖出；而導管氣球牽引則是將氣球緊壓於攝護腺窩，從內部壓迫止住滲血的靜脈出血面。"
+     }
     },
     {
      "en": "Teach: fluids 2400-3000 mL/day, avoid straining, heavy lifting, Valsalva, intercourse for 2-6 weeks, perineal exercises; urge to void is normal, do not void around catheter (spasm). Avoid rectal tubes, enemas and thermometers after perineal surgery.",
-     "zh": "衛教：每日2400-3000 mL液體、避免用力解便、提重物、Valsalva動作及2-6週內性行為、會陰運動；持續尿意屬正常，不可繞著導管解尿（引起痙攣）。會陰手術後避免肛管、灌腸與肛溫。"
+     "zh": "衛教：每日2400-3000 mL液體、避免用力解便、提重物、Valsalva動作及2-6週內性行為、會陰運動；持續尿意屬正常，不可繞著導管解尿（引起痙攣）。會陰手術後避免肛管、灌腸與肛溫。",
+     "why": {
+      "en": "Straining, heavy lifting, and the Valsalva maneuver all raise intra-abdominal and pelvic venous pressure, which can dislodge clots or provoke bleeding from the still-healing prostatic bed; rectal instrumentation is avoided after perineal surgery specifically because that incision sits immediately next to the rectum, so rectal trauma could directly injure the fresh surgical site.",
+      "zh": "用力解便、提重物與Valsalva動作都會提高腹內與骨盆靜脈壓力，可能使血塊脫落或刺激仍在癒合中的攝護腺窩出血；會陰手術後避免肛門處置，是因為該切口緊鄰直腸，肛門創傷可能直接傷及尚未癒合的手術部位。"
+     }
     }
    ],
    "pdf_pages": [
@@ -370,27 +574,51 @@
    "points": [
     {
      "en": "Painless hematuria is the most common sign; smoking and industrial chemicals are risks; diagnosis by bladder wash and biopsy.",
-     "zh": "無痛性血尿為最常見徵象；吸菸與工業化學物為危險因子；以膀胱沖洗細胞學與切片診斷。"
+     "zh": "無痛性血尿為最常見徵象；吸菸與工業化學物為危險因子；以膀胱沖洗細胞學與切片診斷。",
+     "why": {
+      "en": "Hematuria from bladder cancer tends to be painless because the tumor growing into the lining does not typically trigger the bladder spasm or stretch that produces pain the way infection or stones do, which is exactly why painless bleeding alone should raise suspicion for malignancy rather than a benign cause.",
+      "zh": "膀胱癌造成的血尿通常不會疼痛，因為腫瘤侵入黏膜的生長方式，不像感染或結石那樣會引發膀胱痙攣或擴張而產生疼痛，這也正是為何單純無痛性出血就應懷疑惡性腫瘤而非良性病因。"
+     }
     },
     {
      "en": "Intravesical chemotherapy: retain 2 hours, rotate position every 15-30 minutes, then void sitting and drink fluids; urine is biohazard; disinfect toilet with bleach for 6 hours.",
-     "zh": "膀胱內化療：留置2小時，每15-30分鐘變換姿勢，之後坐著排尿並多喝水；尿液視為生物危害；6小時內以漂白水消毒馬桶。"
+     "zh": "膀胱內化療：留置2小時，每15-30分鐘變換姿勢，之後坐著排尿並多喝水；尿液視為生物危害；6小時內以漂白水消毒馬桶。",
+     "why": {
+      "en": "Rotating the client's position every 15 to 30 minutes ensures the chemotherapy solution bathes the entire bladder mucosa evenly rather than simply pooling by gravity on whichever surface faces down, maximizing contact with tumor cells throughout the bladder.",
+      "zh": "每15-30分鐘變換姿勢，是為讓化療藥液均勻接觸整個膀胱黏膜，而不是因重力只積聚在下方的某一面，以最大化藥物與整個膀胱內腫瘤細胞的接觸時間。"
+     }
     },
     {
      "en": "Surgery: TURBT with fulguration, partial cystectomy (capacity about 60 mL then 200-400 mL), cystectomy with urinary diversion.",
-     "zh": "手術：經尿道膀胱腫瘤切除與電灼、部分膀胱切除（容量約60 mL後增至200-400 mL）、膀胱切除加尿路改道。"
+     "zh": "手術：經尿道膀胱腫瘤切除與電灼、部分膀胱切除（容量約60 mL後增至200-400 mL）、膀胱切除加尿路改道。",
+     "why": {
+      "en": "Bladder capacity drops to only about 60 mL right after partial cystectomy because tissue has been removed and the remaining wall is swollen from surgery, but as that remaining tissue heals and stretches over time, capacity gradually increases back up to 200-400 mL.",
+      "zh": "部分膀胱切除術後，膀胱容量會立即降到約60 mL，因為部分組織被切除且剩餘膀胱壁因手術而腫脹；但隨著剩餘組織逐漸癒合並擴張，容量會慢慢恢復到200-400 mL。"
+     }
     },
     {
      "en": "Diversions: ileal conduit (Bricker, incontinent stoma, needs pouch), Kock and Indiana pouches (continent, self-catheterize every 4-6 hours after building up from 2-3 hours), neobladder, ureterostomy, nephrostomy.",
-     "zh": "改道方式：迴腸導管（Bricker，非節制性造口需戴袋）、Kock與Indiana貯尿囊（節制性，從每2-3小時逐週增加至每4-6小時自我導尿）、新膀胱、輸尿管造口、腎造口。"
+     "zh": "改道方式：迴腸導管（Bricker，非節制性造口需戴袋）、Kock與Indiana貯尿囊（節制性，從每2-3小時逐週增加至每4-6小時自我導尿）、新膀胱、輸尿管造口、腎造口。",
+     "why": {
+      "en": "The self-catheterization interval is lengthened gradually from every 2-3 hours up to every 4-6 hours because the continent pouch's walls need time to stretch and gain capacity before they can safely hold a larger volume of urine without becoming overdistended.",
+      "zh": "自我導尿的間隔會由每2-3小時逐漸延長至每4-6小時，是因為節制性貯尿囊的囊壁需要時間逐漸擴張並增加容量，才能安全容納更大量的尿液而不致過度擴張。"
+     }
     },
     {
      "en": "Postop stoma: red and moist, check hourly for 24 hours; dark/dusky = necrosis, call surgeon. Urine output 30-60 mL/hr; report under 30 mL/hr or none for 15 minutes. Peristalsis returns in 3-4 days; NPO until bowel sounds.",
-     "zh": "術後造口：紅且濕潤，前24小時每小時評估；暗沉=壞死須通知外科。尿量30-60 mL/小時；低於30 mL/小時或15分鐘無尿須通報。腸蠕動於3-4天恢復；腸音恢復前禁食。"
+     "zh": "術後造口：紅且濕潤，前24小時每小時評估；暗沉=壞死須通知外科。尿量30-60 mL/小時；低於30 mL/小時或15分鐘無尿須通報。腸蠕動於3-4天恢復；腸音恢復前禁食。",
+     "why": {
+      "en": "A sharp drop in urine output below 30 mL/hr or no output for 15 minutes is reported promptly because it may signal ureteral obstruction, a kinked stent, or inadequate kidney perfusion, any of which can cause permanent kidney damage if not corrected quickly.",
+      "zh": "尿量驟降至每小時30 mL以下或15分鐘無尿需立即通報，因為這可能代表輸尿管阻塞、支架扭結或腎臟灌流不足，若未及時處理，這些狀況都可能造成永久性腎損傷。"
+     }
     },
     {
      "en": "Urinary stoma care: change appliance in the morning, cut barrier no more than 3 mm larger than stoma, empty at one-third full, change every 5-7 days, non-karaya products, vinegar rinse to reduce odor.",
-     "zh": "尿路造口護理：早晨更換裝置、皮膚護板開口不超過造口3 mm、1/3滿時倒空、每5-7天更換、使用非karaya產品、白醋浸泡減少異味。"
+     "zh": "尿路造口護理：早晨更換裝置、皮膚護板開口不超過造口3 mm、1/3滿時倒空、每5-7天更換、使用非karaya產品、白醋浸泡減少異味。",
+     "why": {
+      "en": "The skin barrier opening is cut only slightly larger than the stoma because any exposed skin left in contact with urine becomes irritated and excoriated by its alkaline breakdown products, and karaya-based adhesives are avoided specifically because urine dissolves and erodes karaya, causing the seal to fail and leak.",
+      "zh": "皮膚護板的開口只比造口稍大，是因為任何暴露於尿液中的皮膚都會因尿液分解後偏鹼性的產物而受到刺激與糜爛；之所以避免使用karaya材質的黏著劑，是因為尿液會溶解並腐蝕karaya，導致密合失效而滲漏。"
+     }
     }
    ],
    "pdf_pages": [
@@ -409,27 +637,51 @@
    "points": [
     {
      "en": "Sepsis and DIC: gram-negative sepsis in immunocompromised clients; IV antibiotics, anticoagulants early in DIC, cryoprecipitated clotting factors if hemorrhage dominates.",
-     "zh": "敗血症與DIC：免疫低下病人易發生格蘭氏陰性菌敗血症；靜脈抗生素、DIC早期給抗凝劑、出血為主時給冷凍沉澱凝血因子。"
+     "zh": "敗血症與DIC：免疫低下病人易發生格蘭氏陰性菌敗血症；靜脈抗生素、DIC早期給抗凝劑、出血為主時給冷凍沉澱凝血因子。",
+     "why": {
+      "en": "Gram-negative organisms are especially dangerous in this setting because the endotoxin in their cell wall can trigger a massive systemic inflammatory and coagulation response that precipitates DIC; anticoagulants are given early in DIC because the process begins with widespread, inappropriate clotting that consumes clotting factors and platelets, so interrupting that consumption early can prevent the later bleeding phase, whereas once factors are already depleted and hemorrhage dominates, they must instead be replaced.",
+      "zh": "格蘭氏陰性菌特別危險，是因為其細胞壁中的內毒素會引發大規模全身性發炎與凝血反應，進而誘發DIC；DIC早期給予抗凝劑，是因為此病程起始於廣泛、不當的凝血作用，消耗掉凝血因子與血小板，及早中斷這種消耗可預防之後的出血階段；但一旦凝血因子已耗竭、出血成為主要問題，就必須改為補充凝血因子。"
+     }
     },
     {
      "en": "SIADH: tumor-produced ADH causes water intoxication and hyponatremia (115-120 mEq/L mild; near 110 seizures, coma); restrict fluids, give sodium, ADH antagonist, treat tumor.",
-     "zh": "SIADH：腫瘤產生ADH造成水中毒與低血鈉（115-120 mEq/L輕度；近110時抽搐昏迷）；限水、補鈉、ADH拮抗劑、治療腫瘤。"
+     "zh": "SIADH：腫瘤產生ADH造成水中毒與低血鈉（115-120 mEq/L輕度；近110時抽搐昏迷）；限水、補鈉、ADH拮抗劑、治療腫瘤。",
+     "why": {
+      "en": "Ectopic ADH from the tumor makes the kidneys reabsorb free water inappropriately regardless of the body's actual volume status, diluting serum sodium; as sodium drops low enough, the resulting osmotic gradient draws water into brain cells, causing the cerebral edema behind the seizures and coma seen at very low levels.",
+      "zh": "腫瘤異位分泌的ADH會使腎臟不當地回收游離水分，無論身體實際的體液狀態如何，造成血鈉被稀釋；當血鈉降得夠低時，所形成的滲透壓差會使水分進入腦細胞，造成腦水腫，這正是極低血鈉時出現抽搐與昏迷的原因。"
+     }
     },
     {
      "en": "Spinal cord compression: back pain first, then weakness, numbness, loss of bowel/bladder sensation; give high-dose corticosteroids, immediate radiation or surgery.",
-     "zh": "脊髓壓迫：先背痛，再無力、麻木、大小便感覺喪失；給予高劑量類固醇、立即放療或手術。"
+     "zh": "脊髓壓迫：先背痛，再無力、麻木、大小便感覺喪失；給予高劑量類固醇、立即放療或手術。",
+     "why": {
+      "en": "Back pain precedes neurological deficits because the tumor or collapsing vertebra first stretches pain-sensitive periosteum and ligaments before compressing enough of the cord itself to disrupt motor and sensory pathways; high-dose corticosteroids are given urgently because they reduce the vasogenic edema around the compressed cord, limiting further damage while radiation or surgery is arranged.",
+      "zh": "背痛會先於神經學缺損出現，是因為腫瘤或塌陷的脊椎先牽拉對痛覺敏感的骨膜與韌帶，之後才壓迫足夠的脊髓本身而影響運動與感覺傳導路徑；緊急給予高劑量類固醇，是因為它能減少受壓脊髓周圍的血管性水腫，在安排放療或手術期間限制進一步的損傷。"
+     }
     },
     {
      "en": "Hypercalcemia (bone metastasis): fatigue, nausea, constipation, polyuria, weakness, ECG changes; fluids, calcium-lowering drugs, encourage walking, dialysis if severe.",
-     "zh": "高血鈣（骨轉移）：疲倦、噁心、便祕、多尿、無力、心電圖改變；輸液、降鈣藥物、鼓勵走動、嚴重時透析。"
+     "zh": "高血鈣（骨轉移）：疲倦、噁心、便祕、多尿、無力、心電圖改變；輸液、降鈣藥物、鼓勵走動、嚴重時透析。",
+     "why": {
+      "en": "Bone metastases activate osteoclasts that resorb bone, releasing calcium into the blood faster than the kidneys can excrete it; the resulting polyuria occurs because high calcium impairs the kidney's ability to concentrate urine, and walking is encouraged specifically because immobility itself promotes further bone resorption, worsening the hypercalcemia in a vicious cycle.",
+      "zh": "骨轉移會活化破骨細胞，使骨質被分解並將鈣釋放進入血液，速度超過腎臟排除的能力；隨之出現的多尿，是因為高血鈣會削弱腎臟濃縮尿液的能力；鼓勵走動則是因為臥床不動本身會促進骨質進一步再吸收，形成惡化高血鈣的惡性循環。"
+     }
     },
     {
      "en": "Superior vena cava syndrome (lung cancer, lymphoma): facial and periorbital edema in the morning, tight collar (Stokes' sign), dyspnea, neck vein distention; semi-Fowler's, steroids, diuretics, mediastinal radiation or stent.",
-     "zh": "上腔靜脈症候群（肺癌、淋巴瘤）：晨起臉部眼周水腫、衣領變緊（Stokes徵象）、呼吸困難、頸靜脈怒張；半坐臥、類固醇、利尿劑、縱膈放療或支架。"
+     "zh": "上腔靜脈症候群（肺癌、淋巴瘤）：晨起臉部眼周水腫、衣領變緊（Stokes徵象）、呼吸困難、頸靜脈怒張；半坐臥、類固醇、利尿劑、縱膈放療或支架。",
+     "why": {
+      "en": "A tumor or enlarged mediastinal nodes compressing the SVC block venous return from the head, neck, and arms, so blood and fluid back up into the surrounding tissues; symptoms are worse in the morning because lying flat overnight lets fluid pool in the face without gravity available to help drain it, whereas being upright during the day allows some of that fluid to redistribute.",
+      "zh": "腫瘤或腫大的縱膈淋巴結壓迫上腔靜脈，阻斷頭、頸與手臂的靜脈回流，使血液與體液回堵至周圍組織；晨間症狀較明顯，是因為夜間平躺時體液在臉部積聚，缺乏重力協助引流，而白天站立時部分體液得以重新分布而稍微緩解。"
+     }
     },
     {
      "en": "Tumor lysis syndrome: hyperkalemia, hyperphosphatemia with hypocalcemia, hyperuricemia leading to AKI; hydrate, diuretics, allopurinol, glucose-insulin for potassium, dialysis if needed, low K and phosphorus diet.",
-     "zh": "腫瘤溶解症候群：高血鉀、高血磷伴低血鈣、高尿酸導致急性腎損傷；補水、利尿劑、allopurinol、葡萄糖加胰島素降鉀、必要時透析、低鉀低磷飲食。"
+     "zh": "腫瘤溶解症候群：高血鉀、高血磷伴低血鈣、高尿酸導致急性腎損傷；補水、利尿劑、allopurinol、葡萄糖加胰島素降鉀、必要時透析、低鉀低磷飲食。",
+     "why": {
+      "en": "Rapidly destroying large numbers of tumor cells, often right after chemotherapy begins, spills their intracellular potassium, phosphate, and nucleic acids (which break down into uric acid) into the blood faster than the kidneys can clear them; the excess phosphate binds circulating calcium and drops it, while uric acid can crystallize in the renal tubules and cause acute kidney injury, and glucose with insulin lowers potassium by driving it back into cells.",
+      "zh": "大量腫瘤細胞被快速破壞（常發生於化療剛開始後），會將細胞內的鉀、磷與核酸（分解後產生尿酸）釋出到血液中，速度超過腎臟的清除能力；過多的磷會結合血中的鈣而使血鈣下降，尿酸則可能在腎小管中結晶造成急性腎損傷，而葡萄糖加胰島素可使鉀重新進入細胞內，藉此降低血鉀。"
+     }
     }
    ],
    "pdf_pages": [
@@ -446,23 +698,43 @@
    "points": [
     {
      "en": "Anemia: too few healthy red cells or hemoglobin; fatigue, pallor, dyspnea, tachycardia, dysrhythmias, chest pain, cool extremities.",
-     "zh": "貧血：健康紅血球或血紅素不足；疲倦、蒼白、呼吸困難、心搏過速、心律不整、胸痛、四肢冰冷。"
+     "zh": "貧血：健康紅血球或血紅素不足；疲倦、蒼白、呼吸困難、心搏過速、心律不整、胸痛、四肢冰冷。",
+     "why": {
+      "en": "With fewer red cells or less hemoglobin, each unit of blood carries less oxygen, so the heart compensates by beating faster, and tissues throughout the body receive less oxygen, producing fatigue and pallor, while in severe cases the heart's own oxygen demand can outstrip its supply, causing chest pain or dysrhythmias.",
+      "zh": "紅血球或血紅素減少，使每單位血液攜帶的氧氣變少，心臟因此以加快心跳來代償，全身組織也因此獲得較少氧氣，造成疲倦與蒼白；嚴重時心臟本身的氧氣需求可能超過供應，進而出現胸痛或心律不整。"
+     }
     },
     {
      "en": "Iron deficiency: microcytic, hypochromic, low Hgb/Hct/MCV. Iron between meals with vitamin C; not with milk or antacids; black stools, constipation; liquid iron through straw; Z-track if IM.",
-     "zh": "缺鐵性貧血：小球性低色素、血紅素/血容比/MCV低。鐵劑餐間服用並配維生素C；不與牛奶或制酸劑併服；黑便、便祕；液態鐵用吸管；肌注採Z字形。"
+     "zh": "缺鐵性貧血：小球性低色素、血紅素/血容比/MCV低。鐵劑餐間服用並配維生素C；不與牛奶或制酸劑併服；黑便、便祕；液態鐵用吸管；肌注採Z字形。",
+     "why": {
+      "en": "Red cells come out microcytic and hypochromic because without enough iron, hemoglobin synthesis inside each developing cell is incomplete, leaving it both smaller and paler than normal; vitamin C enhances iron absorption by converting it to the more absorbable ferrous form, while milk and antacids raise gastric pH or bind iron, both of which reduce how much is absorbed, and black stools simply reflect iron reacting with sulfides in the gut.",
+      "zh": "紅血球呈小球性低色素，是因為鐵質不足時，發育中的紅血球無法完整合成血紅素，使細胞變得既小又淡；維生素C能將鐵轉化為更易吸收的亞鐵形式以促進吸收，而牛奶與制酸劑會提高胃酸鹼度或與鐵結合，兩者都會降低鐵的吸收；黑便則單純反映鐵與腸道中硫化物反應的結果。"
+     }
     },
     {
      "en": "Vitamin B12 deficiency (pernicious anemia, lack of intrinsic factor): macrocytic, beefy red tongue, paresthesias, gait disturbance; lifelong B12 injections.",
-     "zh": "維生素B12缺乏（惡性貧血，缺乏內在因子）：大球性、牛肉紅舌、感覺異常、步態不穩；需終身注射B12。"
+     "zh": "維生素B12缺乏（惡性貧血，缺乏內在因子）：大球性、牛肉紅舌、感覺異常、步態不穩；需終身注射B12。",
+     "why": {
+      "en": "B12 is required for DNA synthesis in rapidly dividing cells, so without it red cell precursors keep growing without completing normal division, producing large, immature macrocytic cells; B12 is also needed to maintain myelin, so deficiency damages peripheral nerves and the spinal cord, causing the paresthesias and gait disturbance. Because the problem here is a lack of intrinsic factor rather than dietary B12, oral B12 cannot be absorbed normally, which is why injections that bypass the gut are needed for life.",
+      "zh": "B12是快速分裂細胞進行DNA合成所需的物質，缺乏時紅血球前驅細胞會持續生長卻無法完成正常分裂，形成體積大而未成熟的巨球性細胞；B12也是維持髓鞘所需，缺乏時會損害周邊神經與脊髓，造成感覺異常與步態不穩。由於此處問題是缺乏內在因子而非飲食缺乏B12，口服B12無法被正常吸收，因此需終身以注射方式繞過腸道給藥。"
+     }
     },
     {
      "en": "Folate deficiency: macrocytic, from poor diet, alcoholism, malabsorption, anticonvulsants, pregnancy; give folic acid and folate-rich foods.",
-     "zh": "葉酸缺乏：大球性，因飲食不良、酗酒、吸收不良、抗癲癇藥、懷孕；補充葉酸與富含葉酸食物。"
+     "zh": "葉酸缺乏：大球性，因飲食不良、酗酒、吸收不良、抗癲癇藥、懷孕；補充葉酸與富含葉酸食物。",
+     "why": {
+      "en": "Like B12, folate is required for DNA synthesis, so its deficiency also produces large, immature macrocytic red cells through the same impaired-division mechanism; alcohol interferes with folate absorption and storage, and pregnancy sharply increases folate demand because of rapid fetal cell division, which is why both conditions raise the risk of this deficiency.",
+      "zh": "與B12相同，葉酸也是DNA合成所需，其缺乏同樣透過細胞分裂受阻的機轉，造成體積大而未成熟的巨球性紅血球；酒精會干擾葉酸的吸收與儲存，而懷孕因胎兒細胞快速分裂大幅增加葉酸需求，因此這兩種狀況都會提高葉酸缺乏的風險。"
+     }
     },
     {
      "en": "Aplastic anemia: pancytopenia from marrow failure; marrow biopsy shows fatty marrow; treat with immunosuppression (ATG), transplant if donor available, bleeding and infection precautions.",
-     "zh": "再生不良性貧血：骨髓衰竭造成全血球低下；骨髓切片呈脂肪化；以免疫抑制（ATG）治療，有合適捐贈者則移植；預防出血與感染。"
+     "zh": "再生不良性貧血：骨髓衰竭造成全血球低下；骨髓切片呈脂肪化；以免疫抑制（ATG）治療，有合適捐贈者則移植；預防出血與感染。",
+     "why": {
+      "en": "Because the marrow's blood-forming stem cells are destroyed or suppressed (often by an autoimmune attack) and replaced with fat, production of all three cell lines fails together, which is why the client develops pancytopenia rather than a deficiency of just one cell type, and why immunosuppressive therapy (removing the autoimmune attack) or a marrow transplant (replacing the failed marrow) are the only ways to restore blood cell production.",
+      "zh": "由於骨髓中的造血幹細胞遭破壞或受抑制（常因自體免疫攻擊）並被脂肪組織取代，三種血球系的生成會同時失敗，這就是為何病人出現的是全血球低下而非單一血球系缺乏；也因此唯有免疫抑制治療（移除自體免疫攻擊）或骨髓移植（替換衰竭的骨髓）才能恢復造血功能。"
+     }
     }
    ],
    "pdf_pages": [
