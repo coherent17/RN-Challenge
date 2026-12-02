@@ -17,11 +17,19 @@
    "points": [
     {
      "en": "Layers: fibrous (cornea, sclera), uveal (choroid, ciliary body, iris), retina. Rods = peripheral/night vision; cones = color/central vision; fovea = sharpest vision; optic disc = blind spot.",
-     "zh": "眼球分層：纖維層(角膜、鞏膜)、葡萄膜(脈絡膜、睫狀體、虹膜)、視網膜。桿細胞=周邊/夜視；錐細胞=色覺/中心視力；中央小凹=最敏銳視力；視神經盤=盲點。"
+     "zh": "眼球分層：纖維層(角膜、鞏膜)、葡萄膜(脈絡膜、睫狀體、虹膜)、視網膜。桿細胞=周邊/夜視；錐細胞=色覺/中心視力；中央小凹=最敏銳視力；視神經盤=盲點。",
+     "why": {
+      "en": "The optic disc is a blind spot because that is simply where optic nerve fibers exit the eye, leaving no room there for photoreceptors to detect light; rods and cones split the work of vision because rods need less light to fire (favoring dim peripheral vision) while cones need more light but resolve color and fine detail (favoring bright central vision).",
+      "zh": "視神經盤之所以是盲點，只是因為那裡是視神經纖維離開眼球的出口，沒有空間容納偵測光線的感光細胞；桿細胞與錐細胞分工則是因為桿細胞在較少光線下就能反應(適合周邊暗視覺)，而錐細胞需要較多光線但能解析色彩與細節(適合中心亮視覺)。"
+     }
     },
     {
      "en": "Aqueous humor is made by the ciliary body and drains through the canal of Schlemm; poor drainage raises IOP (normal 10-21 mm Hg, higher in the morning).",
-     "zh": "房水由睫狀體產生，經許萊姆氏管排出；引流不良使眼壓升高(正常10-21 mmHg，早晨較高)。"
+     "zh": "房水由睫狀體產生，經許萊姆氏管排出；引流不良使眼壓升高(正常10-21 mmHg，早晨較高)。",
+     "why": {
+      "en": "IOP tends to run higher in the morning because lying flat overnight raises episcleral venous pressure and slows aqueous outflow, and circadian hormone shifts also increase aqueous production overnight, both effects easing off once the client has been upright and active for a while.",
+      "zh": "眼壓在早晨較高，是因為整夜平躺會升高表層鞏膜靜脈壓並減緩房水排出，加上夜間的生理時鐘荷爾蒙變化也會增加房水產生，這兩種效應會在病人起身活動一段時間後逐漸消退。"
+     }
     },
     {
      "en": "Cranial nerves: II optic (sight); III, IV, VI eye movement.",
@@ -29,11 +37,19 @@
     },
     {
      "en": "Fluorescein angiography: allergy check, dilating drops, yellow skin and bright green/orange urine for up to 2 days, sunglasses.",
-     "zh": "螢光眼底血管攝影：確認過敏、散瞳、皮膚黃染及尿液亮綠/橙色最多2天、需戴太陽眼鏡。"
+     "zh": "螢光眼底血管攝影：確認過敏、散瞳、皮膚黃染及尿液亮綠/橙色最多2天、需戴太陽眼鏡。",
+     "why": {
+      "en": "The dye passes through superficial skin capillaries before the kidneys clear it, which is why it temporarily tints the skin and is excreted largely unchanged in the urine, coloring both until it clears; sunglasses are needed because the pupil-dilating drops, not the dye itself, leave the eyes light-sensitive for hours after the test.",
+      "zh": "染劑在被腎臟清除前會經過皮膚淺層微血管，因此會暫時使皮膚黃染，並大部分以原形排入尿液，使皮膚與尿液在染劑清除前都呈現顏色；需要戴太陽眼鏡則是因為散瞳的藥物(而非染劑本身)會使雙眼在檢查後數小時內對光敏感。"
+     }
     },
     {
      "en": "Tonometry measures IOP (contact type needs topical anesthetic; do not rub eye after). Slit lamp, corneal staining (green = epithelial defect), ultrasound, CT, MRI.",
-     "zh": "眼壓測量(接觸式需局部麻醉，之後勿揉眼)。裂隙燈、角膜染色(綠色=上皮缺損)、超音波、CT、MRI。"
+     "zh": "眼壓測量(接觸式需局部麻醉，之後勿揉眼)。裂隙燈、角膜染色(綠色=上皮缺損)、超音波、CT、MRI。",
+     "why": {
+      "en": "Contact tonometry numbs the cornea so a probe can touch and flatten it painlessly without blinking, but that same numbness is why rubbing afterward can scratch the cornea without the client feeling it; corneal staining shows green specifically over defects because the dye only binds exposed basement membrane where the protective epithelium is missing.",
+      "zh": "接觸式眼壓測量會使角膜麻木，讓探頭能無痛接觸並壓平角膜而不引起眨眼，但同樣的麻木也是為何之後揉眼可能在病人毫無感覺的情況下刮傷角膜；角膜染色只在缺損處顯現綠色，是因為染劑只會附著在失去保護性上皮後露出的基底膜上。"
+     }
     }
    ],
    "pdf_pages": [
@@ -50,27 +66,51 @@
    "points": [
     {
      "en": "Myopia: images fall in front of retina; hyperopia and presbyopia: behind retina; astigmatism: irregular cornea. Corrections: glasses, contacts, LASIK, PRK, corneal ring.",
-     "zh": "近視：成像於視網膜前；遠視與老花：成像於視網膜後；散光：角膜曲度不規則。矯正：眼鏡、隱形眼鏡、LASIK、PRK、角膜環。"
+     "zh": "近視：成像於視網膜前；遠視與老花：成像於視網膜後；散光：角膜曲度不規則。矯正：眼鏡、隱形眼鏡、LASIK、PRK、角膜環。",
+     "why": {
+      "en": "Myopia occurs when the eyeball is too long (or the cornea/lens too powerful) for light to converge by the time it reaches the retina, so the image forms in front of it; presbyopia instead comes from the lens losing its elasticity with age, so the ciliary muscle can no longer curve it enough for near focus, which is why that image falls behind the retina instead.",
+      "zh": "近視是因為眼球過長(或角膜/水晶體屈光力過強)，使光線尚未到達視網膜就已聚焦，因此成像落在視網膜前方；老花則是因為水晶體隨年齡增長失去彈性，睫狀肌無法再使其彎曲到足以對近物聚焦，因此成像反而落在視網膜後方。"
+     }
     },
     {
      "en": "Legal blindness: best corrected acuity 20/200 or worse in better eye, or visual field <=20 degrees.",
-     "zh": "法定失明：較佳眼矯正後視力≦20/200，或視野≦20度。"
+     "zh": "法定失明：較佳眼矯正後視力≦20/200，或視野≦20度。",
+     "why": {
+      "en": "Visual field is part of the definition because conditions such as glaucoma can destroy peripheral vision while central acuity stays normal, so testing acuity alone would miss functionally disabling tunnel vision.",
+      "zh": "視野之所以納入定義，是因為像青光眼這類疾病可能摧毀周邊視野而中心視力仍正常，若只測視力會漏掉在功能上已造成失能的隧道視野。"
+     }
     },
     {
      "en": "Helping the blind client: speak normally, announce yourself, orient to room, clock positions for food, let client hold your elbow (client one step behind), white cane with red tip.",
-     "zh": "協助視障者：正常音量說話、先表明身分、環境導向、以時鐘位置描述食物、讓病人扶護理師手肘(落後一步)、白底紅頭手杖。"
+     "zh": "協助視障者：正常音量說話、先表明身分、環境導向、以時鐘位置描述食物、讓病人扶護理師手肘(落後一步)、白底紅頭手杖。",
+     "why": {
+      "en": "Having the client hold the guide's elbow a half-step behind lets the guide's own body movements telegraph upcoming turns or obstacles through touch before the client reaches them; clock positions work because the client can picture a clock face from memory without needing to see the plate.",
+      "zh": "讓病人扶著護理師的手肘並落後半步，可讓護理師身體的動作在病人碰到轉彎或障礙物之前，透過觸覺先傳遞訊息；時鐘位置的描述有效，是因為病人不需看到餐盤，僅憑記憶中的時鐘面就能理解食物位置。"
+     }
     },
     {
      "en": "Cataract: lens opacity; blurred vision, decreased color perception, glare; late: white pupil, absent red reflex; painless gradual loss.",
-     "zh": "白內障：水晶體混濁；視力模糊、色覺下降、眩光；晚期：瞳孔變白、紅光反射消失；無痛、漸進性視力喪失。"
+     "zh": "白內障：水晶體混濁；視力模糊、色覺下降、眩光；晚期：瞳孔變白、紅光反射消失；無痛、漸進性視力喪失。",
+     "why": {
+      "en": "Cataract vision loss is painless because the lens itself has no nerve supply; the underlying change is aging lens proteins clumping and turning opaque, which scatters incoming light instead of focusing it (causing blur and glare) and eventually blocks enough light that none reaches the retina to produce a red reflex.",
+      "zh": "白內障造成的視力喪失是無痛的，因為水晶體本身沒有神經分布；其根本變化是老化的水晶體蛋白質聚集並變混濁，使進入的光線被散射而非聚焦(造成視力模糊與眩光)，最終阻擋足夠的光線，使光無法到達視網膜而產生紅光反射消失。"
+     }
     },
     {
      "en": "Surgery one eye at a time (phacoemulsification/extracapsular, with lens implant). Post-op: HOB 30-45, lie on back or non-operative side, eye shield at night.",
-     "zh": "一次手術一眼(超音波乳化/囊外摘除併人工水晶體)。術後：床頭抬高30-45度、平躺或健側臥、夜間戴眼罩。"
+     "zh": "一次手術一眼(超音波乳化/囊外摘除併人工水晶體)。術後：床頭抬高30-45度、平躺或健側臥、夜間戴眼罩。",
+     "why": {
+      "en": "Positioning on the back or non-operative side with the head elevated keeps pressure and venous congestion off the operative eye and helps gravity drain fluid rather than raise IOP; the eye is shielded at night because sleep removes the client's voluntary control against reflexively rubbing the healing eye.",
+      "zh": "平躺或健側臥並抬高床頭，可避免壓力與靜脈鬱血作用在手術眼上，並利用重力幫助體液排出而非升高眼壓；夜間戴眼罩則是因為睡眠時病人失去自主控制，無法防止反射性揉眼而傷及正在癒合的眼睛。"
+     }
     },
     {
      "en": "Avoid bending, straining, coughing, rubbing eye, lifting >5 lb (2.25 kg); prevent constipation. Report decreased vision, severe pain, redness, discharge.",
-     "zh": "避免彎腰、用力、咳嗽、揉眼、提>5磅(2.25公斤)；預防便秘。視力下降、劇痛、紅腫、分泌物增加需通報。"
+     "zh": "避免彎腰、用力、咳嗽、揉眼、提>5磅(2.25公斤)；預防便秘。視力下降、劇痛、紅腫、分泌物增加需通報。",
+     "why": {
+      "en": "Bending, straining, coughing, and heavy lifting all raise intrathoracic and venous pressure through the Valsalva mechanism, which transmits straight to the eye and can raise IOP enough to disrupt the fresh surgical wound or cause bleeding; preventing constipation removes straining at stool as a hidden source of that same pressure spike.",
+      "zh": "彎腰、用力、咳嗽與提重物都會透過Valsalva機轉升高胸內與靜脈壓，這股壓力會直接傳到眼睛，使眼壓升高到足以破壞新鮮手術傷口或引發出血；預防便秘則是去除排便用力這個隱藏的同類壓力來源。"
+     }
     }
    ],
    "pdf_pages": [
@@ -87,19 +127,35 @@
    "points": [
     {
      "en": "Glaucoma: raised IOP damages the optic nerve; peripheral vision lost first ('tunnel vision') while central vision stays until late.",
-     "zh": "青光眼：眼壓升高損傷視神經；先喪失周邊視野(隧道視野)，中心視力至晚期才受影響。"
+     "zh": "青光眼：眼壓升高損傷視神經；先喪失周邊視野(隧道視野)，中心視力至晚期才受影響。",
+     "why": {
+      "en": "Peripheral vision is lost first because the retinal ganglion cell axons serving peripheral vision bend around the optic nerve head at a more vulnerable position and are compressed first by sustained elevated IOP, while the more centrally located macular fibers are affected only once damage has progressed further.",
+      "zh": "周邊視野之所以先喪失，是因為負責周邊視覺的視網膜神經節細胞軸突，在視神經盤處彎曲經過較易受損的位置，因此持續升高的眼壓會先壓迫到它們，而位置較中心的黃斑部神經纖維要到損傷更嚴重時才會受影響。"
+     }
     },
     {
      "en": "Primary open-angle (most common): painless, gradual. Angle-closure: sudden severe eye pain, halos around lights, blurred vision, red eye, nausea/vomiting = emergency.",
-     "zh": "原發性開角型(最常見)：無痛、漸進。閉角型：突發劇烈眼痛、燈光暈輪、視力模糊、紅眼、噁心嘔吐=急症。"
+     "zh": "原發性開角型(最常見)：無痛、漸進。閉角型：突發劇烈眼痛、燈光暈輪、視力模糊、紅眼、噁心嘔吐=急症。",
+     "why": {
+      "en": "Open-angle glaucoma is painless and slow because the drainage angle stays open while the trabecular meshwork itself gradually clogs, raising IOP little by little; angle-closure is a sudden emergency because the iris physically blocks the angle outright (often when the pupil dilates), abruptly cutting off outflow and spiking IOP, which produces halos from corneal edema and pain severe enough to trigger nausea and vomiting.",
+      "zh": "開角型青光眼無痛且進展緩慢，是因為房角仍維持開放，只是小梁網本身逐漸阻塞，使眼壓一點一點升高；閉角型則是急症，因為虹膜直接阻擋房角(常因瞳孔放大而誘發)，使房水排出瞬間幾乎完全中斷、眼壓陡升，造成角膜水腫而出現燈光暈輪，以及劇烈到足以引發噁心嘔吐的疼痛。"
+     }
     },
     {
      "en": "Treatment: miotics, carbonic anhydrase inhibitors, beta blockers lower IOP; peripheral iridectomy for angle-closure; trabeculectomy when medical therapy fails.",
-     "zh": "治療：縮瞳劑、碳酸酐酶抑制劑、β阻斷劑降眼壓；閉角型行周邊虹膜切開術；藥物失敗時行小梁切除術。"
+     "zh": "治療：縮瞳劑、碳酸酐酶抑制劑、β阻斷劑降眼壓；閉角型行周邊虹膜切開術；藥物失敗時行小梁切除術。",
+     "why": {
+      "en": "Miotics open the angle by pulling the iris away from the trabecular meshwork as the pupil constricts, while carbonic anhydrase inhibitors and beta blockers lower IOP by reducing how much aqueous humor the ciliary body makes in the first place; a peripheral iridectomy creates a small bypass hole so fluid can reach the anterior chamber without squeezing through a blocked pupil, and trabeculectomy creates an entirely new drainage channel once the natural one can no longer be unblocked.",
+      "zh": "縮瞳劑藉由讓瞳孔收縮，把虹膜拉離小梁網，使房角打開；碳酸酐酶抑制劑與β阻斷劑則是從源頭減少睫狀體產生房水，以降低眼壓。周邊虹膜切開術開出一個小通道，讓房水不必擠過受阻的瞳孔就能到達前房；小梁切除術則是在原有排水路徑無法打通時，另外開創一條全新的排水管道。"
+     }
     },
     {
      "en": "Teach lifelong medication, MedicAlert bracelet, avoid anticholinergic/atropine-like drugs, check OTC drugs with provider, report eye pain, halos, vision change.",
-     "zh": "衛教：終生用藥、佩戴醫療警示手環、避免抗膽鹼/類阿托品藥物、OTC藥品先詢問醫師、眼痛、暈輪與視力改變需通報。"
+     "zh": "衛教：終生用藥、佩戴醫療警示手環、避免抗膽鹼/類阿托品藥物、OTC藥品先詢問醫師、眼痛、暈輪與視力改變需通報。",
+     "why": {
+      "en": "Anticholinergic and atropine-like drugs dilate the pupil, which in a client with a narrow angle can push the iris into the drainage angle and trigger an acute angle-closure attack; medication is lifelong because optic nerve damage already done is irreversible, so treatment only prevents further vision loss rather than restoring what is already lost.",
+      "zh": "抗膽鹼與類阿托品藥物會使瞳孔放大，在房角狹窄的病人身上可能將虹膜推入排水房角，誘發急性閉角型發作；之所以需終生用藥，是因為已造成的視神經損傷無法逆轉，治療只能預防進一步視力喪失，無法恢復已失去的視力。"
+     }
     }
    ],
    "pdf_pages": [
@@ -114,23 +170,43 @@
    "points": [
     {
      "en": "Retinal detachment: flashes of light, floaters, curtain over vision, painless visual field loss; emergency.",
-     "zh": "視網膜剝離：閃光、飛蚊、如簾幕遮住視野、無痛視野缺損；屬緊急。"
+     "zh": "視網膜剝離：閃光、飛蚊、如簾幕遮住視野、無痛視野缺損；屬緊急。",
+     "why": {
+      "en": "Flashes occur because mechanical traction on the retina stimulates photoreceptors directly, producing the sensation of light with no actual light involved; floaters are shadows cast by blood or debris in the vitreous, and the curtain effect corresponds to the actual blind area where the retina has lifted off. It is an emergency because a detached retina loses its blood and nutrient supply from the choroid, so photoreceptors begin dying and the damage becomes permanent the longer it goes untreated.",
+      "zh": "閃光的出現，是因為視網膜受到機械性牽拉直接刺激感光細胞，產生有光感卻沒有實際光線進入的現象；飛蚊則是玻璃體內出血或碎屑投射在視網膜上的陰影，簾幕感則對應視網膜實際剝離而失去視覺的區域。此病屬於緊急狀況，因為剝離的視網膜失去脈絡膜供應的血液與養分，感光細胞開始死亡，拖延越久傷害就越永久。"
+     }
     },
     {
      "en": "Immediate care: bed rest, patch both eyes as prescribed, position per detachment location, avoid jerky head movement, speak before approaching.",
-     "zh": "立即處置：臥床、依醫囑雙眼包紮、依剝離位置擺位、避免快速轉頭、接近前先出聲。"
+     "zh": "立即處置：臥床、依醫囑雙眼包紮、依剝離位置擺位、避免快速轉頭、接近前先出聲。",
+     "why": {
+      "en": "Both eyes are patched, not just the affected one, because the two eyes move together (conjugate movement), so blinding the healthy eye prevents it from dragging the detached eye into motion too; positioning is chosen to let gravity hold the detached retinal area back against the choroid rather than let it drift further before surgery can repair it.",
+      "zh": "雙眼都包紮而不只包紮患側，是因為雙眼為聯動運動，遮住健側眼可防止它帶動患側眼一起移動；擺位的目的則是利用重力，讓剝離的視網膜區域貼回脈絡膜，而不是在手術修復前讓它進一步漂移。"
+     }
     },
     {
      "en": "Repairs: laser, cryosurgery, diathermy, scleral buckling, gas or silicone oil. Post-op: monitor hemorrhage, sudden sharp pain, prevent vomiting/straining, limit reading 3-5 weeks, dark glasses, avoid bending from waist.",
-     "zh": "修補：雷射、冷凍、電燒、鞏膜扣壓、注入氣體或矽油。術後：監測出血、突發劇痛，預防嘔吐與用力，閱讀限制3-5週，戴墨鏡，避免彎腰。"
+     "zh": "修補：雷射、冷凍、電燒、鞏膜扣壓、注入氣體或矽油。術後：監測出血、突發劇痛，預防嘔吐與用力，閱讀限制3-5週，戴墨鏡，避免彎腰。",
+     "why": {
+      "en": "Laser, cryosurgery, and diathermy all work the same way: they trigger a controlled scar (chorioretinal adhesion) around the tear that welds the retina back to the choroid as it heals; scleral buckling instead mechanically indents the sclera to relieve vitreous traction and bring the eye wall closer to the retina, while an injected gas or oil bubble uses buoyancy to press the retina flat against the choroid until that scar forms. Reading is restricted afterward because the frequent eye movements it requires mechanically stress the still-healing repair, and sudden sharp pain signals a possible hemorrhage or pressure spike needing urgent evaluation.",
+      "zh": "雷射、冷凍與電燒的作用原理相同：都是在裂孔周圍誘發一個可控制的疤痕(脈絡膜視網膜黏連)，癒合後把視網膜重新黏回脈絡膜；鞏膜扣壓則是機械性地內陷鞏膜，以減少玻璃體牽拉並讓眼球壁更靠近視網膜，而注入的氣體或矽油則利用浮力把視網膜壓平貼住脈絡膜，直到疤痕形成為止。術後限制閱讀，是因為閱讀需要的頻繁眼球運動會對仍在癒合的修補處造成機械性壓力；突發劇痛則提示可能出血或眼壓驟升，需緊急評估。"
+     }
     },
     {
      "en": "Macular degeneration: loss of central vision, distortion; dry (atrophic, common) vs wet (exudative, faster). Maximize remaining vision; laser/photodynamic therapy.",
-     "zh": "黃斑部病變：中心視力喪失與扭曲；乾性(萎縮型、較常見)與濕性(滲出型、進展較快)。最大化殘餘視力；雷射/光動力療法。"
+     "zh": "黃斑部病變：中心視力喪失與扭曲；乾性(萎縮型、較常見)與濕性(滲出型、進展較快)。最大化殘餘視力；雷射/光動力療法。",
+     "why": {
+      "en": "The dry form progresses slowly because it reflects gradual blockage of the macula's own capillaries, starving photoreceptors of oxygen over time, whereas the wet form is faster and more damaging because fragile new vessels grow under the macula and leak fluid and blood directly into it. Laser and photodynamic therapy work only on the wet form because they specifically seal those abnormal leaking vessels rather than restore blocked capillaries.",
+      "zh": "乾性黃斑部病變進展緩慢，是因為黃斑部本身的微血管逐漸阻塞，使感光細胞長期缺氧；濕性則進展較快且破壞力更大，是因為黃斑部下方長出脆弱的新生血管，直接滲漏液體與血液進入黃斑部。雷射與光動力療法只對濕性有效，因為它們專門封閉這些異常滲漏的血管，而無法恢復已阻塞的微血管。"
+     }
     },
     {
      "en": "Ocular melanoma: most common adult malignant eye tumor; enucleation or radioactive plaque. After enucleation: monitor dressing for bright red bleeding, emotional support, prosthesis in about 1 month.",
-     "zh": "眼黑色素瘤：成人最常見惡性眼腫瘤；眼球摘除或放射性敷貼。眼球摘除後：觀察敷料有無鮮紅出血、情緒支持，約1個月後裝義眼。"
+     "zh": "眼黑色素瘤：成人最常見惡性眼腫瘤；眼球摘除或放射性敷貼。眼球摘除後：觀察敷料有無鮮紅出血、情緒支持，約1個月後裝義眼。",
+     "why": {
+      "en": "Ocular melanoma arises from the richly vascularized uveal tract, which is exactly why it spreads so readily to distant sites. After enucleation, bright red drainage specifically is the warning sign because it indicates fresh arterial bleeding into the socket rather than the expected serosanguinous ooze, and the prosthesis is delayed about a month to let orbital swelling resolve so the socket heals into its final, stable shape first.",
+      "zh": "眼黑色素瘤源自血管極為豐富的葡萄膜組織，這正是它容易轉移到遠處的原因。眼球摘除後之所以特別注意鮮紅出血，是因為那代表眼窩內有新的動脈出血，而非預期中的淡血清狀滲液；裝義眼延後約一個月，是為了讓眼窩腫脹消退，使眼窩先癒合成最終穩定的形狀。"
+     }
     }
    ],
    "pdf_pages": [
@@ -147,23 +223,43 @@
    "points": [
     {
      "en": "Hyphema: blood in anterior chamber; semi-Fowler's rest, avoid sudden eye movement, cycloplegic drops, eye shield.",
-     "zh": "前房出血：前房積血；半坐臥休息、避免突然眼動、睫狀肌麻痺劑、眼罩。"
+     "zh": "前房出血：前房積血；半坐臥休息、避免突然眼動、睫狀肌麻痺劑、眼罩。",
+     "why": {
+      "en": "Semi-Fowler's positioning lets gravity settle the blood low in the anterior chamber, away from the visual axis and away from the trabecular meshwork, where pooled blood could otherwise clog outflow and raise IOP; cycloplegic drops paralyze iris and ciliary muscle movement, reducing the mechanical irritation that could trigger rebleeding.",
+      "zh": "半坐臥姿勢可利用重力讓血液沉積在前房下方，遠離視軸與小梁網，否則積血堵塞小梁網會使眼壓升高；睫狀肌麻痺劑能使虹膜與睫狀肌停止活動，減少可能誘發再出血的機械性刺激。"
+     }
     },
     {
      "en": "Contusion: apply ice immediately; full eye exam. Foreign body: look up, irrigate/remove with moist applicator.",
-     "zh": "挫傷：立即冰敷並做完整眼科檢查。異物：向上看，以濕棉棒或沖洗移除。"
+     "zh": "挫傷：立即冰敷並做完整眼科檢查。異物：向上看，以濕棉棒或沖洗移除。",
+     "why": {
+      "en": "Ice is applied immediately because cold vasoconstricts the ruptured small vessels, limiting the bleeding into soft tissue that causes the swelling and discoloration; having the client look up exposes the lower conjunctival fornix, where foreign particles typically settle and become accessible for removal.",
+      "zh": "立即冰敷是因為低溫可使破裂的小血管收縮，減少血液滲入軟組織，進而限制造成腫脹與變色的出血；讓病人向上看，則是為了暴露下方結膜穹窿，異物通常沉積在此處，方便取出。"
+     }
     },
     {
      "en": "Penetrating object: never remove; cover with cup/shield, cover both eyes, no pressure, do not let client bend or lie flat; no MRI.",
-     "zh": "穿透性異物：不可拔除；以杯狀護罩覆蓋、雙眼遮蓋、不可加壓，避免彎腰或平躺；禁做MRI。"
+     "zh": "穿透性異物：不可拔除；以杯狀護罩覆蓋、雙眼遮蓋、不可加壓，避免彎腰或平躺；禁做MRI。",
+     "why": {
+      "en": "The object is left in place because it may be plugging the wound and holding ocular contents such as vitreous in position, so removing it could let those contents suddenly extrude; both eyes are covered because the eyes move together, and bending or lying flat is avoided because either can raise venous or orbital pressure and push contents out around the object. MRI is contraindicated because an unseen metallic fragment could move under the magnetic field and worsen the injury.",
+      "zh": "異物不可拔除，是因為它可能正堵住傷口並固定住玻璃體等眼內組織，拔除後這些內容物可能突然脫出；雙眼遮蓋是因為雙眼為聯動運動，而彎腰或平躺都可能升高靜脈或眼窩內壓，把內容物從異物周圍擠出。禁做MRI則是因為肉眼看不見的金屬碎片可能在磁場中移動，使傷勢加重。"
+     }
     },
     {
      "en": "Chemical burn: flush with water at least 15-20 minutes immediately, check pH, continue irrigation until pH acceptable.",
-     "zh": "化學灼傷：立即以清水沖洗至少15-20分鐘，測pH，持續沖洗至pH正常。"
+     "zh": "化學灼傷：立即以清水沖洗至少15-20分鐘，測pH，持續沖洗至pH正常。",
+     "why": {
+      "en": "Chemical damage depends on both the agent's concentration and contact time, so immediate flushing works by diluting and physically washing the agent away before it keeps reacting with ocular tissue; irrigation is continued by pH rather than by the clock because the pH reading is the direct evidence of whether chemical residue is still present and still causing injury.",
+      "zh": "化學傷害的程度取決於化學物質的濃度與接觸時間，因此立即沖洗能在物質持續與眼組織反應之前，將其稀釋並洗去；之所以依pH值而非固定時間決定沖洗時長，是因為pH值是殘留化學物質是否仍存在並持續造成傷害的直接證據。"
+     }
     },
     {
      "en": "Corneal transplant rejection signs RSVP: Redness, Swelling, decreased Vision, Pain; treat with topical corticosteroids. Wear shield at night for 1 month.",
-     "zh": "角膜移植排斥徵象RSVP：紅、腫、視力下降、疼痛；以局部類固醇治療。夜間戴眼罩1個月。"
+     "zh": "角膜移植排斥徵象RSVP：紅、腫、視力下降、疼痛；以局部類固醇治療。夜間戴眼罩1個月。",
+     "why": {
+      "en": "Rejection can occur because inflammation or new vessel growth can breach the cornea's usual immune privilege, letting the host's immune cells attack the donor tissue; topical corticosteroids work by suppressing that local immune attack. The shield is worn at night for a month because sleep removes the client's voluntary protection against bumping or rubbing the still-healing, sutured graft.",
+      "zh": "排斥之所以會發生，是因為發炎或新生血管可能破壞角膜原本的免疫豁免狀態，讓宿主的免疫細胞攻擊供體組織；局部類固醇則是透過抑制這種局部免疫攻擊來治療。夜間需戴眼罩1個月，是因為睡眠時病人失去自主保護能力，無法避免碰撞或揉到仍在癒合、縫合中的移植片。"
+     }
     }
    ],
    "pdf_pages": [
@@ -179,15 +275,27 @@
    "points": [
     {
      "en": "Blepharitis: chronic lid margin inflammation; lid hygiene, warm compresses, possible antibiotics or steroids.",
-     "zh": "眼瞼緣炎：慢性眼瞼緣發炎；眼瞼清潔、溫敷、可能使用抗生素或類固醇。"
+     "zh": "眼瞼緣炎：慢性眼瞼緣發炎；眼瞼清潔、溫敷、可能使用抗生素或類固醇。",
+     "why": {
+      "en": "Blepharitis tends to be chronic because it is usually tied to ongoing bacterial colonization or seborrheic skin changes along the lid margin rather than a one-time infection, so lid hygiene has to be maintained to keep debris and bacteria down rather than cure the problem outright; warm compresses work by softening crusted debris and loosening thickened gland secretions so they drain more easily.",
+      "zh": "眼瞼緣炎之所以常呈慢性，是因為它通常與眼瞼緣持續存在的細菌定植或脂漏性皮膚變化有關，而不是一次性的感染，因此需要持續執行眼瞼清潔以控制碎屑與細菌，而非一次就能根治；溫敷的作用則是軟化結痂的碎屑並鬆動變稠的腺體分泌物，使其更容易排出。"
+     }
     },
     {
      "en": "Hordeolum (stye): painful red lump from infected gland; warm wet compress, do not squeeze, no makeup or contacts.",
-     "zh": "麥粒腫：腺體感染的紅痛腫塊；溫濕敷、不可擠壓、避免化妝與隱形眼鏡。"
+     "zh": "麥粒腫：腺體感染的紅痛腫塊；溫濕敷、不可擠壓、避免化妝與隱形眼鏡。",
+     "why": {
+      "en": "A stye is painful because it is an acute bacterial infection trapped and building pressure inside a single confined gland; warm compresses encourage it to drain on its own by improving local circulation and softening the blocked opening, whereas squeezing risks forcing infected material backward into surrounding tissue and spreading the infection instead of draining it.",
+      "zh": "麥粒腫會疼痛，是因為它是侵入單一受限腺體內、壓力不斷累積的急性細菌感染；溫濕敷能促進局部血液循環並軟化阻塞的開口，幫助它自行引流，而擠壓則有把感染物質擠向周圍組織、使感染擴散而非排出的風險。"
+     }
     },
     {
      "en": "Chalazion: painless firm lump from blocked gland; warm compresses, do not squeeze.",
-     "zh": "霰粒腫：腺體阻塞的無痛硬塊；溫敷、不可擠壓。"
+     "zh": "霰粒腫：腺體阻塞的無痛硬塊；溫敷、不可擠壓。",
+     "why": {
+      "en": "A chalazion is painless, unlike a stye, because it is a sterile, chronic inflammatory reaction to blocked gland secretion rather than an active bacterial infection; warm compresses work by softening and liquefying that thickened, trapped secretion so it can drain through its own duct.",
+      "zh": "霰粒腫不像麥粒腫會疼痛，是因為它是腺體分泌物阻塞所引起的無菌性慢性發炎反應，而非活動性細菌感染；溫敷的作用是軟化並液化這種變稠而受阻的分泌物，使其能經由原本的管道排出。"
+     }
     }
    ],
    "pdf_pages": [
@@ -203,27 +311,51 @@
    "points": [
     {
      "en": "External ear (pinna to tympanic membrane), middle ear (malleus, incus, stapes; eustachian tube equalizes pressure), inner ear (cochlea = hearing, semicircular canals = balance, CN VIII).",
-     "zh": "外耳(耳廓至鼓膜)、中耳(錘骨、砧骨、鐙骨；耳咽管平衡壓力)、內耳(耳蝸=聽覺、半規管=平衡、第八對腦神經)。"
+     "zh": "外耳(耳廓至鼓膜)、中耳(錘骨、砧骨、鐙骨；耳咽管平衡壓力)、內耳(耳蝸=聽覺、半規管=平衡、第八對腦神經)。",
+     "why": {
+      "en": "The eustachian tube's pressure-equalizing role matters because the tympanic membrane can only vibrate properly, and transmit sound accurately, when air pressure is equal on both of its sides; a persistent pressure difference, such as from a blocked tube, dampens hearing and can even rupture the membrane.",
+      "zh": "耳咽管平衡壓力的功能很重要，是因為鼓膜只有在兩側氣壓相等時才能正常振動並準確傳遞聲音；若壓力持續不平衡(例如耳咽管阻塞)，不僅會使聽力變悶，甚至可能造成鼓膜破裂。"
+     }
     },
     {
      "en": "Tests: audiometry (pure tone, speech), electronystagmography (NPO 3 h, avoid caffeine 24-48 h, ears irrigated with cool/warm water, nausea possible), tomography, MRI.",
-     "zh": "檢查：聽力檢查(純音、語音)、眼震電圖(禁食3小時、24-48小時避免咖啡因、以冷熱水沖洗耳朵可能噁心)、斷層攝影、MRI。"
+     "zh": "檢查：聽力檢查(純音、語音)、眼震電圖(禁食3小時、24-48小時避免咖啡因、以冷熱水沖洗耳朵可能噁心)、斷層攝影、MRI。",
+     "why": {
+      "en": "Irrigating the ear canal with warm or cool water creates a convection current in the semicircular canal's endolymph that mimics the fluid movement of head rotation, triggering the same vestibulo-ocular reflex (nystagmus) used to test vestibular function without actually spinning the client; stimulating the vestibular system this way is also exactly why nausea is a common side effect. Caffeine and other stimulants are withheld beforehand because they can suppress or distort that nystagmus response and skew the results.",
+      "zh": "以冷水或熱水沖洗耳道，會在半規管的內淋巴液中產生對流，模擬頭部轉動時的液體流動，誘發用來測試前庭功能的同一種眼球震顫反射，而不需真的旋轉病人；正因為這樣刺激了前庭系統，噁心才會是常見的副作用。檢查前需避免咖啡因等刺激物，是因為它們可能抑制或扭曲眼震反應，影響檢查結果。"
+     }
     },
     {
      "en": "Conductive loss: blocked sound in outer/middle ear, often correctable. Sensorineural: inner ear/CN VIII damage, often permanent. Mixed: both. Central: brain interpretation.",
-     "zh": "傳導性：外耳/中耳阻礙聲音，常可矯正。感覺神經性：內耳/第八對腦神經受損，多為永久。混合型：兩者皆有。中樞性：腦部解讀障礙。"
+     "zh": "傳導性：外耳/中耳阻礙聲音，常可矯正。感覺神經性：內耳/第八對腦神經受損，多為永久。混合型：兩者皆有。中樞性：腦部解讀障礙。",
+     "why": {
+      "en": "Conductive loss is often correctable because the problem is purely mechanical — removing a blockage or repairing the ossicles restores the physical path sound already uses; sensorineural loss is usually permanent because it involves damage to the inner ear's hair cells or the auditory nerve itself, and those structures generally do not regenerate once destroyed.",
+      "zh": "傳導性聽損多可矯正，是因為問題純屬機械性阻礙，只要清除阻塞物或修復聽小骨，就能恢復聲音原本就在使用的傳導路徑；感覺神經性聽損多為永久，是因為受損的是內耳毛細胞或聽神經本身，這些結構一旦被破壞通常無法再生。"
+     }
     },
     {
      "en": "Hearing aids help conductive loss (amplify only); cochlear implant for sensorineural loss. Hearing aid care: turn off before removal, keep dry, remove battery when unused.",
-     "zh": "助聽器適用傳導性聽損(僅放大聲音)；人工電子耳用於感覺神經性聽損。助聽器護理：取下前先關閉、保持乾燥、不用時取出電池。"
+     "zh": "助聽器適用傳導性聽損(僅放大聲音)；人工電子耳用於感覺神經性聽損。助聽器護理：取下前先關閉、保持乾燥、不用時取出電池。",
+     "why": {
+      "en": "Hearing aids only amplify sound, which is enough to help conductive loss because the inner ear and auditory nerve there are intact and just need a louder signal to get through the blockage; in sensorineural loss those same hair cells or nerve fibers are themselves damaged, so no amount of amplification restores clarity, which is why a cochlear implant instead bypasses the damaged hair cells and stimulates the auditory nerve electrically.",
+      "zh": "助聽器只能放大聲音，這對傳導性聽損已足夠，因為內耳與聽神經仍完好，只需要較大的訊號就能穿過阻塞處；而感覺神經性聽損受損的正是毛細胞或神經纖維本身，無論放大多少聲音都無法恢復清晰度，這正是為何改用人工電子耳，直接繞過受損的毛細胞、以電刺激聽神經。"
+     }
     },
     {
      "en": "Communication: face the client, lower pitch, normal volume (do not shout), reduce noise, rephrase, get attention first.",
-     "zh": "溝通：面對病人、降低音調、正常音量(不要大叫)、減少噪音、換句話說、先引起注意。"
+     "zh": "溝通：面對病人、降低音調、正常音量(不要大叫)、減少噪音、換句話說、先引起注意。",
+     "why": {
+      "en": "Lower pitch helps more than loudness because age- and noise-related sensorineural loss damages the hair cells tuned to high frequencies first, so shouting mainly amplifies frequencies the client can no longer hear well, while naturally lower-pitched speech uses frequencies that are often still intact.",
+      "zh": "降低音調比提高音量更有幫助，是因為老化與噪音相關的感覺神經性聽損會先損傷負責高頻的毛細胞，因此大聲叫喊主要放大的正是病人已經聽不清楚的高頻，而自然降低音調的說話方式所用的頻率通常仍保留完好。"
+     }
     },
     {
      "en": "Presbycusis: age-related bilateral sensorineural loss; hears sound but cannot understand words. No cotton-tipped applicators in the ear canal.",
-     "zh": "老年性聽損：老化造成的雙側感覺神經性聽損；聽得見聲音但聽不清字句。不可用棉花棒掏耳朵。"
+     "zh": "老年性聽損：老化造成的雙側感覺神經性聽損；聽得見聲音但聽不清字句。不可用棉花棒掏耳朵。",
+     "why": {
+      "en": "The client hears that someone is speaking but not the words, because presbycusis damages high-frequency hair cells first, and consonants — which carry most of the information that distinguishes one word from another — are higher-pitched than vowels, so vowel sounds come through while consonant detail is lost. Cotton-tipped applicators are avoided because the ear canal is short enough that pushing one in can pack wax deeper or puncture the thin tympanic membrane directly.",
+      "zh": "病人聽得到有人在說話但聽不清字句，是因為老年性聽損會先損傷負責高頻的毛細胞，而子音(區分不同字詞的主要訊息來源)音調比母音更高，因此母音的聲音得以傳入，但子音的細節卻遺失了。不可用棉花棒掏耳朵，是因為耳道長度短，推入棉花棒反而可能把耳垢推得更深，或直接刺破薄薄的鼓膜。"
+     }
     }
    ],
    "pdf_pages": [
@@ -241,23 +373,43 @@
    "points": [
     {
      "en": "Chronic otitis media: debris removal, myringoplasty, mastoidectomy. Post-op: hearing reduced from packing, operative ear up, avoid forceful coughing.",
-     "zh": "慢性中耳炎：清除碎屑、鼓膜成形術、乳突切除術。術後：因填塞聽力暫時下降、患耳朝上、避免用力咳嗽。"
+     "zh": "慢性中耳炎：清除碎屑、鼓膜成形術、乳突切除術。術後：因填塞聽力暫時下降、患耳朝上、避免用力咳嗽。",
+     "why": {
+      "en": "Hearing is temporarily reduced after surgery simply because the packing itself blocks sound conduction through the reconstructed ear, not because the repair failed; the operative ear is kept up so blood and drainage do not pool against the fresh graft, and forceful coughing is avoided because it raises middle ear pressure through the eustachian tube enough to dislodge the healing graft or packing.",
+      "zh": "術後聽力暫時下降，單純是因為填塞物本身阻擋了重建耳道的聲音傳導，並非修復失敗；患耳朝上是為了避免血液與分泌物積聚在新移植物上，而避免用力咳嗽則是因為咳嗽會經耳咽管使中耳壓力升高，足以使癒合中的移植物或填塞物移位。"
+     }
     },
     {
      "en": "Myringotomy teaching: avoid straining, straws, air travel, getting head wet; blow nose one side at a time with mouth open; cotton with petroleum jelly in ear.",
-     "zh": "鼓膜切開術衛教：避免用力、吸管、搭飛機、頭部進水；擤鼻一次一側且張口；耳內放塗凡士林棉球。"
+     "zh": "鼓膜切開術衛教：避免用力、吸管、搭飛機、頭部進水；擤鼻一次一側且張口；耳內放塗凡士林棉球。",
+     "why": {
+      "en": "Straws, straining, and air travel are avoided because each creates a pressure change that transmits to the middle ear through the eustachian tube; blowing the nose one side at a time with the mouth open prevents the pressure buildup that happens when both nostrils are pinched and the mouth closed, which would otherwise force air and secretions backward up the eustachian tube into the healing ear.",
+      "zh": "避免吸管、用力與搭飛機，是因為這些動作都會產生經由耳咽管傳到中耳的壓力變化；擤鼻一次一側且張口，可避免同時捏緊雙側鼻孔並閉口時所產生的壓力累積，否則這股壓力會把空氣與分泌物逆向推回耳咽管進入正在癒合的耳朵。"
+     }
     },
     {
      "en": "Mastoiditis: swelling and pain behind ear, low-grade fever, immobile dull tympanic membrane; complications meningitis, brain abscess, CN VI and VII damage. Monitor for stiff neck and vomiting.",
-     "zh": "乳突炎：耳後腫痛、低燒、鼓膜暗淡不動；併發腦膜炎、腦膿瘍、第VI與VII對腦神經受損。監測頸部僵硬與嘔吐。"
+     "zh": "乳突炎：耳後腫痛、低燒、鼓膜暗淡不動；併發腦膜炎、腦膿瘍、第VI與VII對腦神經受損。監測頸部僵硬與嘔吐。",
+     "why": {
+      "en": "Mastoiditis can cause meningitis, brain abscess, and facial or abducens nerve damage because the mastoid air cells sit directly against the inner ear, the cranial cavity, and the pathways of those nerves, so untreated infection can spread through the bone to any of them; stiff neck and vomiting are monitored specifically because they are classic signs of the meningeal irritation that results when infection reaches the brain covering.",
+      "zh": "乳突炎之所以會併發腦膜炎、腦膿瘍與第VI、VII對腦神經受損，是因為乳突氣房緊鄰內耳、顱腔與這些神經的行經路徑，未經治療的感染可經骨質擴散到其中任何一處；特別監測頸部僵硬與嘔吐，是因為這是感染波及腦膜時典型的腦膜刺激徵象。"
+     }
     },
     {
      "en": "Otosclerosis: stapes fixation, slowly progressive bilateral conductive loss, tinnitus, Schwartze's sign (pink tympanic membrane); stapedectomy.",
-     "zh": "耳硬化症：鐙骨固定，緩慢進行性雙側傳導性聽損、耳鳴、Schwartze徵象(鼓膜粉紅)；鐙骨切除術。"
+     "zh": "耳硬化症：鐙骨固定，緩慢進行性雙側傳導性聽損、耳鳴、Schwartze徵象(鼓膜粉紅)；鐙骨切除術。",
+     "why": {
+      "en": "Stapes fixation blocks conductive hearing because the new bone growth immobilizes the stapes footplate in the oval window, so it can no longer vibrate to transmit sound into the inner ear fluid; Schwartze's sign appears pink because the active bone remodeling increases blood vessel growth, which shows through the thin, translucent tympanic membrane.",
+      "zh": "鐙骨固定會阻斷傳導性聽力，是因為新生的骨質使鐙骨足板固定在卵圓窗中，無法再振動以把聲音傳入內耳液；Schwartze徵象呈粉紅色，則是因為活躍的骨質重塑增加了血管生成，透過薄而半透明的鼓膜顯現出來。"
+     }
     },
     {
      "en": "Stapedectomy post-op: hearing worse initially (up to 6 weeks), avoid sneezing, nose blowing, straining, pressure changes; assess facial nerve, vertigo; move head slowly.",
-     "zh": "鐙骨切除術後：初期聽力更差(可長達6週)，避免打噴嚏、擤鼻、用力、壓力變化；評估顏面神經與眩暈；緩慢轉頭。"
+     "zh": "鐙骨切除術後：初期聽力更差(可長達6週)，避免打噴嚏、擤鼻、用力、壓力變化；評估顏面神經與眩暈；緩慢轉頭。",
+     "why": {
+      "en": "Hearing is initially worse because swelling and packing physically block the newly reconstructed sound pathway, improving only as they resolve over weeks; pressure changes are avoided because a sudden middle ear pressure shift can dislodge the prosthesis before it stabilizes, and the facial nerve is assessed because it runs directly alongside the stapes and oval window, where it can be stretched or injured during the surgery.",
+      "zh": "初期聽力更差，是因為腫脹與填塞物暫時阻擋了新重建的聲音傳導路徑，要等數週後消退才會改善；避免壓力變化，是因為中耳壓力突然改變可能在人工鐙骨尚未穩固前使其移位；評估顏面神經，則因為它緊鄰鐙骨與卵圓窗，手術中可能被牽拉或損傷。"
+     }
     }
    ],
    "pdf_pages": [
@@ -274,27 +426,51 @@
    "points": [
     {
      "en": "Labyrinthitis: vertigo, tinnitus, nystagmus, hearing loss, nausea; watch for meningitis (headache, stiff neck, lethargy); bed rest in dark room, antibiotics, antiemetics.",
-     "zh": "迷路炎：眩暈、耳鳴、眼震、聽力下降、噁心；注意腦膜炎(頭痛、頸僵、嗜睡)；於暗室臥床、抗生素、止吐劑。"
+     "zh": "迷路炎：眩暈、耳鳴、眼震、聽力下降、噁心；注意腦膜炎(頭痛、頸僵、嗜睡)；於暗室臥床、抗生素、止吐劑。",
+     "why": {
+      "en": "The vertigo, nystagmus, and nausea occur because labyrinth inflammation disrupts the normal balance signal from that ear, creating a mismatch with the input from the other ear and the eyes that the brain interprets as spinning, with nausea as the classic downstream response to that vestibular mismatch. Meningitis is watched for because the labyrinth is anatomically continuous with pathways leading toward the central nervous system, giving the infection a route to spread intracranially.",
+      "zh": "眩暈、眼震與噁心的產生，是因為迷路發炎打亂了該側耳朵原本的平衡訊號，與另一側耳朵及眼睛傳來的訊息產生落差，大腦將這種前庭訊號不一致解讀為旋轉感，而噁心正是這種前庭失衡的典型後續反應。需留意腦膜炎，是因為迷路在解剖上與通往中樞神經系統的路徑相連，使感染有機會擴散到顱內。"
+     }
     },
     {
      "en": "Meniere's disease: triad of tinnitus, vertigo, unilateral sensorineural hearing loss, plus ear fullness; safety is the priority.",
-     "zh": "梅尼爾氏症：耳鳴、眩暈、單側感覺神經性聽損三聯症，另有耳悶；安全為優先。"
+     "zh": "梅尼爾氏症：耳鳴、眩暈、單側感覺神經性聽損三聯症，另有耳悶；安全為優先。",
+     "why": {
+      "en": "All three symptoms occur together because they share one underlying cause — excess endolymph fluid (endolymphatic hydrops) distends the membranous labyrinth, disturbing the cochlea (producing tinnitus and hearing loss) and the vestibular apparatus (producing vertigo) at the same time, since both structures share the same fluid system. Safety is the priority because attacks can produce sudden, severe vertigo with no warning, causing falls.",
+      "zh": "三種症狀會同時出現，是因為它們有共同的根本原因：過多的內淋巴液(內淋巴水腫)使膜性迷路膨脹，同時干擾耳蝸(產生耳鳴與聽力下降)與前庭器官(產生眩暈)，因為兩者共用同一套液體系統。安全為優先，則是因為發作時可能毫無預警地出現嚴重眩暈而導致跌倒。"
+     }
     },
     {
      "en": "Meniere's care: low-sodium diet and fluid restriction, stop smoking, avoid flickering TV, diuretics, antihistamines, antiemetics, vestibular rehab, move head slowly.",
-     "zh": "梅尼爾氏症照護：低鈉飲食與限水、戒菸、避免閃爍電視、利尿劑、抗組織胺、止吐劑、前庭復健、緩慢轉頭。"
+     "zh": "梅尼爾氏症照護：低鈉飲食與限水、戒菸、避免閃爍電視、利尿劑、抗組織胺、止吐劑、前庭復健、緩慢轉頭。",
+     "why": {
+      "en": "Low sodium, fluid restriction, and diuretics all work the same way — by reducing total body fluid volume, they reduce the excess endolymph driving the hydrops; antihistamines target the histamine-related inflammation and vascular changes thought to disturb inner-ear fluid balance, and smoking is stopped because nicotine constricts the labyrinth's blood supply and can worsen that same disturbance. Flickering light is avoided because visual motion cues conflict even more sharply with an already unreliable vestibular signal, intensifying the sense of imbalance.",
+      "zh": "低鈉飲食、限水與利尿劑的作用原理相同，都是透過減少全身體液總量，降低造成水腫的過多內淋巴液；抗組織胺則是針對被認為會干擾內耳液體平衡的組織胺相關發炎與血管變化，而戒菸是因為尼古丁會使迷路的血液供應收縮，可能加重同樣的失衡。避免閃爍電視，是因為視覺動態線索會與本已不可靠的前庭訊號產生更劇烈的衝突，加重失衡感。"
+     }
     },
     {
      "en": "Acoustic neuroma: benign tumor of CN VIII; begins with tinnitus and sensorineural loss; craniotomy, preserve facial nerve.",
-     "zh": "聽神經瘤：第八對腦神經良性腫瘤；始於耳鳴與感覺神經性聽損；顱骨切開術，保留顏面神經。"
+     "zh": "聽神經瘤：第八對腦神經良性腫瘤；始於耳鳴與感覺神經性聽損；顱骨切開術，保留顏面神經。",
+     "why": {
+      "en": "Symptoms begin with tinnitus and hearing loss because the tumor grows directly from the Schwann cells of the hearing/balance nerve itself, compressing its fibers before it grows large enough to affect anything else; the facial nerve is a special surgical priority because it runs immediately alongside the vestibulocochlear nerve inside the internal auditory canal, putting it at high risk during tumor removal.",
+      "zh": "症狀始於耳鳴與聽力下降，是因為腫瘤直接生長自聽覺/平衡神經本身的許旺細胞，在長大到足以影響其他結構之前，就已先壓迫其神經纖維；顏面神經之所以是手術中的特別重點，是因為它在內聽道中緊鄰聽神經，在腫瘤摘除過程中風險極高。"
+     }
     },
     {
      "en": "Ear trauma: tympanic membrane perforations usually heal; avoid forceful nose blowing and non-pressurized flights.",
-     "zh": "耳外傷：鼓膜穿孔多可自癒；避免用力擤鼻與搭乘非加壓飛機。"
+     "zh": "耳外傷：鼓膜穿孔多可自癒；避免用力擤鼻與搭乘非加壓飛機。",
+     "why": {
+      "en": "Perforations usually heal on their own because the tympanic membrane, like skin, has good epithelial regenerative capacity when the edges stay clean; forceful nose blowing and the pressure swings of a nonpressurized flight are avoided because both force pressure against the membrane from the eustachian tube side, which can reopen or disrupt the delicate healing edge.",
+      "zh": "鼓膜穿孔多能自行癒合，是因為鼓膜如同皮膚一樣，只要邊緣保持乾淨，就具有良好的上皮再生能力；避免用力擤鼻與搭乘非加壓飛機，是因為兩者都會從耳咽管一側對鼓膜施加壓力，可能使脆弱的癒合邊緣再次裂開或受到破壞。"
+     }
     },
     {
      "en": "Cerumen: soften with glycerin/mineral oil/hydrogen peroxide then irrigate (max 50-70 mL); irrigation contraindicated with perforation or otitis. Never use ear candles. Insects: kill with mineral oil first; vegetable matter expands with water.",
-     "zh": "耳垢：先以甘油/礦物油/雙氧水軟化後沖洗(最多50-70 mL)；鼓膜穿孔或中耳炎禁止沖洗。禁用耳燭。昆蟲：先以礦物油殺死；植物性異物遇水會膨脹。"
+     "zh": "耳垢：先以甘油/礦物油/雙氧水軟化後沖洗(最多50-70 mL)；鼓膜穿孔或中耳炎禁止沖洗。禁用耳燭。昆蟲：先以礦物油殺死；植物性異物遇水會膨脹。",
+     "why": {
+      "en": "Irrigation is avoided with a perforated eardrum because the solution could pass directly through the hole into the middle ear and seed or worsen an infection; ear candles are dangerous because the burning candle can create a vacuum effect strong enough to perforate the drum, on top of a direct burn risk from dripping wax. Insects are killed with mineral oil before removal because a live insect struggling against the canal wall causes significant pain, and vegetable matter is irrigated cautiously because it absorbs water and swells, which would make the obstruction larger instead of washing it out.",
+      "zh": "鼓膜穿孔時禁止沖洗，是因為沖洗液可能直接經由破孔進入中耳，引發或加重感染；耳燭之所以危險，是因為燃燒的蠟燭可能產生足以使鼓膜穿孔的真空效應，再加上滴落蠟液的直接燙傷風險。昆蟲需先以礦物油殺死才移除，是因為活昆蟲在耳道內掙扎會造成劇痛；植物性異物沖洗時需格外小心，因為它吸水後會膨脹，反而使阻塞變得更大而非被沖出。"
+     }
     }
    ],
    "pdf_pages": [
