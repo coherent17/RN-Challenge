@@ -21,23 +21,28 @@
    "points": [
     {
      "en": "Bones: spongy bone handles multidirectional force; compact bone resists longitudinal force; length growth stops at ages 18-25; bone resorption speeds with aging.",
-     "zh": "骨骼：海綿骨承受多方向力量；緻密骨抗縱向力；長度生長在18-25歲停止；老化後骨質吸收加速。"
+     "zh": "骨骼：海綿骨承受多方向力量；緻密骨抗縱向力；長度生長在18-25歲停止；老化後骨質吸收加速。",
+     "why": {"en": "Spongy bone's trabecular lattice can redistribute load applied from multiple directions, while compact bone's cylindrical structure is strongest along its long axis; with aging, declining sex hormone levels and reduced mechanical loading shift bone remodeling so that osteoclast resorption increasingly outpaces osteoblast formation, tipping the balance toward bone loss.", "zh": "海綿骨的網狀骨小樑結構可將來自多個方向的力量分散吸收，而緻密骨的圓柱狀結構則最能承受沿長軸方向的力量；隨著年齡增長，性激素下降與活動量減少改變了骨骼重塑的平衡，使破骨細胞的骨質吸收速度逐漸超過造骨細胞的骨質形成，導致骨量流失。"}
     },
     {
      "en": "Joints: synarthrosis (fixed), amphiarthrosis (slightly movable), diarthrosis (synovial, free movement); synovial fluid lubricates and cushions.",
-     "zh": "關節：不動關節、微動關節、滑動關節（可自由活動）；滑液潤滑與緩衝。"
+     "zh": "關節：不動關節、微動關節、滑動關節（可自由活動）；滑液潤滑與緩衝。",
+     "why": {"en": "Synovial fluid's high viscosity, from hyaluronan, lets it act like a thin lubricating film between cartilage surfaces during motion and like a compressible cushion that spreads out impact forces when the joint is loaded, which is why conditions that break down this fluid or the cartilage it protects (such as osteoarthritis) lead to grinding and pain.", "zh": "滑液因含玻尿酸而具高黏稠度，活動時可在軟骨表面間形成薄潤滑膜以減少摩擦，承重時則像可壓縮的緩衝墊將衝擊力分散；因此當滑液或其保護的軟骨遭破壞時（如退化性關節炎），關節便會出現摩擦感與疼痛。"}
     },
     {
      "en": "Muscle contraction needs ATP and calcium; acetylcholine from the motor end plate starts it and acetylcholinesterase breaks it down.",
-     "zh": "肌肉收縮需要ATP與鈣；運動終板釋放乙醯膽鹼啟動，乙醯膽鹼酯酶分解之。"
+     "zh": "肌肉收縮需要ATP與鈣；運動終板釋放乙醯膽鹼啟動，乙醯膽鹼酯酶分解之。",
+     "why": {"en": "Acetylcholinesterase's rapid breakdown of acetylcholine at the synapse ends the signal almost immediately, which is essential so the muscle fiber can repolarize and respond to the next nerve impulse instead of staying continuously stimulated; calcium then acts as the catalyst that lets actin and myosin filaments slide together, and ATP is required afterward to pull calcium back out so the filaments can separate and the muscle can relax.", "zh": "乙醯膽鹼酯酶迅速分解突觸處的乙醯膽鹼，可幾乎立即終止訊號，使肌纖維得以再極化並對下一個神經衝動作出反應，而非持續受到刺激；鈣離子接著作為催化劑，使肌動蛋白與肌凝蛋白纖維相互滑動靠近，之後則需ATP將鈣離子送出，使纖維分開、肌肉得以放鬆。"}
     },
     {
      "en": "Bone healing stages: hematoma, granulation tissue, callus formation, ossification/remodeling, healing complete.",
-     "zh": "骨癒合階段：血腫、肉芽組織、骨痂形成、骨化/重塑、癒合完成。"
+     "zh": "骨癒合階段：血腫、肉芽組織、骨痂形成、骨化/重塑、癒合完成。",
+     "why": {"en": "The fracture tears blood vessels, and the resulting hematoma's clot provides the scaffold and growth factors that draw in fibroblasts and osteoblasts to form granulation tissue and then callus; only after the callus mineralizes (ossification) and remodels along stress lines is the bone again strong enough to bear normal load, which is why immobilization must continue through the callus stage.", "zh": "骨折撕裂血管後，血腫形成的血塊提供支架與生長因子，吸引纖維母細胞與造骨細胞形成肉芽組織、進而形成骨痂；骨痂須經礦化（骨化）並依受力方向重塑後，骨骼才足夠強壯以承受正常負荷，因此在骨痂形成期仍須持續固定。"}
     },
     {
      "en": "Risk factors: falls, calcium deficiency, postmenopause, obesity, medications, hyperuricemia, infection, autoimmune and neoplastic disease.",
-     "zh": "危險因子：跌倒、缺鈣、停經後、肥胖、藥物、高尿酸、感染、自體免疫與腫瘤疾病。"
+     "zh": "危險因子：跌倒、缺鈣、停經後、肥胖、藥物、高尿酸、感染、自體免疫與腫瘤疾病。",
+     "why": {"en": "Estrogen normally restrains osteoclast activity, so its sharp drop after menopause removes that brake and accelerates bone resorption relative to formation, which is why postmenopausal status is a major risk factor alongside conditions (hyperuricemia, infection, autoimmune and neoplastic disease) that directly damage joints or bone.", "zh": "雌激素通常能抑制破骨細胞活性，停經後雌激素驟降使此抑制作用消失，骨質吸收速度相對於骨質形成明顯加快，因此停經後狀態是主要危險因子之一；高尿酸、感染、自體免疫與腫瘤疾病則是直接損害關節或骨骼所致的危險因子。"}
     }
    ]
   },
@@ -54,23 +59,28 @@
    "points": [
     {
      "en": "X-ray/MRI: support the injured limb above and below the joint, give analgesia first, remove metal, screen for pregnancy; no pacemaker or magnetic implants for MRI.",
-     "zh": "X光/MRI：支托受傷肢體上下關節、事先給止痛、移除金屬、詢問懷孕；MRI不可有心律調節器或磁性植入物。"
+     "zh": "X光/MRI：支托受傷肢體上下關節、事先給止痛、移除金屬、詢問懷孕；MRI不可有心律調節器或磁性植入物。",
+     "why": {"en": "Metal objects and implants are removed or screened for before MRI because the scanner's strong magnetic field can heat, move, or malfunction ferromagnetic material (such as a pacemaker), potentially injuring the client or damaging the device.", "zh": "MRI檢查前須移除或篩查金屬物品與植入物，因為掃描機的強磁場可能使含鐵磁性材料（如心律調節器）發熱、移位或失常，進而傷害病人或損壞裝置。"}
     },
     {
      "en": "Arthrocentesis: consent, compression bandage, ice, rest joint 8-24 h; report fever or swelling; steroid injection may raise glucose in diabetics.",
-     "zh": "關節穿刺：同意書、壓縮繃帶、冰敷、關節休息8-24小時；發燒或腫脹要通報；類固醇注射可能使糖尿病人血糖升高。"
+     "zh": "關節穿刺：同意書、壓縮繃帶、冰敷、關節休息8-24小時；發燒或腫脹要通報；類固醇注射可能使糖尿病人血糖升高。",
+     "why": {"en": "Even an intra-articular corticosteroid is absorbed systemically in small amounts, and corticosteroids promote gluconeogenesis and blunt insulin's effect, so blood glucose can rise for a day or more in clients with diabetes.", "zh": "即使是關節內注射的類固醇，仍會有少量被全身吸收，而類固醇會促進肝臟糖質新生並降低胰島素作用，因此糖尿病病人注射後血糖可能上升達一天以上。"}
     },
     {
      "en": "Arthroscopy: fast 8-12 h, consent, neurovascular checks, compression bandage 2-4 days, elevate and ice; report fever, redness, drainage >3 days.",
-     "zh": "關節鏡：禁食8-12小時、同意書、神經血管評估、壓縮繃帶2-4天、抬高與冰敷；發燒、紅腫、引流超過3天要通報。"
+     "zh": "關節鏡：禁食8-12小時、同意書、神經血管評估、壓縮繃帶2-4天、抬高與冰敷；發燒、紅腫、引流超過3天要通報。",
+     "why": {"en": "Fasting before the procedure reduces the risk of aspiration if sedation or anesthesia is needed, and drainage, redness, or fever persisting beyond the expected few days signals that normal postoperative healing has been overtaken by infection.", "zh": "術前禁食可降低若需鎮靜或麻醉時發生誤吸的風險；而引流物、紅腫或發燒若超過預期的數天仍持續，則提示正常術後癒合過程已轉為感染。"}
     },
     {
      "en": "DXA measures bone density (minimal radiation); bone scan uses IV radioisotope, drink 32 oz fluid, void before scanning; no special precautions afterward.",
-     "zh": "DXA測骨密度（輻射極少）；骨掃描靜脈注射放射性同位素，需喝32盎司水、掃描前排尿；之後無特殊防護。"
+     "zh": "DXA測骨密度（輻射極少）；骨掃描靜脈注射放射性同位素，需喝32盎司水、掃描前排尿；之後無特殊防護。",
+     "why": {"en": "Drinking fluids and voiding before a bone scan speeds renal clearance of the radioisotope and empties the bladder of excreted tracer, which reduces unnecessary radiation exposure and prevents bladder activity from obscuring pelvic bone images.", "zh": "骨掃描前多喝水並排尿，可加速放射性同位素經腎臟清除，並排空膀胱內已排出的放射性同位素，藉此減少不必要的輻射暴露，也避免膀胱活性影響骨盆骨骼影像的判讀。"}
     },
     {
      "en": "Biopsy: monitor bleeding, hematoma, infection, elevate site 24 h. EMG: needle insertion is uncomfortable; no stimulants or sedatives 24 h before.",
-     "zh": "切片：監測出血、血腫、感染、抬高部位24小時。肌電圖：針刺不適；檢查前24小時避免興奮劑或鎮靜劑。"
+     "zh": "切片：監測出血、血腫、感染、抬高部位24小時。肌電圖：針刺不適；檢查前24小時避免興奮劑或鎮靜劑。",
+     "why": {"en": "Stimulants and sedatives alter nerve and muscle electrical excitability, which could distort the EMG tracing and lead to a false reading of the client's true neuromuscular status.", "zh": "興奮劑與鎮靜劑會改變神經與肌肉的電生理興奮性，可能扭曲肌電圖的記錄結果，導致無法真實反映病人實際的神經肌肉狀態。"}
     }
    ]
   },
@@ -85,15 +95,18 @@
    "points": [
     {
      "en": "Strain = overstretched muscle/tendon; sprain = stretched or torn ligament (twisting). Manage with RICE: rest, ice, compression, elevation.",
-     "zh": "拉傷＝肌肉/肌腱過度拉扯；扭傷＝韌帶拉傷或撕裂（扭轉）。以RICE處置：休息、冰敷、加壓、抬高。"
+     "zh": "拉傷＝肌肉/肌腱過度拉扯；扭傷＝韌帶拉傷或撕裂（扭轉）。以RICE處置：休息、冰敷、加壓、抬高。",
+     "why": {"en": "Ice causes vasoconstriction that limits bleeding and swelling into the injured tissue, compression and elevation reduce the hydrostatic pressure that drives fluid into the interstitium, and rest prevents further mechanical disruption of the healing muscle, tendon, or ligament.", "zh": "冰敷造成血管收縮，減少受傷組織內的出血與腫脹；加壓與抬高可降低驅使液體滲入組織間隙的靜水壓；休息則避免癒合中的肌肉、肌腱或韌帶再受機械性傷害。"}
     },
     {
      "en": "Moderate sprains may need casting; severe ligament damage needs surgery.",
-     "zh": "中度扭傷可能需石膏；嚴重韌帶損傷需手術。"
+     "zh": "中度扭傷可能需石膏；嚴重韌帶損傷需手術。",
+     "why": {"en": "A cast holds a partially torn ligament in an approximated, immobilized position so the torn fibers can heal by scarring together, but a completely ruptured ligament's ends retract apart and will not appose on their own, so they must be surgically reattached.", "zh": "石膏可將部分撕裂的韌帶固定在接近對位的位置，使撕裂的纖維能透過瘢痕組織癒合連接；但完全斷裂的韌帶兩端會向外回縮而無法自行靠合，因此須以手術重新接合。"}
     },
     {
      "en": "Rotator cuff tear: shoulder pain and inability to hold arm abducted (drop-arm); NSAIDs, PT, sling, ice/heat; surgery if complete tear.",
-     "zh": "旋轉肌袖撕裂：肩痛且無法維持手臂外展（落臂試驗）；NSAID、物理治療、吊帶、冷熱敷；完全撕裂需手術。"
+     "zh": "旋轉肌袖撕裂：肩痛且無法維持手臂外展（落臂試驗）；NSAID、物理治療、吊帶、冷熱敷；完全撕裂需手術。",
+     "why": {"en": "The supraspinatus (and other rotator cuff muscles) initiates and maintains shoulder abduction, so when it is torn the arm cannot be held up against gravity once lifted and falls (the positive drop-arm sign).", "zh": "棘上肌（及其他旋轉肌袖肌群）負責啟動並維持肩關節外展，若其撕裂，手臂一旦被抬起便無法對抗重力維持外展，而會落下（即落臂試驗陽性）。"}
     }
    ]
   },
@@ -111,27 +124,33 @@
    "points": [
     {
      "en": "Findings: pain, deformity, crepitus, swelling, loss of function, spasm, neurovascular compromise. Immobilize first and check neurovascular status; cover an open fracture with a sterile dressing and splint.",
-     "zh": "表現：疼痛、變形、骨擦音、腫脹、功能喪失、痙攣、神經血管受損。先固定並評估神經血管；開放性骨折以無菌敷料覆蓋並夾板固定。"
+     "zh": "表現：疼痛、變形、骨擦音、腫脹、功能喪失、痙攣、神經血管受損。先固定並評估神經血管；開放性骨折以無菌敷料覆蓋並夾板固定。",
+     "why": {"en": "Moving an unstabilized fracture allows sharp bone fragments to shift and lacerate nearby vessels, nerves, or skin, which can convert a closed fracture into an open one or cause new neurovascular damage, so splinting and checking neurovascular status come before any transfer.", "zh": "未固定的骨折若移動，尖銳的骨碎片可能移位並撕裂鄰近血管、神經或皮膚，使閉鎖性骨折轉變為開放性骨折，或造成新的神經血管損傷，因此在搬動前須先夾板固定並評估神經血管狀況。"}
     },
     {
      "en": "Closed reduction is manual; open reduction (ORIF) is surgical with plates, screws, pins or rods. External fixators need pin care and stability checks.",
-     "zh": "閉鎖性復位為手法；開放性復位（ORIF）為手術並用鋼板、螺釘、鋼釘或髓內釘。外固定器需針孔護理與穩定性檢查。"
+     "zh": "閉鎖性復位為手法；開放性復位（ORIF）為手術並用鋼板、螺釘、鋼釘或髓內釘。外固定器需針孔護理與穩定性檢查。",
+     "why": {"en": "ORIF is chosen over closed manual reduction when a fracture is too unstable, displaced, or comminuted for manual manipulation to hold reduction; the hardware itself maintains precise alignment that soft tissue and a cast alone could not keep in place.", "zh": "當骨折過於不穩定、移位嚴重或粉碎而無法以手法復位維持對位時，則選擇ORIF；內固定器材本身可維持精確的對位，是單靠軟組織與石膏無法做到的。"}
     },
     {
      "en": "Traction: weights hang freely, never touch the floor; do not remove weights without order; ropes move freely in pulleys; keep alignment.",
-     "zh": "牽引：重量自由懸吊、不碰地；未經醫囑勿移除重量；繩索在滑輪中順暢；維持對位。"
+     "zh": "牽引：重量自由懸吊、不碰地；未經醫囑勿移除重量；繩索在滑輪中順暢；維持對位。",
+     "why": {"en": "Traction works only as a continuous pulling force transmitted through hanging weights; if a weight rests on the floor or bed, that counterforce is lost and the fracture loses its reduction and realignment.", "zh": "牽引需要透過懸吊重量持續施加拉力才能發揮效果；若重量觸及地面或床面，該反作用力便會消失，骨折的復位與對位也隨之喪失。"}
     },
     {
      "en": "Skeletal traction 25-40 lb with pin site care; skin traction (Buck's) not more than 8-10 lb, foot of bed raised; balanced suspension keeps ~20 degree thigh angle.",
-     "zh": "骨骼牽引25-40磅並做針孔護理；皮膚牽引（Buck氏）不超過8-10磅、抬高床尾；平衡懸吊維持大腿約20度。"
+     "zh": "骨骼牽引25-40磅並做針孔護理；皮膚牽引（Buck氏）不超過8-10磅、抬高床尾；平衡懸吊維持大腿約20度。",
+     "why": {"en": "Skeletal traction's pull is applied directly to bone through pins, so it can safely bear much heavier loads (25-40 lb), whereas skin traction's force passes through skin and soft tissue, which can only tolerate a limited load (8-10 lb for Buck's) before pressure injury or circulatory compromise develops.", "zh": "骨骼牽引的拉力直接施加於骨骼（經由骨針），因此可安全承受較重的重量（25-40磅）；而皮膚牽引的力量須經由皮膚與軟組織傳遞，只能承受有限的重量（Buck氏牽引最多8-10磅），超過則易造成壓力性損傷或循環障礙。"}
     },
     {
      "en": "Plaster cast dries 24-72 h (synthetic ~20 min); handle with palms; cool hair dryer only; keep dry; elevate; turn every 1-2 h; do not insert objects.",
-     "zh": "石膏：乾燥需24-72小時（合成約20分鐘）；以手掌托持；僅用冷風吹風機；保持乾燥；抬高；每1-2小時翻動；勿塞入物品。"
+     "zh": "石膏：乾燥需24-72小時（合成約20分鐘）；以手掌托持；僅用冷風吹風機；保持乾燥；抬高；每1-2小時翻動；勿塞入物品。",
+     "why": {"en": "Fingertips can press indentations into wet plaster that harden into pressure points against the skin once dry, so the cast must be handled with the palms; warm air speeds the cast's exothermic setting reaction, and because the rigid cast traps that heat against the skin, only a cool setting is safe, while turning the limb exposes all sides to air so the whole cast dries evenly.", "zh": "指尖按壓濕石膏會形成凹痕，乾燥後變成壓迫皮膚的壓力點，因此須以手掌托持石膏；溫熱氣流會加速石膏的放熱定型反應，而堅硬的石膏會將此熱量困於皮膚表面，故只能使用冷風吹風機；翻動肢體可讓石膏各面都接觸空氣，使整個石膏均勻乾燥。"}
     },
     {
      "en": "Watch for circulation problems (pain, swelling, discoloration, tingling, coolness, weak pulse) and infection (fever, hot spots, odor).",
-     "zh": "注意循環障礙（疼痛、腫脹、變色、刺痛、冰冷、脈搏弱）與感染（發燒、熱點、異味）。"
+     "zh": "注意循環障礙（疼痛、腫脹、變色、刺痛、冰冷、脈搏弱）與感染（發燒、熱點、異味）。",
+     "why": {"en": "Because a rigid cast cannot expand, swelling trapped beneath it compresses the vessels and nerves inside, producing pain, pallor, coolness, and a weak pulse as arterial flow and nerve function are cut off; warmth and odor under a cast instead point to bacterial growth generating heat and byproducts.", "zh": "由於堅硬的石膏無法擴張，受困其下的腫脹會壓迫內部血管與神經，造成疼痛、蒼白、冰冷與脈搏減弱等動脈血流與神經功能受阻的表現；而石膏下的發熱與異味則提示細菌增生，產生熱量與代謝產物所致。"}
     }
    ]
   },
@@ -147,19 +166,23 @@
    "points": [
     {
      "en": "Fat embolism: restlessness, sudden dyspnea, chest pain, cough, hypoxemia, crackles, confusion; give oxygen, notify PHCP, prepare for ventilation.",
-     "zh": "脂肪栓塞：躁動、突發呼吸困難、胸痛、咳嗽、低血氧、囉音、意識混亂；給氧、通知醫師、準備呼吸器。"
+     "zh": "脂肪栓塞：躁動、突發呼吸困難、胸痛、咳嗽、低血氧、囉音、意識混亂；給氧、通知醫師、準備呼吸器。",
+     "why": {"en": "Fat globules released from marrow at the fracture site enter the venous circulation and lodge in pulmonary capillaries, where they break down into free fatty acids that injure the capillary endothelium, triggering an inflammatory response that causes hypoxemia, crackles, and the resulting restlessness or confusion from inadequate oxygen delivery to the brain.", "zh": "骨折處骨髓釋出的脂肪球進入靜脈循環後，堵塞於肺微血管，分解成游離脂肪酸後損傷微血管內皮，引發發炎反應，造成低血氧與囉音，腦部因氧氣供應不足而出現躁動或意識混亂。"}
     },
     {
      "en": "Acute compartment syndrome: pain unrelieved or worse, pain on passive movement, paresthesia, pallor; pulselessness is late; irreversible damage after 4-6 h; loosen dressings/bivalve cast, fasciotomy.",
-     "zh": "急性腔室症候群：疼痛無法緩解或加劇、被動活動疼痛、感覺異常、蒼白；無脈為晚期；4-6小時後可能不可逆；鬆開敷料/剖開石膏、筋膜切開術。"
+     "zh": "急性腔室症候群：疼痛無法緩解或加劇、被動活動疼痛、感覺異常、蒼白；無脈為晚期；4-6小時後可能不可逆；鬆開敷料/剖開石膏、筋膜切開術。",
+     "why": {"en": "Fascia is inelastic, so bleeding or swelling trapped within a compartment raises pressure until it exceeds capillary perfusion pressure, cutting off blood flow to nerves and muscle (causing the early paresthesia and pain on passive stretch) well before pressure rises high enough to occlude the larger arteries, which is why a palpable pulse can persist until very late.", "zh": "筋膜缺乏彈性，因此腔室內的出血或腫脹會使壓力持續上升，一旦超過微血管灌流壓即會阻斷神經與肌肉的血流，造成早期的感覺異常與被動牽拉疼痛；而要阻斷較大動脈則需更高的壓力，因此脈搏可能直到病程晚期才消失。"}
     },
     {
      "en": "Osteomyelitis: fever >101 F, local pain, leukocytosis, high ESR; long-term IV antibiotics, surgery if resistant.",
-     "zh": "骨髓炎：發燒>101°F、局部疼痛、白血球與ESR升高；長期靜脈抗生素、抗藥者需手術。"
+     "zh": "骨髓炎：發燒>101°F、局部疼痛、白血球與ESR升高；長期靜脈抗生素、抗藥者需手術。",
+     "why": {"en": "Infected bone can develop areas of dead, poorly vascularized tissue (sequestrum) that antibiotics and immune cells struggle to penetrate, so eradicating the infection requires prolonged high-dose IV therapy, and surgical removal of that dead tissue when antibiotics alone fail.", "zh": "受感染的骨骼可能形成血供不良的壞死組織（死骨），抗生素與免疫細胞難以滲入其中，因此需長期高劑量靜脈抗生素治療才能徹底清除感染；若單靠抗生素無效，則須手術清除該壞死組織。"}
     },
     {
      "en": "Avascular necrosis: blood supply interrupted causing bone death; report pain/numbness.",
-     "zh": "缺血性壞死：血供中斷導致骨壞死；疼痛/麻木需通報。"
+     "zh": "缺血性壞死：血供中斷導致骨壞死；疼痛/麻木需通報。",
+     "why": {"en": "Because bone itself has few pain receptors, avascular necrosis can progress silently for a time after the blood supply is cut off, with pain or numbness only appearing as the dying bone weakens and the joint surface begins to collapse, which is why early reporting matters before structural collapse and secondary arthritis set in.", "zh": "由於骨骼本身的痛覺受器較少，缺血性壞死在血供中斷後可能先無症狀地進展一段時間，待壞死骨質變脆弱、關節面開始塌陷時才出現疼痛或麻木，因此在結構塌陷與繼發性關節炎發生前及早通報十分重要。"}
     }
    ]
   },
@@ -175,7 +198,8 @@
    "points": [
     {
      "en": "Crutches fit: 2-3 finger widths below axilla, elbows flexed 20-30 degrees; never bear weight on axillae (brachial plexus injury); crutches placed 6-10 in diagonally forward; stand on affected side when assisting.",
-     "zh": "拐杖合適度：腋下留2-3指寬、肘彎20-30度；腋下勿承重（臂神經叢損傷）；拐杖置於斜前6-10吋；協助時站在患側。"
+     "zh": "拐杖合適度：腋下留2-3指寬、肘彎20-30度；腋下勿承重（臂神經叢損傷）；拐杖置於斜前6-10吋；協助時站在患側。",
+     "why": {"en": "The brachial plexus runs superficially through the axilla, so sustained compression from body weight resting there (rather than on the hands and palms) can compress and damage these nerves, producing crutch palsy with numbness or weakness in the arm.", "zh": "臂神經叢在腋下走行位置表淺，若身體重量持續壓於腋下（而非由手掌與手承重），會壓迫並損傷這些神經，造成「拐杖麻痺」，出現手臂麻木或無力。"}
     },
     {
      "en": "Gaits: 2-point (partial weight, bilateral prostheses), 3-point (no/partial weight on one leg), 4-point (weight bearing both), swing-to/swing-through (strong arms).",
@@ -183,11 +207,13 @@
     },
     {
      "en": "Stairs: up with the good leg first (up with the good); down with crutches and the affected leg first (down with the bad).",
-     "zh": "樓梯：上樓先出健腿；下樓先出拐杖與患腿。"
+     "zh": "樓梯：上樓先出健腿；下樓先出拐杖與患腿。",
+     "why": {"en": "Going up requires the stronger unaffected leg to generate the lifting force against gravity, so it leads; going down, the affected leg and crutches are lowered first so the body's weight is controlled and absorbed by the crutches and strong leg rather than suddenly loaded onto the weaker limb.", "zh": "上樓時須靠較強壯的健腿產生對抗重力的抬升力量，因此健腿先上；下樓時則先放下患腿與拐杖，讓拐杖與健腿控制並吸收身體重量，避免重量瞬間壓迫到較弱的患肢。"}
     },
     {
      "en": "Cane in hand on the unaffected side, handle at greater trochanter, 4-6 in from the foot; walker - all four points flat before weight bearing.",
-     "zh": "手杖拿在健側手、握把與大轉子同高、距足側4-6吋；助行器－四腳著地後再承重。"
+     "zh": "手杖拿在健側手、握把與大轉子同高、距足側4-6吋；助行器－四腳著地後再承重。",
+     "why": {"en": "Placing the cane on the unaffected side and advancing it with the affected leg widens the base of support and lets the cane share part of the load, reducing the joint reaction force on the affected hip or knee during that step.", "zh": "手杖置於健側並與患側下肢同時前移，可擴大支撐面並讓手杖分擔部分重量，減少該步伐中患側髖或膝關節承受的反作用力。"}
     }
    ]
   },
@@ -203,19 +229,23 @@
    "points": [
     {
      "en": "Intracapsular hip fracture: poor blood supply, treated with replacement or ORIF; extracapsular: traction then ORIF/nail.",
-     "zh": "囊內髖骨折：血供差，以置換或ORIF處理；囊外：牽引後ORIF/髓內釘。"
+     "zh": "囊內髖骨折：血供差，以置換或ORIF處理；囊外：牽引後ORIF/髓內釘。",
+     "why": {"en": "Intracapsular fractures disrupt the retinacular vessels that supply the femoral head, so the fragment often cannot heal reliably and is prone to avascular necrosis, favoring replacement over fixation, whereas extracapsular fractures largely spare that blood supply, allowing traction followed by ORIF/nailing to succeed.", "zh": "囊內骨折會破壞供應股骨頭的支持帶血管，骨折端常無法穩定癒合且易發生缺血性壞死，因此傾向以置換手術而非固定處理；而囊外骨折大多未破壞該血供，因此牽引後再行ORIF或髓內釘固定即可成功癒合。"}
     },
     {
      "en": "Post-hip surgery: avoid hip flexion >90 degrees, adduction/crossing legs, internal rotation; avoid low chairs; keep leg aligned; monitor delirium, DVT, infection and neurovascular status.",
-     "zh": "髖部術後：避免髖屈曲>90度、內收/翹腳、內旋；避免低椅；維持肢體排列；監測譫妄、深部靜脈栓塞、感染與神經血管。"
+     "zh": "髖部術後：避免髖屈曲>90度、內收/翹腳、內旋；避免低椅；維持肢體排列；監測譫妄、深部靜脈栓塞、感染與神經血管。",
+     "why": {"en": "Hip flexion beyond 90 degrees, adduction/crossing the legs, and internal rotation can all push the prosthetic femoral head out of the acetabular component before the surrounding soft tissue has healed enough to hold it in place, so these movements risk dislocating the new joint.", "zh": "髖屈曲超過90度、內收/翹腳與內旋，都可能在周圍軟組織尚未癒合足以固定前，將人工股骨頭推出髖臼假體，因此這些動作有使新關節脫位的風險。"}
     },
     {
      "en": "Total knee replacement: CPM as prescribed, analgesia before CPM, weight bearing with device as tolerated, avoid dangling leg; tranexamic acid reduces blood loss.",
-     "zh": "全膝關節置換：依醫囑使用CPM、CPM前給止痛、使用輔具依耐受承重、避免下垂；tranexamic acid減少失血。"
+     "zh": "全膝關節置換：依醫囑使用CPM、CPM前給止痛、使用輔具依耐受承重、避免下垂；tranexamic acid減少失血。",
+     "why": {"en": "Moving a fresh surgical joint through range of motion is painful and can trigger reflex muscle guarding that limits how far it bends, so analgesia before CPM improves tolerance and the range achieved; tranexamic acid is an antifibrinolytic that blocks the breakdown of forming clots at the surgical site, directly reducing blood loss.", "zh": "術後活動新關節時會引起疼痛，並可能誘發肌肉反射性防衛而限制可彎曲的角度，因此CPM前給予止痛藥可提高耐受度並增加活動範圍；tranexamic acid為抗纖維蛋白溶解劑，可阻止手術部位已形成的血塊被分解，直接減少失血。"}
     },
     {
      "en": "Dislocation: asymmetry, pain, swelling; risks neurovascular compromise and avascular necrosis; reduce promptly then immobilize.",
-     "zh": "脫位：不對稱、疼痛、腫脹；風險為神經血管受損與缺血性壞死；及早復位後固定。"
+     "zh": "脫位：不對稱、疼痛、腫脹；風險為神經血管受損與缺血性壞死；及早復位後固定。",
+     "why": {"en": "The longer a dislocated joint stays out of place, the longer the surrounding vessels and nerves remain stretched or kinked and the longer the bone end's blood supply stays disrupted, so prompt reduction limits both neurovascular injury and the risk of avascular necrosis.", "zh": "脫位關節未復位的時間越久，周圍血管與神經受牽拉或扭曲的時間也越長，骨端的血液供應中斷時間也越久，因此及早復位可降低神經血管損傷與缺血性壞死的風險。"}
     }
    ]
   },
@@ -231,15 +261,18 @@
    "points": [
     {
      "en": "Cervical herniation (C5-C6, C6-C7): pain to shoulder/arm, paresthesia; collar, heat/ice, bed rest, avoid neck flexion/rotation.",
-     "zh": "頸椎突出（C5-C6、C6-C7）：疼痛放射至肩臂、感覺異常；頸圈、冷熱敷、臥床、避免頸屈曲/旋轉。"
+     "zh": "頸椎突出（C5-C6、C6-C7）：疼痛放射至肩臂、感覺異常；頸圈、冷熱敷、臥床、避免頸屈曲/旋轉。",
+     "why": {"en": "A herniated disc compresses the adjacent nerve root, producing pain and paresthesia along that root's specific distribution (shoulder, arm, hand), and neck flexion or rotation narrows the intervertebral foramen further, worsening nerve compression, which is why these movements are avoided.", "zh": "椎間盤突出壓迫鄰近神經根，產生沿該神經根特定分布範圍（肩、臂、手）的疼痛與感覺異常；頸部屈曲或旋轉會使椎間孔進一步變窄，加重神經壓迫，因此須避免這些動作。"}
     },
     {
      "en": "Lumbar herniation (L4-L5, L5-S1): back pain radiating down leg (sciatica), worse with bending, lifting, coughing; sleep on side with pillow between flexed knees; neurological deterioration or bowel/bladder dysfunction needs urgent care.",
-     "zh": "腰椎突出（L4-L5、L5-S1）：下背痛放射至腿（坐骨神經痛）、彎腰、提重物、咳嗽加劇；側臥並屈膝間夾枕；神經惡化或大小便功能異常需緊急處理。"
+     "zh": "腰椎突出（L4-L5、L5-S1）：下背痛放射至腿（坐骨神經痛）、彎腰、提重物、咳嗽加劇；側臥並屈膝間夾枕；神經惡化或大小便功能異常需緊急處理。",
+     "why": {"en": "Bending, lifting, and coughing all raise intra-abdominal and intradiscal pressure, pushing the herniated nucleus further against the nerve root and worsening sciatica, while new bowel or bladder dysfunction signals compression of the cauda equina, a surgical emergency rather than something to manage conservatively.", "zh": "彎腰、提重物與咳嗽都會升高腹內壓與椎間盤內壓，使突出的髓核更加壓迫神經根，加劇坐骨神經痛；若新發生大小便功能障礙則提示馬尾神經受壓，屬外科急症，而非僅採保守治療即可。"}
     },
     {
      "en": "After cervical surgery: watch breathing, hoarseness (laryngeal nerve), hematoma; after lumbar surgery: sensation/movement of legs, urinary retention, ileus, CSF leak (clear drainage, glucose-positive), logroll.",
-     "zh": "頸椎術後：觀察呼吸、聲音沙啞（喉返神經）、血腫；腰椎術後：下肢感覺活動、尿滯留、腸阻塞、腦脊髓液漏（清澈、葡萄糖陽性）、軸線翻身。"
+     "zh": "頸椎術後：觀察呼吸、聲音沙啞（喉返神經）、血腫；腰椎術後：下肢感覺活動、尿滯留、腸阻塞、腦脊髓液漏（清澈、葡萄糖陽性）、軸線翻身。",
+     "why": {"en": "The recurrent laryngeal nerve runs close to the anterior cervical spine and can be stretched or irritated during surgical retraction, producing hoarseness; a lumbar dural tear lets CSF (which, unlike wound serum, contains glucose) leak out, so clear drainage that tests positive for glucose signals a CSF leak, and logrolling avoids twisting the fresh spine that could disrupt the surgical site or hardware.", "zh": "喉返神經緊鄰頸椎前方走行，手術牽拉時可能受到牽扯或刺激，導致聲音沙啞；腰椎手術若硬脊膜破裂則腦脊髓液（與傷口漿液不同，含有葡萄糖）會滲出，因此清澈且葡萄糖檢測陽性的引流液提示腦脊髓液漏；軸線翻身則可避免扭轉剛手術的脊椎，以免破壞手術部位或內固定器材。"}
     }
    ]
   },
@@ -255,19 +288,23 @@
    "points": [
     {
      "en": "Complications: hemorrhage, infection, phantom pain, flexion contractures; diabetics prone to wound separation and infection.",
-     "zh": "併發症：出血、感染、幻肢痛、屈曲攣縮；糖尿病人易傷口裂開與感染。"
+     "zh": "併發症：出血、感染、幻肢痛、屈曲攣縮；糖尿病人易傷口裂開與感染。",
+     "why": {"en": "Diabetes causes microvascular disease and peripheral neuropathy that both impair wound healing and blunt the inflammatory response needed to fight infection, so diabetic clients are more prone to wound dehiscence and infection at the amputation site.", "zh": "糖尿病造成微血管病變與周邊神經病變，兩者皆會損害傷口癒合並削弱對抗感染所需的發炎反應，因此糖尿病病人在截肢部位更容易發生傷口裂開與感染。"}
     },
     {
      "en": "Never place a pillow under the residual limb (risk of hip flexion contracture); for the first 24 h elevate the foot of the bed, not a pillow, to reduce edema, then keep the bed flat; prone positioning as prescribed after 24-48 h; wrap with elastic bandage or shrinker, and rewrap immediately if it slips.",
-     "zh": "殘肢下勿墊枕頭（避免髖屈曲攣縮）；最初24小時應抬高床尾而非用枕頭以減少腫脹，之後維持床平；24-48小時後依醫囑採俯臥；以彈性繃帶或殘肢套包紮，鬆脫時立即重新包紮。"
+     "zh": "殘肢下勿墊枕頭（避免髖屈曲攣縮）；最初24小時應抬高床尾而非用枕頭以減少腫脹，之後維持床平；24-48小時後依醫囑採俯臥；以彈性繃帶或殘肢套包紮，鬆脫時立即重新包紮。",
+     "why": {"en": "A pillow under the residual limb keeps the hip flexed, and connective tissue and muscle held in a shortened position over time can contract permanently, impairing future prosthetic fit and gait; elevating the foot of the bed reduces edema through gravity without flexing the hip, prone positioning actively stretches the hip flexors to prevent that contracture, and compression wrapping controls swelling and shapes the limb for the prosthesis, with edema re-accumulating quickly once compression is lost, hence the need to rewrap immediately.", "zh": "殘肢下墊枕頭會使髖部維持屈曲，結締組織與肌肉長時間處於縮短位置可能永久攣縮，影響日後義肢裝配與步態；抬高床尾可藉重力減少腫脹而不致使髖部屈曲，俯臥則主動伸展髖屈肌以預防攣縮；彈性包紮可控制腫脹並塑形殘肢以利裝配義肢，一旦失去加壓腫脹會迅速再形成，因此繃帶鬆脫須立即重新包紮。"}
     },
     {
      "en": "Above-knee: prevent external rotation with trochanter roll; below-knee: do not let limb hang, avoid long sitting.",
-     "zh": "膝上截肢：以轉子捲防外旋；膝下截肢：殘肢勿下垂、避免久坐。"
+     "zh": "膝上截肢：以轉子捲防外旋；膝下截肢：殘肢勿下垂、避免久坐。",
+     "why": {"en": "With the thigh's bony lever shortened after an above-knee amputation, the unopposed pull of the external rotator muscles can rotate the limb outward unless a trochanter roll provides counter-pressure; letting a below-knee residual limb hang promotes venous pooling and edema, and prolonged sitting with the knee flexed predisposes to a knee flexion contracture.", "zh": "膝上截肢後大腿骨槓桿縮短，若無轉子捲提供對抗壓力，外旋肌群未受拮抗的拉力會使殘肢向外旋轉；讓膝下殘肢懸垂則易造成靜脈淤積與腫脹，久坐使膝關節維持屈曲也容易導致膝屈曲攣縮。"}
     },
     {
      "en": "Traumatic amputation: call 911, direct pressure, elevate, wrap part in a sealed bag placed in ice water (not directly on ice).",
-     "zh": "外傷性截肢：呼叫119、直接加壓、抬高、離斷部位裝密封袋置於冰水中（不直接接觸冰）。"
+     "zh": "外傷性截肢：呼叫119、直接加壓、抬高、離斷部位裝密封袋置於冰水中（不直接接觸冰）。",
+     "why": {"en": "Cooling the amputated part slows its cellular metabolism and preserves tissue viability for possible reattachment, but placing it directly on ice risks frostbite and further tissue damage, so it is sealed in a bag and cooled indirectly in ice water instead.", "zh": "冷卻離斷部位可減緩其細胞代謝、保存組織活性以利日後再接，但直接接觸冰塊有凍傷與進一步組織損傷的風險，因此應將其密封於袋中，再以冰水間接冷卻。"}
     }
    ]
   },
@@ -284,19 +321,23 @@
    "points": [
     {
      "en": "RA: systemic autoimmune inflammation, morning stiffness >30 min, symmetric joint deformity, elevated ESR, positive rheumatoid factor; NSAIDs, DMARDs, glucocorticoids; balance rest and activity, heat/cold, joint protection.",
-     "zh": "類風濕性關節炎：全身性自體免疫發炎、晨僵>30分鐘、對稱性關節變形、ESR升高、類風濕因子陽性；NSAID、DMARD、類固醇；休息與活動平衡、冷熱敷、保護關節。"
+     "zh": "類風濕性關節炎：全身性自體免疫發炎、晨僵>30分鐘、對稱性關節變形、ESR升高、類風濕因子陽性；NSAID、DMARD、類固醇；休息與活動平衡、冷熱敷、保護關節。",
+     "why": {"en": "RA's synovial inflammation is driven by an autoimmune process (immune complexes and pannus formation) rather than mechanical wear, and overnight immobility lets inflammatory fluid and cytokines accumulate in the joint, producing stiffness that gradually eases as movement disperses them, unlike the mechanical pain of osteoarthritis.", "zh": "類風濕性關節炎的滑膜發炎是由自體免疫過程（免疫複合體與血管翳形成）所驅動，而非機械性磨損；夜間不動使發炎液體與細胞因子於關節內堆積，造成晨僵，活動後液體被分散而逐漸緩解，這與退化性關節炎的機械性疼痛不同。"}
     },
     {
      "en": "OA: cartilage loss in weight-bearing joints; pain worse after activity, relieved by rest; Heberden and Bouchard nodes; acetaminophen first, weight control; joint replacement when other measures fail.",
-     "zh": "退化性關節炎：負重關節軟骨流失；活動後痛加劇、休息緩解；Heberden與Bouchard結節；首選acetaminophen、控制體重；其他方法無效時行關節置換。"
+     "zh": "退化性關節炎：負重關節軟骨流失；活動後痛加劇、休息緩解；Heberden與Bouchard結節；首選acetaminophen、控制體重；其他方法無效時行關節置換。",
+     "why": {"en": "Osteoarthritis is mechanical wear-and-tear cartilage degeneration rather than systemic inflammation, so pain tracks with how much the joint has been loaded that day and eases with rest, the opposite pattern from RA's inflammatory stiffness; Heberden's and Bouchard's nodes are bony osteophyte overgrowth at the finger joints formed as damaged cartilage triggers reactive new bone.", "zh": "退化性關節炎是機械性磨損造成的軟骨退化，而非全身性發炎，因此疼痛程度與當天關節承重活動量相關，休息後緩解，此型態與類風濕性關節炎的發炎性晨僵正好相反；Heberden與Bouchard結節則是手指關節因受損軟骨刺激反應性新骨增生，形成的骨性贅生物。"}
     },
     {
      "en": "Osteoporosis: demineralization, silent until fracture; kyphosis, height loss; calcium, vitamin D, protein; weight-bearing exercise; avoid alcohol/smoking/coffee; fall prevention.",
-     "zh": "骨質疏鬆：骨質流失、骨折前無症狀；駝背、身高變矮；補充鈣、維生素D、蛋白質；負重運動；避免酒精/吸菸/咖啡；預防跌倒。"
+     "zh": "骨質疏鬆：骨質流失、骨折前無症狀；駝背、身高變矮；補充鈣、維生素D、蛋白質；負重運動；避免酒精/吸菸/咖啡；預防跌倒。",
+     "why": {"en": "Bone remodeling normally balances resorption and formation, but estrogen decline after menopause removes a brake on osteoclast activity so resorption outpaces formation, silently weakening trabecular bone (especially in the spine) until a minor stress causes a compression fracture; weight-bearing exercise stimulates osteoblasts through mechanical loading (Wolff's law), while caffeine, alcohol, and smoking impair calcium absorption or increase its urinary loss.", "zh": "骨骼重塑正常時吸收與形成相互平衡，但停經後雌激素下降解除了對破骨細胞的抑制，使骨質吸收速度超過形成，骨小樑（尤以脊椎為甚）在無症狀中逐漸變脆弱，直到輕微外力即造成壓迫性骨折；負重運動透過機械性刺激（Wolff氏定律）促進造骨細胞活性，而咖啡因、酒精與吸菸則會妨礙鈣質吸收或增加鈣質經尿液流失。"}
     },
     {
      "en": "Gout: uric acid crystals, acute great-toe pain, tophi, renal stones; low-purine diet (avoid organ meats, wine, aged cheese), fluids 2000 mL/day, avoid alcohol and starvation diets, uric acid normal 2.7-8.5 mg/dL.",
-     "zh": "痛風：尿酸結晶、大拇趾急性劇痛、痛風石、腎結石；低普林飲食（避免內臟、酒、陳年起司）、水分2000 mL/日、避免酒精與飢餓飲食，尿酸正常2.7-8.5 mg/dL。"
+     "zh": "痛風：尿酸結晶、大拇趾急性劇痛、痛風石、腎結石；低普林飲食（避免內臟、酒、陳年起司）、水分2000 mL/日、避免酒精與飢餓飲食，尿酸正常2.7-8.5 mg/dL。",
+     "why": {"en": "Excess uric acid precipitates as needle-shaped monosodium urate crystals preferentially in cooler, more peripheral joints like the great toe, and neutrophils phagocytosing these crystals trigger an intense acute inflammatory response; alcohol both increases uric acid production and competes with it for renal excretion, and starvation increases tissue breakdown (purine release) and ketone bodies that likewise compete with urate for excretion, which is why both can precipitate an attack.", "zh": "過多的尿酸會以針狀單鈉尿酸鹽結晶形式優先沉積在較涼、較周邊的關節（如大拇趾），嗜中性白血球吞噬這些結晶後引發劇烈的急性發炎反應；酒精一方面增加尿酸生成，一方面與尿酸競爭腎臟排出，而飢餓則會增加組織分解（釋出普林）並產生與尿酸競爭排出的酮體，因此兩者都可能誘發痛風發作。"}
     }
    ]
   }

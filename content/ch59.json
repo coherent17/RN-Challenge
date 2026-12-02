@@ -21,7 +21,11 @@
    "points": [
     {
      "en": "Each cerebral hemisphere senses and controls the opposite side of the body.",
-     "zh": "每側大腦半球感覺並控制身體對側。"
+     "zh": "每側大腦半球感覺並控制身體對側。",
+     "why": {
+      "en": "This happens because the major sensory and motor pathways cross to the opposite side as they pass through the medulla, so a lesion on one side of the brain produces deficits on the opposite side of the body.",
+      "zh": "這是因為主要的感覺與運動路徑在通過延腦時會交叉到對側，因此一側大腦病灶會造成身體對側的功能缺損。"
+     }
     },
     {
      "en": "Lobes: frontal (Broca's speech, judgment, memory), parietal (touch, pain, spatial perception), temporal (hearing, Wernicke's comprehension), occipital (vision); limbic system governs emotion and memory.",
@@ -29,11 +33,19 @@
     },
     {
      "en": "Hypothalamus regulates temperature, appetite, sleep, fluid balance; pons holds respiratory centers; medulla controls heart rate, breathing, vomiting, swallowing; cerebellum coordinates movement, posture and balance.",
-     "zh": "下視丘調節體溫、食慾、睡眠、體液；橋腦有呼吸中樞；延腦控制心跳、呼吸、嘔吐、吞嚥；小腦協調動作、姿勢與平衡。"
+     "zh": "下視丘調節體溫、食慾、睡眠、體液；橋腦有呼吸中樞；延腦控制心跳、呼吸、嘔吐、吞嚥；小腦協調動作、姿勢與平衡。",
+     "why": {
+      "en": "The brainstem houses the centers that keep a person alive moment to moment, so damage here is far more dangerous than damage to the cerebral cortex, which is why brainstem signs drive emergency priorities in neuro assessment.",
+      "zh": "腦幹掌管維持生命所需的即時功能，因此腦幹受損遠比大腦皮質受損更危險，這也是神經評估中腦幹徵象決定急救優先順序的原因。"
+     }
     },
     {
      "en": "CSF: pressure 6-25 cm H2O, volume 125-150 mL, about 500 mL produced daily; circle of Willis supplies the brain via carotid and vertebral arteries.",
-     "zh": "腦脊髓液：壓力6-25 cm H2O、總量125-150 mL、每日約產生500 mL；威利氏環由頸動脈與椎動脈供血。"
+     "zh": "腦脊髓液：壓力6-25 cm H2O、總量125-150 mL、每日約產生500 mL；威利氏環由頸動脈與椎動脈供血。",
+     "why": {
+      "en": "Because the skull is a rigid, fixed-volume box holding brain tissue, blood and CSF together, any rise in one component's volume must be offset by a drop in another or pressure rises sharply — the principle behind increased ICP later in this chapter.",
+      "zh": "由於顱腔是容積固定的硬殼，內含腦組織、血液與腦脊髓液，三者之一體積增加就必須由其他成分代償減少，否則壓力會急劇上升——這正是本章後述顱內壓上升的基本原理。"
+     }
     },
     {
      "en": "Sympathetic (adrenergic, norepinephrine) raises HR/BP and dilates pupils; parasympathetic (cholinergic, acetylcholine) slows HR and increases secretions.",
@@ -41,7 +53,11 @@
     },
     {
      "en": "Neurons do not regenerate after the neonatal period; peripheral axon repair is slow and needs an intact neurolemma.",
-     "zh": "神經元出生後不再再生；周邊軸突修復緩慢且需神經鞘完整。"
+     "zh": "神經元出生後不再再生；周邊軸突修復緩慢且需神經鞘完整。",
+     "why": {
+      "en": "Peripheral axons can regrow because Schwann cells form an intact neurolemma sheath that guides regeneration, but CNS neurons lack this scaffold and instead form glial scar tissue that blocks regrowth — which is why conditions like Bell's palsy or Guillain-Barre can recover while stroke or spinal cord damage is usually permanent.",
+      "zh": "周邊軸突能再生是因為許旺氏細胞形成完整的神經鞘作為再生的引導軌道，但中樞神經元缺乏這種支架，受損後反而形成膠質疤痕組織阻止再生——這也說明為何貝爾氏麻痺或格林-巴利症候群可以恢復，而中風或脊髓損傷造成的損害通常是永久性的。"
+     }
     }
    ]
   },
@@ -58,11 +74,19 @@
    "points": [
     {
      "en": "CT: check iodine/shellfish allergy and renal function; consider holding metformin with iodinated contrast; encourage fluids afterward.",
-     "zh": "電腦斷層：評估碘/貝類過敏與腎功能；使用含碘顯影劑時考慮暫停metformin；檢查後鼓勵補充水分。"
+     "zh": "電腦斷層：評估碘/貝類過敏與腎功能；使用含碘顯影劑時考慮暫停metformin；檢查後鼓勵補充水分。",
+     "why": {
+      "en": "Iodinated contrast is cleared by the kidneys, and metformin is also renally excreted; if contrast transiently impairs renal function, metformin can accumulate and precipitate lactic acidosis, which is why the two are not combined without caution.",
+      "zh": "含碘顯影劑經腎臟排除，metformin也是經腎臟排出；若顯影劑暫時影響腎功能，metformin便可能蓄積並誘發乳酸中毒，因此兩者併用需格外小心。"
+     }
     },
     {
      "en": "MRI: remove all metal; no pacemaker, implanted defibrillator or certain implants; saline lock instead of IV pump; watch for pulse oximeter burns.",
-     "zh": "核磁共振：移除所有金屬；有心律調節器、植入式去顫器等者不可做；用生理食鹽水留置針取代點滴幫浦；注意血氧夾灼傷。"
+     "zh": "核磁共振：移除所有金屬；有心律調節器、植入式去顫器等者不可做；用生理食鹽水留置針取代點滴幫浦；注意血氧夾灼傷。",
+     "why": {
+      "en": "The MRI's strong magnetic field can dislodge or heat ferromagnetic metal and can induce an electrical current in any looped conductive wire, such as a pulse oximeter cable, which is why metal is removed and cables are kept uncoiled to prevent burns.",
+      "zh": "核磁共振的強磁場會使含鐵磁性金屬移位或發熱，也會在任何形成環圈的導電線路（如血氧夾的導線）中誘發電流，因此需移除金屬並避免導線盤繞，以防灼傷。"
+     }
     },
     {
      "en": "Lumbar puncture (L3-L4): contraindicated with increased ICP (herniation risk); lateral knee-chest position; afterward lie flat as prescribed, increase fluids, monitor for headache and CSF leak.",
@@ -70,15 +94,27 @@
     },
     {
      "en": "Cerebral angiography: assess allergies and renal function, NPO 4-6 h, mark pulses; afterward bed rest ~12 h, check neurovascular status of the limb, and watch for neck swelling or trouble swallowing.",
-     "zh": "腦血管攝影：評估過敏與腎功能、禁食4-6小時、標記脈搏；術後臥床約12小時、監測肢體神經血管狀態，注意頸部腫脹或吞嚥困難。"
+     "zh": "腦血管攝影：評估過敏與腎功能、禁食4-6小時、標記脈搏；術後臥床約12小時、監測肢體神經血管狀態，注意頸部腫脹或吞嚥困難。",
+     "why": {
+      "en": "The catheter is threaded through the carotid artery, so a hematoma forming near the puncture or injection site can press on the trachea or esophagus, which is why new neck swelling or trouble swallowing after the procedure needs prompt reporting.",
+      "zh": "導管是經由頸動脈置入的，因此穿刺或注射部位附近若形成血腫，可能壓迫氣管或食道，這也是術後若出現頸部腫脹或吞嚥困難需立即通報的原因。"
+     }
     },
     {
      "en": "EEG: wash hair, withhold caffeine (and possibly antiseizure drugs) 24-48 h as prescribed; wash hair afterward.",
-     "zh": "腦電圖：先洗髮，依醫囑24-48小時前避免咖啡因（可能含抗癲癇藥）；檢查後洗髮。"
+     "zh": "腦電圖：先洗髮，依醫囑24-48小時前避免咖啡因（可能含抗癲癇藥）；檢查後洗髮。",
+     "why": {
+      "en": "Caffeine and other stimulants alter cortical electrical excitability, and antiseizure drugs can suppress the very epileptiform activity the test is trying to capture, so both are withheld to keep the recorded brain activity representative of the client's true baseline.",
+      "zh": "咖啡因等興奮劑會改變大腦皮質的電活動興奮性，而抗癲癇藥則可能抑制檢查正要捕捉的癲癇樣放電，因此兩者都需停用，以確保記錄到的腦波能真實反映病人的基礎狀態。"
+     }
     },
     {
      "en": "Caloric testing tests CN VIII/brainstem; normal response is vertigo and nystagmus within 20-30 seconds; absent or disconjugate movement suggests brainstem damage.",
-     "zh": "冷熱水試驗評估第八對腦神經/腦幹；正常為20-30秒內出現眩暈與眼震；無反應或雙眼不協調提示腦幹損傷。"
+     "zh": "冷熱水試驗評估第八對腦神經/腦幹；正常為20-30秒內出現眩暈與眼震；無反應或雙眼不協調提示腦幹損傷。",
+     "why": {
+      "en": "Water warmer or cooler than body temperature creates a convection current in the endolymph of the semicircular canal, which stimulates the vestibular branch of CN VIII and the brainstem pathways that drive reflexive eye movement; if those brainstem connections are damaged, the normal nystagmus response fails to appear.",
+      "zh": "高於或低於體溫的水會在半規管的內淋巴液中產生對流，進而刺激第八對腦神經的前庭分支及驅動反射性眼球運動的腦幹路徑；若這些腦幹連結受損，正常的眼震反應便無法出現。"
+     }
     }
    ]
   },
@@ -95,31 +131,59 @@
    "points": [
     {
      "en": "Level of consciousness is the earliest and most sensitive indicator of neurological change.",
-     "zh": "意識程度是神經狀態最早也最敏感的指標。"
+     "zh": "意識程度是神經狀態最早也最敏感的指標。",
+     "why": {
+      "en": "Consciousness depends on the reticular activating system in the brainstem continuously driving widespread cortical arousal, so even a small drop in cerebral perfusion or a small rise in pressure disrupts this diffuse network before any single, localized sign appears.",
+      "zh": "意識有賴腦幹的網狀活化系統持續驅動大腦皮質廣泛性的覺醒，因此腦灌流稍有下降或壓力稍有上升，就會先干擾這個廣泛分布的網路，比任何單一局部徵象更早出現變化。"
+     }
     },
     {
      "en": "Pupils: unilateral dilation = CN III compression; midposition fixed = midbrain; pinpoint = pons or opioids; bilateral fixed dilated = ominous.",
-     "zh": "瞳孔：單側放大＝第三對腦神經受壓；中位固定＝中腦；針尖樣＝橋腦或鴉片類；雙側放大固定＝嚴重不良徵兆。"
+     "zh": "瞳孔：單側放大＝第三對腦神經受壓；中位固定＝中腦；針尖樣＝橋腦或鴉片類；雙側放大固定＝嚴重不良徵兆。",
+     "why": {
+      "en": "Cranial nerve III runs close to the edge of the tentorium, so a swelling temporal lobe is often the first structure to compress it as it herniates downward, making unilateral pupil dilation one of the earliest physical signs of herniation rather than just a coincidental finding.",
+      "zh": "第三對腦神經緊鄰小腦天幕邊緣，因此腫脹的顳葉在向下疝脫時常常最先壓迫到它，使單側瞳孔放大成為腦疝最早出現的身體徵象之一，而非單純的偶然發現。"
+     }
     },
     {
      "en": "Decorticate (flexor) posturing = cortex dysfunction; decerebrate (extensor) = brainstem lesion; flaccid = no response.",
-     "zh": "去皮質（屈曲）姿勢＝大腦皮質功能不良；去大腦（伸直）姿勢＝腦幹病灶；鬆弛＝無反應。"
+     "zh": "去皮質（屈曲）姿勢＝大腦皮質功能不良；去大腦（伸直）姿勢＝腦幹病灶；鬆弛＝無反應。",
+     "why": {
+      "en": "Decorticate posturing occurs when the cortex is damaged but the brainstem's red nucleus still drives arm flexion, whereas decerebrate posturing appears once the lesion extends down into the brainstem itself and even that control is lost — so a change from decorticate to decerebrate posturing signals the injury is progressing downward toward the brainstem.",
+      "zh": "去皮質姿勢是大腦皮質受損、但腦幹的紅核仍能驅動手臂屈曲時出現；去大腦姿勢則是病灶已延伸到腦幹本身、連這層控制都喪失時才出現——因此姿勢由去皮質轉為去大腦，代表損傷正逐漸向下惡化至腦幹。"
+     }
     },
     {
      "en": "Respiratory patterns: Cheyne-Stokes (hemispheres/metabolic), neurogenic hyperventilation (midbrain/pons), apneustic (pons), cluster, ataxic (medulla).",
-     "zh": "呼吸型態：陳施氏（大腦/代謝）、神經性過度換氣（中腦/橋腦）、長吸式（橋腦）、群集式、運動失調式（延腦）。"
+     "zh": "呼吸型態：陳施氏（大腦/代謝）、神經性過度換氣（中腦/橋腦）、長吸式（橋腦）、群集式、運動失調式（延腦）。",
+     "why": {
+      "en": "These patterns correspond to progressively lower levels of the brain, so watching a client's breathing pattern change from one type to the next over time can reveal that an injury or herniation is advancing in a rostral-to-caudal direction toward the life-sustaining medulla.",
+      "zh": "這些呼吸型態分別對應大腦由上而下愈來愈低的層級，因此觀察病人呼吸型態隨時間由一種轉變為另一種，可顯示損傷或腦疝正朝維持生命的延腦方向，由上往下逐漸惡化。"
+     }
     },
     {
      "en": "Babinski is abnormal after age 2; loss of corneal reflex = CN V; loss of gag = CN IX and X.",
-     "zh": "兩歲以後巴賓斯基反射陽性為異常；角膜反射消失＝第五對腦神經；嘔吐反射消失＝第九、十對。"
+     "zh": "兩歲以後巴賓斯基反射陽性為異常；角膜反射消失＝第五對腦神經；嘔吐反射消失＝第九、十對。",
+     "why": {
+      "en": "A positive Babinski sign after infancy indicates upper motor neuron (corticospinal tract) damage, because the mature corticospinal tract normally suppresses this primitive reflex; once that inhibition is lost, the toes fan and dorsiflex instead of curling.",
+      "zh": "兩歲以後巴賓斯基反射陽性表示上運動神經元（皮質脊髓徑）受損，因為成熟的皮質脊髓徑本應抑制這個原始反射；一旦這種抑制喪失，腳趾便會呈扇形展開並背屈，而不是向下蜷曲。"
+     }
     },
     {
      "en": "Meningeal irritation: nuchal rigidity, Kernig's and Brudzinski's signs, photophobia, severe headache, fever.",
-     "zh": "腦膜刺激：頸項僵硬、Kernig氏與Brudzinski氏徵象、畏光、劇烈頭痛、發燒。"
+     "zh": "腦膜刺激：頸項僵硬、Kernig氏與Brudzinski氏徵象、畏光、劇烈頭痛、發燒。",
+     "why": {
+      "en": "Inflamed meninges become stretch-sensitive, so flexing the neck, hip, or knee pulls on the irritated membrane and provokes pain and reflex muscle spasm — the mechanism behind nuchal rigidity and the Kernig and Brudzinski signs.",
+      "zh": "發炎的腦膜對牽拉特別敏感，因此屈曲頸部、髖部或膝部會牽動發炎的腦膜而引發疼痛與反射性肌肉痙攣——這正是頸項僵硬及Kernig氏、Brudzinski氏徵象的成因。"
+     }
     },
     {
      "en": "GCS ranges 3-15 (eye 1-4, verbal 1-5, motor 1-6); below 8 indicates coma.",
-     "zh": "GCS範圍3-15分（睜眼1-4、語言1-5、運動1-6）；低於8分表示昏迷。"
+     "zh": "GCS範圍3-15分（睜眼1-4、語言1-5、運動1-6）；低於8分表示昏迷。",
+     "why": {
+      "en": "A score below 8 generally means the client can no longer protect their own airway or reliably follow commands, which is why this threshold is used clinically to decide whether intubation is needed.",
+      "zh": "低於8分通常代表病人已無法自行保護呼吸道、也無法可靠地遵從指令，因此臨床上以此分數作為是否需要插管的判斷依據。"
+     }
     }
    ]
   },
@@ -136,27 +200,51 @@
    "points": [
     {
      "en": "Care of the unconscious client: airway and ventilation first, semi-Fowler's, turn every 2 h, NPO until swallow/gag returns, eye care, ROM, footboard, assume the client can hear.",
-     "zh": "昏迷照護：首重呼吸道與通氣、半坐臥、每2小時翻身、吞嚥/嘔吐反射恢復前禁食、眼部護理、關節活動、腳板防垂足、假設病人聽得見。"
+     "zh": "昏迷照護：首重呼吸道與通氣、半坐臥、每2小時翻身、吞嚥/嘔吐反射恢復前禁食、眼部護理、關節活動、腳板防垂足、假設病人聽得見。",
+     "why": {
+      "en": "Semi-Fowler's positioning promotes venous drainage from the head to help keep ICP down, while turning every 2 hours substitutes for the client's own lost ability to sense and relieve pressure, preventing skin breakdown they cannot otherwise feel or respond to.",
+      "zh": "半坐臥有助於頭部靜脈回流以降低顱內壓，而每2小時翻身則是替代病人自己已喪失的感覺與自主減壓能力，預防病人無法察覺也無法自行反應的皮膚壓傷。"
+     }
     },
     {
      "en": "Early sign of rising ICP: decreased LOC; later: headache, vomiting, pupil changes, rising systolic BP with widening pulse pressure, bradycardia, irregular respirations (Cushing's triad), fever, posturing, seizures.",
-     "zh": "ICP上升早期：意識下降；後期：頭痛、嘔吐、瞳孔變化、收縮壓升高與脈搏壓增寬、心搏過緩、呼吸不規則（庫欣三徵）、發燒、姿勢異常、癲癇。"
+     "zh": "ICP上升早期：意識下降；後期：頭痛、嘔吐、瞳孔變化、收縮壓升高與脈搏壓增寬、心搏過緩、呼吸不規則（庫欣三徵）、發燒、姿勢異常、癲癇。",
+     "why": {
+      "en": "Rising ICP compresses the brain's blood supply, triggering a sympathetic surge that raises systolic pressure to try to maintain cerebral perfusion (widening the pulse pressure); the resulting high pressure then activates the baroreceptor reflex, which slows the heart rate, while direct compression of the medulla's respiratory center produces irregular breathing — together forming Cushing's triad.",
+      "zh": "顱內壓上升壓迫腦部血流供應，觸發交感神經代償反應，使收縮壓上升以維持腦灌流（脈搏壓隨之增寬）；隨後升高的血壓會活化壓力反射，使心跳變慢，同時延腦呼吸中樞受到直接壓迫而導致呼吸不規則——三者合稱庫欣三徵。"
+     }
     },
     {
      "en": "Interventions: HOB 30-40 degrees, head midline, avoid hip/neck flexion, Trendelenburg and Valsalva; limit fluids (~1200 mL/day), quiet environment, prevent shivering and hypoxia; avoid morphine.",
-     "zh": "處置：床頭抬高30-40度、頭部正中、避免髖/頸屈曲、頭低腳高位與Valsalva；限水（約1200 mL/日）、安靜環境、預防寒顫與缺氧；避免嗎啡。"
+     "zh": "處置：床頭抬高30-40度、頭部正中、避免髖/頸屈曲、頭低腳高位與Valsalva；限水（約1200 mL/日）、安靜環境、預防寒顫與缺氧；避免嗎啡。",
+     "why": {
+      "en": "Head elevation, a midline neck, and avoiding flexion, Trendelenburg positioning, or straining all work the same way: they keep venous blood able to drain freely from the skull, whereas any of these that obstruct jugular outflow or raise intrathoracic pressure will raise ICP; morphine is avoided because it can depress respiration enough to let CO2 build up, which dilates cerebral vessels and raises ICP further.",
+      "zh": "床頭抬高、頭頸正中以及避免屈曲、頭低腳高位或用力解便，其原理相同：都是為了讓頭部靜脈血能順利回流，一旦阻礙頸靜脈回流或增加胸內壓，顱內壓便會上升；避免使用嗎啡則是因為它可能抑制呼吸，使二氧化碳蓄積，進而使腦血管擴張、顱內壓進一步升高。"
+     }
     },
     {
      "en": "Mechanical ventilation with PaCO2 30-35 mm Hg causes cerebral vasoconstriction and lowers ICP.",
-     "zh": "機械通氣維持PaCO2 30-35 mm Hg可使腦血管收縮、降低顱內壓。"
+     "zh": "機械通氣維持PaCO2 30-35 mm Hg可使腦血管收縮、降低顱內壓。",
+     "why": {
+      "en": "Carbon dioxide is one of the most powerful cerebral vasodilators because it diffuses into the CSF and lowers its pH, which relaxes the smooth muscle of cerebral arterioles; deliberately lowering PaCO2 reverses this effect and constricts those vessels instead.",
+      "zh": "二氧化碳是強效的腦血管擴張因子，因為它會擴散進入腦脊髓液並降低其酸鹼值，使腦動脈的平滑肌放鬆；刻意降低PaCO2可逆轉此效應，使這些血管收縮。"
+     }
     },
     {
      "en": "Medications: antiseizure, antipyretics/muscle relaxants, BP control (notify if SBP <100 or >150), corticosteroids (taper slowly), IV fluids by pump, osmotic diuretics (monitor renal function).",
-     "zh": "藥物：抗癲癇藥、退燒藥/肌肉鬆弛劑、血壓控制（收縮壓<100或>150通知醫師）、類固醇（需緩慢減量）、點滴使用幫浦、滲透性利尿劑（監測腎功能）。"
+     "zh": "藥物：抗癲癇藥、退燒藥/肌肉鬆弛劑、血壓控制（收縮壓<100或>150通知醫師）、類固醇（需緩慢減量）、點滴使用幫浦、滲透性利尿劑（監測腎功能）。",
+     "why": {
+      "en": "Corticosteroids must be tapered slowly because exogenous steroid use suppresses the body's own adrenal cortisol production, and stopping abruptly can precipitate adrenal crisis; osmotic diuretics lower ICP by raising plasma osmolality so that water is pulled out of brain tissue into the vasculature for renal excretion, which is why renal function must be monitored.",
+      "zh": "類固醇需緩慢減量，因為外來類固醇會抑制人體自身腎上腺皮質分泌皮質醇，若突然停藥可能誘發腎上腺危象；滲透性利尿劑則是透過提高血漿滲透壓，將水分由腦組織拉入血管中再經腎臟排出以降低顱內壓，因此需監測腎功能。"
+     }
     },
     {
      "en": "Hyperthermia (>105 F / 40.6 C) raises cerebral metabolism; cool with fluids, baths, fans or cooling blanket and prevent shivering. VP shunt diverts CSF to the peritoneum; watch for shunt failure and infection.",
-     "zh": "高熱（>105°F/40.6°C）增加腦代謝；以輸液、冷水浴、風扇或降溫毯降溫並防寒顫。腦室腹腔分流將腦脊髓液導入腹腔；注意分流失效與感染。"
+     "zh": "高熱（>105°F/40.6°C）增加腦代謝；以輸液、冷水浴、風扇或降溫毯降溫並防寒顫。腦室腹腔分流將腦脊髓液導入腹腔；注意分流失效與感染。",
+     "why": {
+      "en": "Fever raises the brain's metabolic rate and oxygen demand, which is especially dangerous when ICP is already limiting cerebral blood flow; shivering is avoided during cooling because it is itself a form of muscle activity that raises metabolic demand and can paradoxically push ICP higher even as body temperature falls.",
+      "zh": "發燒會提高腦部代謝率與氧氣需求，在顱內壓已經限制腦血流的情況下格外危險；降溫時要避免寒顫，因為寒顫本身是一種肌肉活動，會提高代謝需求，即使體溫下降，顱內壓仍可能反而上升。"
+     }
     }
    ]
   },
@@ -174,11 +262,19 @@
    "points": [
     {
      "en": "Epidural hematoma: arterial, rapid, lucid interval then coma; surgical emergency. Subdural: venous, slower. Concussion, contusion and skull fractures are other injury types.",
-     "zh": "硬腦膜外血腫：動脈出血、進展快、有清醒期後昏迷，為外科急症。硬腦膜下血腫：靜脈出血、較慢。另有腦震盪、腦挫傷與顱骨骨折。"
+     "zh": "硬腦膜外血腫：動脈出血、進展快、有清醒期後昏迷，為外科急症。硬腦膜下血腫：靜脈出血、較慢。另有腦震盪、腦挫傷與顱骨骨折。",
+     "why": {
+      "en": "Epidural bleeding comes from a torn meningeal artery under high arterial pressure, so the clot expands fast enough to overwhelm the brain's limited compensatory capacity within hours, producing the brief lucid interval followed by sudden deterioration; subdural bleeding comes from low-pressure veins, so it accumulates and compresses the brain much more slowly.",
+      "zh": "硬腦膜外出血來自撕裂的腦膜動脈，壓力較高，因此血塊擴大的速度快，數小時內就會超出腦部有限的代償能力，形成短暫的清醒期後突然惡化；硬腦膜下出血則來自壓力較低的靜脈，累積壓迫腦部的速度慢得多。"
+     }
     },
     {
      "en": "CSF leak from nose/ear: halo (ring) sign and glucose-positive; do not suction the nose, clean the ear or let the client blow the nose; apply loose dry sterile dressing and notify the PHCP.",
-     "zh": "鼻/耳漏出腦脊髓液：出現暈環徵並葡萄糖陽性；勿經鼻抽吸、清潔耳道或擤鼻；以鬆的乾燥無菌敷料覆蓋並通知醫師。"
+     "zh": "鼻/耳漏出腦脊髓液：出現暈環徵並葡萄糖陽性；勿經鼻抽吸、清潔耳道或擤鼻；以鬆的乾燥無菌敷料覆蓋並通知醫師。",
+     "why": {
+      "en": "CSF contains glucose and separates into a lighter outer ring on gauze because it is less viscous and diffuses faster than the blood it is mixed with, unlike mucus, which has neither feature; suctioning, cleaning, or nose-blowing is avoided because any of these can push bacteria through the dural tear directly into the subarachnoid space and cause meningitis.",
+      "zh": "腦脊髓液含有葡萄糖，且因黏稠度較低、擴散速度比混在其中的血液快，會在紗布上形成較淺的外環（暈環徵），而黏液則沒有這兩種特性；避免抽吸、清潔耳道或擤鼻，是因為這些動作可能將細菌經硬腦膜裂口直接推入蜘蛛膜下腔，引發腦膜炎。"
+     }
     },
     {
      "en": "Head injury care: patent airway, HOB elevated, avoid neck flexion and coughing, seizure precautions, monitor neuro status and for infection; give opioids cautiously.",
@@ -186,15 +282,27 @@
     },
     {
      "en": "Craniotomy complications: increased ICP, hemorrhage, CSF obstruction, DI, SIADH, infection. Monitor neuro status every 30-60 min, drain output (report >30-50 mL per shift), fluid restriction ~1500 mL/day.",
-     "zh": "開顱術併發症：ICP上升、出血、腦脊髓液阻塞、尿崩症、抗利尿激素分泌不當症候群、感染。每30-60分鐘監測神經狀態、引流量（每班>30-50 mL需通報）、限水約1500 mL/日。"
+     "zh": "開顱術併發症：ICP上升、出血、腦脊髓液阻塞、尿崩症、抗利尿激素分泌不當症候群、感染。每30-60分鐘監測神經狀態、引流量（每班>30-50 mL需通報）、限水約1500 mL/日。",
+     "why": {
+      "en": "DI and SIADH can both follow the same craniotomy because surgery near the hypothalamus or pituitary stalk disrupts ADH regulation in either direction — too little ADH causes DI's dilute polyuria and dehydration risk, while too much causes SIADH's water retention and hyponatremia — so the nurse must watch for opposite fluid and sodium problems after the same procedure.",
+      "zh": "DI與SIADH可能在同一次開顱手術後發生，因為手術靠近下視丘或垂體柄會打亂抗利尿激素的調控，使其過少或過多：過少會造成尿崩症的大量稀尿與脫水風險，過多則造成SIADH的水分滯留與低血鈉——因此同一次手術後，護理師需同時留意這兩種方向相反的水分與電解質問題。"
+     }
     },
     {
      "en": "Positioning after surgery follows prescription: bone flap removal - turn to the nonoperative side; posterior fossa - side-lying; infratentorial - flat or HOB 30-45 per order; supratentorial - HOB 30 degrees.",
-     "zh": "術後擺位依醫囑：骨瓣移除－翻向非手術側；後顱窩－側臥；幕下手術－平躺或依醫囑抬高30-45度；幕上手術－床頭抬高30度。"
+     "zh": "術後擺位依醫囑：骨瓣移除－翻向非手術側；後顱窩－側臥；幕下手術－平躺或依醫囑抬高30-45度；幕上手術－床頭抬高30度。",
+     "why": {
+      "en": "Turning away from the side missing its bone flap lets the brain shift and expand into that open space without direct pressure on the exposed tissue, while supratentorial head elevation promotes venous drainage from the cerebral hemispheres through the jugular veins; infratentorial surgery near the brainstem requires caution with elevation because incorrect positioning risks traction on brainstem structures.",
+      "zh": "翻向骨瓣移除的對側，是為了讓腦部能向這個開放空間移位、擴張，而不直接壓迫暴露的組織；幕上手術抬高床頭有助於促進大腦半球的血液經頸靜脈回流；幕下手術靠近腦幹，抬高床頭須謹慎，因為擺位不當有牽扯腦幹結構的風險。"
+     }
     },
     {
      "en": "Periorbital edema and ecchymosis may be expected after craniotomy; use ice packs as prescribed.",
-     "zh": "開顱術後可預期眼周水腫與瘀青；依醫囑冰敷。"
+     "zh": "開顱術後可預期眼周水腫與瘀青；依醫囑冰敷。",
+     "why": {
+      "en": "The tissue around the eyes is loose and highly vascular with little structural support, so blood and edema fluid from the surgical site tracks along fascial planes and pools there under gravity, which is why bruising appears around the eyes even when the incision itself is elsewhere on the scalp.",
+      "zh": "眼周組織鬆軟、血管豐富且結構支撐少，因此手術部位的血液與水腫液會沿著筋膜層在重力作用下匯聚於此，這也是為何即使切口位於頭皮其他部位，眼周仍會出現瘀青的原因。"
+     }
     }
    ]
   },
@@ -211,23 +319,43 @@
    "points": [
     {
      "en": "Aneurysm precautions: bed rest, semi-Fowler's or side-lying, dark quiet room, limited visitors, avoid Valsalva (stool softeners), no rectal temperatures, prevent hypertension, DVT prophylaxis, antiseizure drugs.",
-     "zh": "動脈瘤預防措施：臥床休息、半坐臥或側臥、昏暗安靜、限制訪客、避免Valsalva（給軟便劑）、勿測肛溫、預防高血壓、預防深部靜脈栓塞、抗癲癇藥。"
+     "zh": "動脈瘤預防措施：臥床休息、半坐臥或側臥、昏暗安靜、限制訪客、避免Valsalva（給軟便劑）、勿測肛溫、預防高血壓、預防深部靜脈栓塞、抗癲癇藥。",
+     "why": {
+      "en": "All of these measures share one goal: preventing any sudden spike in blood pressure or intrathoracic/intra-abdominal pressure, because a weakened aneurysm wall can rupture under even a brief pressure surge — which is why straining, rectal stimulation, bright light, and visitors (all of which can raise sympathetic tone or blood pressure) are all restricted together.",
+      "zh": "這些措施的共同目的，是避免血壓或胸腹腔內壓突然飆升，因為脆弱的動脈瘤壁即使只承受短暫的壓力高峰也可能破裂——這也是為何用力解便、刺激肛門、強光與訪客（這些都可能升高交感神經張力或血壓）都要一併限制的原因。"
+     }
     },
     {
      "en": "Seizure types: tonic-clonic (tonic 10-20 s then clonic ~30 s), absence (brief staring, children), myoclonic, atonic, simple partial (conscious), complex partial (temporal lobe, altered awareness).",
-     "zh": "癲癇類型：強直-陣攣（強直10-20秒後陣攣約30秒）、失神（短暫凝視、常見於兒童）、肌躁、失張力、單純局部（意識清楚）、複雜局部（顳葉、意識改變）。"
+     "zh": "癲癇類型：強直-陣攣（強直10-20秒後陣攣約30秒）、失神（短暫凝視、常見於兒童）、肌躁、失張力、單純局部（意識清楚）、複雜局部（顳葉、意識改變）。",
+     "why": {
+      "en": "Consciousness stays intact in a simple partial seizure because the abnormal electrical discharge stays confined to a small cortical area that doesn't include the structures that generate awareness, whereas a complex partial seizure typically arises in or spreads to the temporal lobe and its limbic connections, which disrupts awareness and memory.",
+      "zh": "單純局部發作時意識維持清楚，是因為異常放電局限於一小塊皮質區域，並未涉及產生意識的結構；而複雜局部發作通常起源於或擴散到顳葉及其邊緣系統連結，因而干擾了意識與記憶。"
+     }
     },
     {
      "en": "During a seizure: note time, protect the head, lower to the floor, side-lying, loosen clothing, suction/oxygen ready, stay with client; do NOT restrain or place anything in the mouth.",
-     "zh": "發作時：記錄時間、保護頭部、移至地板、側臥、鬆開衣物、備好抽吸/氧氣、陪伴；勿約束或放入口中物品。"
+     "zh": "發作時：記錄時間、保護頭部、移至地板、側臥、鬆開衣物、備好抽吸/氧氣、陪伴；勿約束或放入口中物品。",
+     "why": {
+      "en": "Side-lying lets saliva and secretions drain out of the mouth instead of being aspirated, while restraining the limbs or forcing an object between the teeth during the powerful involuntary muscle contractions of a tonic-clonic seizure can fracture teeth or bones, or cause the client to aspirate broken fragments.",
+      "zh": "側臥能讓唾液與分泌物自然流出口外而不被吸入，而在強直-陣攣發作時強力的不自主肌肉收縮下，約束四肢或強行把物品塞入齒間，可能造成牙齒或骨骼斷裂，甚至使病人吸入斷裂的碎片。"
+     }
     },
     {
      "en": "Status epilepticus: rapid succession of seizures without recovery of consciousness; an emergency with risk of brain damage.",
-     "zh": "癲癇重積狀態：連續發作而意識未恢復；屬急症，可致腦損傷。"
+     "zh": "癲癇重積狀態：連續發作而意識未恢復；屬急症，可致腦損傷。",
+     "why": {
+      "en": "Continuous seizure activity means neurons keep firing without rest, consuming oxygen and glucose faster than cerebral blood flow can resupply them, so the brain enters a state of hypoxic and excitotoxic stress that causes the permanent damage status epilepticus is feared for.",
+      "zh": "持續的癲癇放電代表神經元不斷放電而無法休息，消耗氧氣與葡萄糖的速度超過腦血流的供應能力，使腦部陷入缺氧與興奮性毒性的壓力狀態，這正是癲癇重積狀態會造成永久性腦損傷的原因。"
+     }
     },
     {
      "en": "Teaching: lifelong medication with level monitoring, avoid alcohol, stress, fatigue and strobe lights, wear a medical ID bracelet.",
-     "zh": "衛教：終生服藥並監測血中濃度、避免酒精、壓力、疲勞與閃光、配戴醫療警示手環。"
+     "zh": "衛教：終生服藥並監測血中濃度、避免酒精、壓力、疲勞與閃光、配戴醫療警示手環。",
+     "why": {
+      "en": "Alcohol, stress, fatigue, and flashing lights all lower the seizure threshold by altering cortical neuron excitability — for example, sleep deprivation destabilizes the brain's normal inhibitory rhythms — so avoiding these triggers reduces seizure risk alongside keeping drug levels in the therapeutic range.",
+      "zh": "酒精、壓力、疲勞與閃光都會改變大腦皮質神經元的興奮性，進而降低癲癇發作的閾值——例如睡眠不足會破壞大腦正常的抑制性節律——因此避免這些誘因，再配合維持藥物在治療濃度範圍內，能共同降低發作風險。"
+     }
     }
    ]
   },
@@ -244,31 +372,59 @@
    "points": [
     {
      "en": "Ischemic (thrombotic, embolic) vs hemorrhagic; type must be confirmed by CT because symptoms overlap and treatment differs. TIA is a warning sign.",
-     "zh": "缺血性（血栓、栓塞）與出血性；症狀相似但治療不同，需以CT確認類型。短暫性腦缺血發作為警訊。"
+     "zh": "缺血性（血栓、栓塞）與出血性；症狀相似但治療不同，需以CT確認類型。短暫性腦缺血發作為警訊。",
+     "why": {
+      "en": "Ischemic stroke is treated by restoring blood flow with thrombolytics or antiplatelet/anticoagulant therapy, but giving the same clot-busting or blood-thinning drugs to a client who is actually bleeding into the brain would worsen the hemorrhage — so a CT scan to tell the two apart must come before treatment, not after, despite their overlapping symptoms.",
+      "zh": "缺血性中風的治療是用溶栓劑或抗血小板/抗凝血藥物來恢復血流，但若將同樣的溶栓或抗凝血藥物用在實際上是腦出血的病人身上，反而會使出血惡化——因此儘管兩者症狀相似，仍必須先以CT確認類型才能治療，不能顛倒順序。"
+     }
     },
     {
      "en": "Check fingerstick glucose to rule out hypoglycemia; airway is always the priority; deficits appear on the side opposite the lesion.",
-     "zh": "測指尖血糖排除低血糖；呼吸道永遠優先；缺損出現在病灶對側。"
+     "zh": "測指尖血糖排除低血糖；呼吸道永遠優先；缺損出現在病灶對側。",
+     "why": {
+      "en": "Severe hypoglycemia can produce focal neurological deficits and altered consciousness that closely mimic a stroke, but unlike a stroke it is rapidly and completely reversible with glucose, which is why it must be ruled out immediately before assuming the cause is cerebrovascular.",
+      "zh": "嚴重低血糖可能產生與中風極為相似的局部神經缺損與意識改變，但與中風不同的是，補充葡萄糖後可迅速且完全逆轉，因此必須先立即排除低血糖，才能假設病因是腦血管問題。"
+     }
     },
     {
      "en": "Left-brain stroke: right hemiplegia, aphasia, slow cautious, aware of deficits. Right-brain stroke: left hemiplegia, neglect, impulsive, poor judgment, denies problems.",
-     "zh": "左腦中風：右側偏癱、失語、緩慢謹慎、知道自己缺損。右腦中風：左側偏癱、忽略症、衝動、判斷力差、否認問題。"
+     "zh": "左腦中風：右側偏癱、失語、緩慢謹慎、知道自己缺損。右腦中風：左側偏癱、忽略症、衝動、判斷力差、否認問題。",
+     "why": {
+      "en": "Because language is dominantly processed in the left hemisphere for most people while spatial awareness and self-monitoring are dominantly processed in the right, left-brain damage disrupts speech on top of paralyzing the right body, whereas right-brain damage disrupts the ability to notice and judge one's own deficit on top of paralyzing the left body — which is why right-brain stroke clients often seem unaware anything is wrong.",
+      "zh": "由於多數人的語言功能主要由左腦處理，而空間知覺與自我監控主要由右腦處理，左腦受損除了造成右側偏癱外還會干擾語言能力，右腦受損則除了造成左側偏癱外，還會干擾病人察覺與判斷自身缺損的能力——這也是為何右腦中風的病人常顯得毫不自覺有異狀的原因。"
+     }
     },
     {
      "en": "Expressive aphasia (Broca's) - understands but cannot speak; receptive (Wernicke's) - cannot understand. Use one-step directions, picture boards, allow time.",
-     "zh": "表達性失語（Broca）－聽得懂但說不出；接受性失語（Wernicke）－聽不懂。使用單一步驟指令、圖卡、給予時間。"
+     "zh": "表達性失語（Broca）－聽得懂但說不出；接受性失語（Wernicke）－聽不懂。使用單一步驟指令、圖卡、給予時間。",
+     "why": {
+      "en": "Broca's area sits in the frontal lobe next to the motor cortex that drives the muscles of speech, so damage there breaks output while the temporal lobe's comprehension network stays intact; Wernicke's area does the opposite job, so damage there breaks comprehension while speech output mechanics remain intact — which is also why Broca's aphasics are typically aware of and frustrated by their errors, while Wernicke's aphasics often are not.",
+      "zh": "Broca區位於額葉、緊鄰驅動發聲肌肉的運動皮質，因此此區受損會破壞語言輸出，而顳葉的理解網路仍完整；Wernicke區的功能恰好相反，受損會破壞語言理解，但發聲的肌肉機制仍完好——這也是為何Broca型失語病人通常能察覺自己說錯而感到挫折，Wernicke型失語病人卻常常無法察覺的原因。"
+     }
     },
     {
      "en": "Acute phase: keep BP around 150/100 for perfusion, HOB 15-30 degrees, side-lying, suction orally and not longer than 10 seconds, ICP risk highest in first 72 hours.",
-     "zh": "急性期：血壓維持約150/100以保持腦灌流、床頭15-30度、側臥、經口抽吸且不超過10秒、前72小時為ICP高風險期。"
+     "zh": "急性期：血壓維持約150/100以保持腦灌流、床頭15-30度、側臥、經口抽吸且不超過10秒、前72小時為ICP高風險期。",
+     "why": {
+      "en": "Blood flow autoregulation is impaired in the ischemic penumbra around a stroke, so perfusion to that still-salvageable tissue depends directly on systemic blood pressure, which is why pressure is deliberately kept relatively high rather than aggressively lowered; suctioning is limited to under 10 seconds because the vagal stimulation and brief hypoxia it causes can itself raise ICP and slow the heart rate.",
+      "zh": "中風周邊缺血半影區的血流自我調節功能受損，該區仍可挽救的組織的灌流直接取決於全身血壓，因此刻意維持相對較高的血壓而非積極降壓；抽吸時間限制在10秒以內，是因為抽吸引起的迷走神經刺激與短暫缺氧本身就可能升高顱內壓並使心跳變慢。"
+     }
     },
     {
      "en": "Post-acute: position 2 h on unaffected side and 20 min on affected side, passive ROM, swallow evaluation, thickened fluids, chin-down, food on the unaffected side.",
-     "zh": "急性期後：健側臥2小時、患側臥20分鐘、被動關節活動、吞嚥評估、增稠液體、下巴微收、食物放健側。"
+     "zh": "急性期後：健側臥2小時、患側臥20分鐘、被動關節活動、吞嚥評估、增稠液體、下巴微收、食物放健側。",
+     "why": {
+      "en": "Thickened fluids move more slowly and cohesively than thin liquids, giving an impaired swallow reflex more time to close off the airway before the bolus reaches the pharynx, and tucking the chin down narrows the opening to the airway and redirects the bolus posteriorly over a weak epiglottis, both of which reduce the risk of aspiration.",
+      "zh": "增稠液體的流動速度較慢且較具黏滯性，能讓受損的吞嚥反射有更多時間在食團到達咽部前關閉呼吸道；下巴微收則能縮小呼吸道入口並使食團經由無力的會厭後方導向下，兩者都能降低吸入的風險。"
+     }
     },
     {
      "en": "Homonymous hemianopsia and neglect: approach from the unaffected side, place items in the intact visual field, teach head turning to scan.",
-     "zh": "同側偏盲與忽略症：從健側接近、物品放在可視野、教導轉頭掃視。"
+     "zh": "同側偏盲與忽略症：從健側接近、物品放在可視野、教導轉頭掃視。",
+     "why": {
+      "en": "Homonymous hemianopsia comes from damage behind the optic chiasm, in the optic tract, radiation, or occipital cortex, so the same half of the visual field is lost in both eyes together, which is why turning the head — rather than simply moving the eyes — is the only way to bring missed information back into the remaining field of view.",
+      "zh": "同側偏盲的損傷位置在視交叉之後，涉及視徑、視放射或枕葉皮質，因此雙眼會同時喪失相同的那一半視野，這也是為何唯有轉動頭部（而不只是移動眼球）才能把遺漏的資訊帶回剩餘視野範圍內的原因。"
+     }
     }
    ]
   },
@@ -285,27 +441,51 @@
    "points": [
     {
      "en": "MS: demyelination, remissions and exacerbations; fatigue, ataxia, spasticity, diplopia, bladder/bowel problems; avoid heat, fatigue, stress and infection; IV glucocorticoids for flare-ups.",
-     "zh": "多發性硬化症：去髓鞘、緩解與惡化交替；疲倦、運動失調、痙攣、複視、膀胱/腸道問題；避免熱、疲勞、壓力與感染；急性發作用靜脈類固醇。"
+     "zh": "多發性硬化症：去髓鞘、緩解與惡化交替；疲倦、運動失調、痙攣、複視、膀胱/腸道問題；避免熱、疲勞、壓力與感染；急性發作用靜脈類固醇。",
+     "why": {
+      "en": "Myelin normally allows nerve impulses to leap rapidly from gap to gap (saltatory conduction); once it is stripped away, conduction becomes slow or blocked, and heat further impairs conduction in these already-damaged fibers, which is why even a hot shower or fever can transiently worsen symptoms without any new demyelinating attack — corticosteroids help by calming that inflammatory attack, not by rebuilding the lost myelin.",
+      "zh": "髓鞘原本能讓神經衝動在間隙間快速跳躍傳導（跳躍式傳導）；一旦髓鞘剝落，傳導便會變慢甚至中斷，而體溫升高會進一步損害這些已受損神經纖維的傳導功能，因此即使只是熱水澡或發燒，也可能在沒有新的去髓鞘攻擊下暫時使症狀惡化——類固醇是透過抑制發炎攻擊來幫助緩解，而非修復已流失的髓鞘。"
+     }
     },
     {
      "en": "Myasthenia gravis: weakness worse with activity, ptosis, diplopia, dysphagia; respiratory failure risk; plan activity at peak strength; anticholinesterase drugs on time.",
-     "zh": "重症肌無力：活動後無力加重、眼瞼下垂、複視、吞嚥困難；有呼吸衰竭風險；在肌力高峰安排活動；按時給予抗膽鹼酯酶藥。"
+     "zh": "重症肌無力：活動後無力加重、眼瞼下垂、複視、吞嚥困難；有呼吸衰竭風險；在肌力高峰安排活動；按時給予抗膽鹼酯酶藥。",
+     "why": {
+      "en": "Myasthenia gravis is caused by autoantibodies that destroy acetylcholine receptors at the neuromuscular junction, so with repeated muscle use the shrinking pool of remaining receptors cannot keep up with demand and transmission progressively fails — producing weakness that worsens through sustained or repeated activity and improves with rest, which is why activities and medication doses are timed around the client's periods of peak strength.",
+      "zh": "重症肌無力是因自體抗體破壞神經肌肉接合處的乙醯膽鹼受體所致，因此持續或重複使用肌肉時，數量日益減少的受體無法滿足需求，傳導效果逐漸失效——造成無力隨持續或重複活動而加重、休息後則改善，這也是為何活動安排與藥物給藥時間都要配合病人肌力高峰期的原因。"
+     }
     },
     {
      "en": "Myasthenic crisis = too little medication (strength improves with edrophonium); cholinergic crisis = too much (cramps, diarrhea, miosis, bradycardia, secretions; edrophonium worsens weakness); antidote atropine.",
-     "zh": "肌無力危象＝藥量不足（給edrophonium會改善）；膽鹼性危象＝藥量過多（腹絞痛、腹瀉、瞳孔縮小、心搏過緩、分泌物多；edrophonium使無力加重）；解毒劑為atropine。"
+     "zh": "肌無力危象＝藥量不足（給edrophonium會改善）；膽鹼性危象＝藥量過多（腹絞痛、腹瀉、瞳孔縮小、心搏過緩、分泌物多；edrophonium使無力加重）；解毒劑為atropine。",
+     "why": {
+      "en": "Edrophonium briefly raises acetylcholine levels by blocking its breakdown; in myasthenic crisis there is a shortage of working receptors, so extra acetylcholine helps overcome it and strength improves, but in cholinergic crisis the junction is already overstimulated to the point of depolarizing blockade, so more acetylcholine worsens the block and also floods muscarinic receptors elsewhere in the body, producing the cramping, diarrhea, and secretions; atropine works as the antidote because it blocks those same muscarinic receptors.",
+      "zh": "Edrophonium會透過抑制乙醯膽鹼的分解，短暫提高其濃度；在肌無力危象中，可用的受體數量不足，額外的乙醯膽鹼有助於克服此不足而使肌力改善；但在膽鹼性危象中，接合處已過度刺激到去極化阻滯的程度，再增加乙醯膽鹼只會使阻滯更嚴重，並讓全身其他部位的蕈毒鹼受體也受到過度刺激，產生腹絞痛、腹瀉與分泌物增多等症狀；atropine之所以能作為解毒劑，正是因為它能阻斷這些蕈毒鹼受體。"
+     }
     },
     {
      "en": "Edrophonium test: keep atropine and emergency equipment available (risk of ventricular fibrillation/arrest).",
-     "zh": "Edrophonium試驗：備妥atropine與急救設備（有心室顫動/心跳停止風險）。"
+     "zh": "Edrophonium試驗：備妥atropine與急救設備（有心室顫動/心跳停止風險）。",
+     "why": {
+      "en": "Because edrophonium raises acetylcholine levels throughout the body, it also stimulates muscarinic receptors in the heart, which can trigger profound bradycardia, heart block, or even asystole, which is why atropine and resuscitation equipment must be on hand during the test.",
+      "zh": "由於edrophonium會提高全身乙醯膽鹼濃度，也會刺激心臟的蕈毒鹼受體，可能誘發嚴重心搏過緩、心臟傳導阻滯甚至心跳停止，這也是為何測試時必須備妥atropine與急救設備的原因。"
+     }
     },
     {
      "en": "Parkinson's: dopamine depletion; bradykinesia, resting pill-rolling tremor, rigidity, masklike face, shuffling gait, drooling.",
-     "zh": "帕金森氏症：多巴胺缺乏；動作遲緩、靜止性搓丸樣顫抖、僵硬、面具臉、拖曳步態、流口水。"
+     "zh": "帕金森氏症：多巴胺缺乏；動作遲緩、靜止性搓丸樣顫抖、僵硬、面具臉、拖曳步態、流口水。",
+     "why": {
+      "en": "Dopamine normally dampens the basal ganglia circuits that oppose voluntary movement; once it is depleted, that unchecked inhibitory output slows the initiation of movement (bradykinesia) and stiffens muscle tone (rigidity), while the resting tremor arises from abnormal oscillatory firing in these circuits that gets suppressed during purposeful movement — which is why the tremor characteristically eases once the client starts moving on purpose.",
+      "zh": "多巴胺原本能抑制基底核中會阻礙自主動作的迴路；一旦多巴胺耗竭，這種未受抑制的輸出會使動作啟動變慢（動作遲緩）並使肌肉張力變僵硬（僵直），而靜止性顫抖則來自這些迴路異常的振盪性放電，當病人進行有目的的動作時這種放電會被抑制——這也是為何顫抖在病人開始刻意活動後往往會減輕的原因。"
+     }
     },
     {
      "en": "Parkinson's care: high-calorie, high-protein, high-fiber soft diet, 2000 mL fluids, low-heeled shoes, lift feet, avoid rushing; avoid vitamin B6-rich foods with levodopa and avoid MAO inhibitors.",
-     "zh": "帕金森照護：高熱量高蛋白高纖軟食、水分2000 mL、低跟鞋、抬腳走路、勿催促；使用levodopa時避免高維生素B6食物，避免MAO抑制劑。"
+     "zh": "帕金森照護：高熱量高蛋白高纖軟食、水分2000 mL、低跟鞋、抬腳走路、勿催促；使用levodopa時避免高維生素B6食物，避免MAO抑制劑。",
+     "why": {
+      "en": "Vitamin B6 speeds the breakdown of levodopa into dopamine out in the bloodstream before it can cross the blood-brain barrier, leaving less of it to reach the brain where it is actually needed; MAO inhibitors block the enzyme that normally clears excess catecholamines, so combining them with levodopa's dopamine surge can trigger a dangerous spike in blood pressure, a hypertensive crisis.",
+      "zh": "維生素B6會加速levodopa在穿過血腦屏障之前，在血液中就被分解成多巴胺，使真正能到達腦部發揮作用的量減少；MAO抑制劑則會阻斷原本清除過量兒茶酚胺的酵素，因此與levodopa產生的多巴胺激增合併使用時，可能誘發血壓危險飆升，造成高血壓危象。"
+     }
     }
    ]
   },
@@ -321,19 +501,35 @@
    "points": [
     {
      "en": "Trigeminal neuralgia (CN V): severe sharp facial pain triggered by cold, washing, chewing; avoid temperature extremes, chew on unaffected side; surgical options include microvascular decompression and rhizotomy.",
-     "zh": "三叉神經痛（第五對）：因冷、洗臉、咀嚼誘發的劇烈刺痛；避免冷熱、用健側咀嚼；手術包括微血管減壓與神經根切斷術。"
+     "zh": "三叉神經痛（第五對）：因冷、洗臉、咀嚼誘發的劇烈刺痛；避免冷熱、用健側咀嚼；手術包括微血管減壓與神經根切斷術。",
+     "why": {
+      "en": "The pain is usually caused by a blood vessel compressing and demyelinating the trigeminal nerve root near the pons, which leaves the damaged fibers prone to firing abnormally with even light mechanical or thermal stimulation of the face; microvascular decompression works by physically separating that compressing vessel from the nerve.",
+      "zh": "疼痛通常是因為血管壓迫並使靠近橋腦的三叉神經根去髓鞘，使受損的神經纖維即使只受到臉部輕微的機械性或溫度刺激，也容易異常放電；微血管減壓術的原理，就是把壓迫神經的血管從神經上實際分離開來。"
+     }
     },
     {
      "en": "Bell's palsy (CN VII): one-sided facial paralysis, loss of taste, cannot close eyelid; protect the eye from dryness, facial exercises, chew on the unaffected side; usually recovers in weeks.",
-     "zh": "貝爾氏麻痺（第七對）：單側顏面麻痺、味覺喪失、眼瞼無法閉合；保護眼睛防乾燥、臉部運動、用健側咀嚼；通常數週內恢復。"
+     "zh": "貝爾氏麻痺（第七對）：單側顏面麻痺、味覺喪失、眼瞼無法閉合；保護眼睛防乾燥、臉部運動、用健側咀嚼；通常數週內恢復。",
+     "why": {
+      "en": "Because this is a lower motor neuron lesion of CN VII itself rather than a central lesion, the entire side of the face is affected including the forehead — unlike a stroke, which usually spares the forehead because the upper face receives motor input from both hemispheres — and because the eyelid cannot close, the cornea is left exposed and can dry out and become injured.",
+      "zh": "因為這是第七對腦神經本身的下運動神經元病灶，而非中樞性病灶，所以整側臉部（包括額頭）都會受影響——這與中風通常會保留額頭功能不同，因為上半臉同時接受兩側大腦的運動輸入；也因為眼瞼無法閉合，角膜會暴露在外，可能因乾燥而受損。"
+     }
     },
     {
      "en": "Guillain-Barre: follows infection by days to weeks; ascending symmetric weakness, paresthesias, CSF protein elevated; main danger is respiratory failure and dysrhythmias; recovery is slow.",
-     "zh": "格林-巴利症候群：感染後數日至數週發生；上行性對稱無力、感覺異常、腦脊髓液蛋白升高；主要危險為呼吸衰竭與心律不整；恢復緩慢。"
+     "zh": "格林-巴利症候群：感染後數日至數週發生；上行性對稱無力、感覺異常、腦脊髓液蛋白升高；主要危險為呼吸衰竭與心律不整；恢復緩慢。",
+     "why": {
+      "en": "Guillain-Barre is thought to arise from molecular mimicry, where antibodies made against the preceding infection cross-react with peripheral nerve myelin; because this autoimmune attack typically begins in the distal peripheral nerves and spreads centrally, weakness characteristically ascends from the legs upward, eventually reaching the respiratory muscles and the autonomic nerves that regulate heart rate and rhythm.",
+      "zh": "格林-巴利症候群被認為是因分子模擬機制所致，即先前感染所產生的抗體與周邊神經髓鞘發生交叉反應；由於這種自體免疫攻擊通常從遠端周邊神經開始，再向中樞方向擴散，因此無力典型地會由下肢向上蔓延，最終波及呼吸肌，以及調控心率與心律的自律神經。"
+     }
     },
     {
      "en": "ALS: progressive motor neuron disease, sensory, autonomic and mental status spared; weakness, atrophy, fasciculations, dysphagia, dysarthria; supportive care and advance directives.",
-     "zh": "ALS：進行性運動神經元疾病，感覺、自律神經與心智不受影響；無力、萎縮、肌束顫動、吞嚥與構音困難；支持性照護與預立醫囑。"
+     "zh": "ALS：進行性運動神經元疾病，感覺、自律神經與心智不受影響；無力、萎縮、肌束顫動、吞嚥與構音困難；支持性照護與預立醫囑。",
+     "why": {
+      "en": "ALS selectively destroys upper and lower motor neurons while sparing the sensory and autonomic neurons and the neurons underlying cognition, which is why clients remain fully aware and able to feel touch and pain even as they progressively lose all voluntary muscle control — a particularly distressing combination that shapes psychosocial support and advance care planning.",
+      "zh": "ALS選擇性地破壞上、下運動神經元，但保留感覺與自律神經以及負責認知的神經元，因此病人在逐漸失去所有自主肌肉控制能力的同時，仍完全保有意識並能感受觸覺與疼痛——這種特別令人痛苦的組合，也形塑了心理社會支持與預立醫囑規劃的重要性。"
+     }
     }
    ]
   },
@@ -349,7 +545,11 @@
    "points": [
     {
      "en": "Encephalitis: brain inflammation, usually viral (HSV-1, arboviruses); fever, altered LOC, signs of ICP; acyclovir for herpes encephalitis; HOB 30-45 degrees.",
-     "zh": "腦炎：腦實質發炎，多為病毒（HSV-1、蟲媒病毒）；發燒、意識改變、ICP徵象；疱疹性腦炎用acyclovir；床頭抬高30-45度。"
+     "zh": "腦炎：腦實質發炎，多為病毒（HSV-1、蟲媒病毒）；發燒、意識改變、ICP徵象；疱疹性腦炎用acyclovir；床頭抬高30-45度。",
+     "why": {
+      "en": "HSV-1 encephalitis causes necrotizing inflammation concentrated in the temporal lobes and carries a much higher risk of death or permanent damage if antiviral treatment is delayed, which is why acyclovir is started urgently and empirically for suspected herpes encephalitis, unlike most other viral causes, which have only supportive care.",
+      "zh": "HSV-1腦炎會造成集中在顳葉的壞死性發炎，若延遲抗病毒治療，死亡或永久損傷的風險會大幅升高，因此一旦懷疑疱疹性腦炎，便會緊急且經驗性地開始使用acyclovir治療，這與大多數其他病毒性腦炎僅能給予支持性照護不同。"
+     }
     },
     {
      "en": "West Nile virus: mosquito-borne, symptoms 3-14 days after bite, many asymptomatic; care is supportive; prevent with DEET, long sleeves, eliminating standing water.",
@@ -357,11 +557,19 @@
     },
     {
      "en": "Meningitis: fever, nuchal rigidity, photophobia, positive Kernig and Brudzinski; CSF cloudy with high protein and WBC and low glucose; meningococcal rash is red macular.",
-     "zh": "腦膜炎：發燒、頸僵硬、畏光、Kernig與Brudzinski陽性；腦脊髓液混濁、蛋白與白血球升高、葡萄糖降低；腦膜炎雙球菌有紅色斑疹。"
+     "zh": "腦膜炎：發燒、頸僵硬、畏光、Kernig與Brudzinski陽性；腦脊髓液混濁、蛋白與白血球升高、葡萄糖降低；腦膜炎雙球菌有紅色斑疹。",
+     "why": {
+      "en": "In bacterial meningitis, glucose in the CSF falls because the invading bacteria and the neutrophils recruited to fight them consume it for their own metabolism, while the massive influx of those neutrophils and protein-rich exudate is what makes the fluid cloudy with elevated protein and white cell counts — findings that distinguish it from viral meningitis, where the CSF typically stays clear with normal glucose.",
+      "zh": "細菌性腦膜炎中腦脊髓液葡萄糖下降，是因為入侵的細菌與被徵召對抗感染的嗜中性白血球都會消耗葡萄糖作為自身代謝所需；而大量湧入的嗜中性白血球與富含蛋白質的滲出液，正是造成液體混濁、蛋白與白血球數升高的原因——這些發現有助於與病毒性腦膜炎區分，後者的腦脊髓液通常仍清澈且葡萄糖正常。"
+     }
     },
     {
      "en": "Meningitis care: droplet/isolation precautions for bacterial types, seizure precautions, quiet dim room, HOB 30 degrees, avoid neck/hip flexion, antibiotics and analgesics.",
-     "zh": "腦膜炎照護：細菌性採飛沫/隔離預防、癲癇預防、安靜昏暗環境、床頭30度、避免頸/髖過度屈曲、給予抗生素與止痛藥。"
+     "zh": "腦膜炎照護：細菌性採飛沫/隔離預防、癲癇預防、安靜昏暗環境、床頭30度、避免頸/髖過度屈曲、給予抗生素與止痛藥。",
+     "why": {
+      "en": "Bacterial meningitis spreads through respiratory droplets, so isolation precautions are generally continued until the client has received roughly 24 hours of effective antibiotic therapy, which is about how long it takes for the organism to no longer be transmissible in respiratory secretions.",
+      "zh": "細菌性腦膜炎經飛沫傳播，因此隔離措施通常會持續到病人已接受約24小時有效抗生素治療為止，這大約是病原體在呼吸道分泌物中不再具傳染力所需的時間。"
+     }
     }
    ]
   }
