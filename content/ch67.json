@@ -17,19 +17,35 @@
    "points": [
     {
      "en": "Compulsive overeating: binge-like eating without purging, done secretly, relieves tension but brings guilt and depression; repeated failed diets.",
-     "zh": "強迫性暴食：暴食但不催吐，常偷偷進行，可緩解緊張但帶來罪惡感與憂鬱；多次節食失敗。"
+     "zh": "強迫性暴食：暴食但不催吐，常偷偷進行，可緩解緊張但帶來罪惡感與憂鬱；多次節食失敗。",
+     "why": {
+      "en": "Eating here functions as a way to numb emotional tension, but because it doesn't resolve the underlying distress and there is no purging to offset the calories, guilt, depression, and weight gain follow it - which is why repeated diets keep failing.",
+      "zh": "進食在此是用來麻痺情緒緊張的方式，但由於未能解決根本的困擾，且沒有催吐來抵銷熱量，因此隨之而來的是罪惡感、憂鬱與體重增加——這也是為什麼一再節食卻總是失敗。"
+     }
     },
     {
      "en": "Anorexia nervosa: intense fear of obesity, distorted body image, refusal to eat, compulsive exercise, perfectionism; can be fatal (starvation, suicide, cardiomyopathy, electrolyte imbalance).",
-     "zh": "神經性厭食症：極度害怕肥胖、身體意象扭曲、拒食、強迫運動、完美主義；可致命（飢餓、自殺、心肌病變、電解質失衡）。"
+     "zh": "神經性厭食症：極度害怕肥胖、身體意象扭曲、拒食、強迫運動、完美主義；可致命（飢餓、自殺、心肌病變、電解質失衡）。",
+     "why": {
+      "en": "Chronic starvation forces the body to break down cardiac muscle protein for energy, and the resulting electrolyte shifts (such as low potassium and magnesium) destabilize the heart's electrical conduction - which is why anorexia's mortality risk comes largely from cardiac causes, not weight loss alone.",
+      "zh": "長期飢餓會迫使身體分解心肌蛋白質以獲取能量，加上隨之發生的電解質變化（如低血鉀、低血鎂）會使心臟的電傳導不穩定——這也是為什麼厭食症的死亡風險主要來自心臟方面，而不只是體重減輕本身。"
+     }
     },
     {
      "en": "Anorexia physical findings: low temperature, pulse and BP, constipation, lanugo, dry scaly skin, amenorrhea (3+ cycles), electrolyte imbalance, bone loss, tooth and gum damage.",
-     "zh": "厭食症生理表現：體溫、脈搏、血壓偏低、便秘、胎毛、皮膚乾燥脫屑、閉經（連續 3 次以上）、電解質失衡、骨質流失、牙齒與牙齦受損。"
+     "zh": "厭食症生理表現：體溫、脈搏、血壓偏低、便秘、胎毛、皮膚乾燥脫屑、閉經（連續 3 次以上）、電解質失衡、骨質流失、牙齒與牙齦受損。",
+     "why": {
+      "en": "Starvation pushes the body into an energy-conservation state, which lowers temperature, pulse, and blood pressure and shuts down the hypothalamic-pituitary-gonadal axis, causing amenorrhea; lanugo growth is the body's attempt to compensate for lost insulation after fat loss, while bone loss reflects both the resulting estrogen deficiency and nutritional calcium deprivation.",
+      "zh": "飢餓使身體進入能量保存狀態，導致體溫、脈搏與血壓下降，並抑制下視丘-垂體-性腺軸，造成閉經；胎毛增生則是身體為彌補脂肪流失後保暖不足所做的代償，而骨質流失則同時反映雌激素不足與營養性鈣質缺乏。"
+     }
     },
     {
      "en": "Bulimia nervosa: binge followed by purging (vomiting, laxatives, diuretics, starvation); usually normal weight; secret eating, low self-esteem, electrolyte imbalance, dental erosion.",
-     "zh": "神經性暴食症：暴食後催吐（嘔吐、瀉藥、利尿劑、禁食）；體重通常正常；偷偷進食、自尊低、電解質失衡、牙齒侵蝕。"
+     "zh": "神經性暴食症：暴食後催吐（嘔吐、瀉藥、利尿劑、禁食）；體重通常正常；偷偷進食、自尊低、電解質失衡、牙齒侵蝕。",
+     "why": {
+      "en": "Because purging removes calories only partially and inconsistently, weight often stays near normal, while the purging methods themselves - repeated vomiting exposing teeth to stomach acid, and fluid/potassium loss from vomiting, diuretics, and laxatives - directly cause the dental erosion and electrolyte imbalance, rather than starvation doing so.",
+      "zh": "由於催吐只能部分且不穩定地清除熱量，體重通常仍接近正常；而牙齒侵蝕與電解質失衡其實是催吐方式本身造成的——反覆嘔吐使牙齒暴露於胃酸，加上嘔吐、利尿劑與瀉藥造成的體液與血鉀流失，而非飢餓所致。"
+     }
     },
     {
      "en": "Cycle of eating disorders is shown in Fig. 67.1 (dieting, loss of control, binge, purge).",
@@ -49,19 +65,35 @@
    "points": [
     {
      "en": "Build trust in a one-to-one relationship; accepting, nonjudgmental; explore feelings about body and eating; behavior modification; individual, group and family therapy.",
-     "zh": "在一對一關係中建立信任；接納、不批判；探索對身體與飲食的感受；行為修正；個別、團體與家族治療。"
+     "zh": "在一對一關係中建立信任；接納、不批判；探索對身體與飲食的感受；行為修正；個別、團體與家族治療。",
+     "why": {
+      "en": "Clients with eating disorders often expect judgment or control from others, much as they feel about food itself, so a consistent, nonjudgmental one-to-one relationship is what allows them to risk revealing the feelings driving the behavior instead of concealing them as they do with eating.",
+      "zh": "飲食疾患客戶常預期他人會批判或控制自己，就如同他們對飲食本身的感受一樣，因此一致且不批判的一對一關係，才能讓他們願意冒險揭露驅動行為背後的感受，而不是像對待飲食一樣加以隱藏。"
+     }
     },
     {
      "en": "Set a daily nutrition plan, supervise meals and a period afterward, time-limit meals, pleasant relaxed setting, monitor intake and output.",
-     "zh": "訂定每日營養計畫、督導用餐及餐後一段時間、限制用餐時間、營造愉快放鬆環境、監測輸入輸出量。"
+     "zh": "訂定每日營養計畫、督導用餐及餐後一段時間、限制用餐時間、營造愉快放鬆環境、監測輸入輸出量。",
+     "why": {
+      "en": "Supervision has to extend through the period after meals, not just during them, because a client who appears compliant at the table may still purge or discard food once left alone - the behavior the mealtime rules are meant to prevent happens right after, not during, eating.",
+      "zh": "督導需延伸到餐後一段時間，而不僅限於用餐期間，因為客戶在餐桌上看似配合，一旦獨處仍可能催吐或丟棄食物——用餐規範要防止的行為往往發生在進食之後，而非進食當下。"
+     }
     },
     {
      "en": "Below 75% of ideal body weight: immediate inpatient medical stabilization.",
-     "zh": "體重低於理想體重 75%：須立即住院做醫療穩定。"
+     "zh": "體重低於理想體重 75%：須立即住院做醫療穩定。",
+     "why": {
+      "en": "At this weight threshold, starvation physiology itself becomes acutely life-threatening (cardiac arrhythmia, severe electrolyte collapse), so body weight is used as a hard trigger for inpatient medical stabilization rather than waiting for psychiatric improvement first.",
+      "zh": "在這個體重門檻之下，飢餓本身的生理變化會變得急性致命（心律不整、嚴重電解質崩解），因此以體重作為啟動住院醫療穩定的硬性指標，而不是等待精神狀態先改善。"
+     }
     },
     {
      "en": "Weigh daily, same time, same scale, after voiding, same clothing. Monitor and restore fluids and electrolytes; assess and limit activity; assess suicide risk; give antidepressants if prescribed.",
-     "zh": "每日同時間、同一磅秤、排尿後、穿相同衣物測體重。監測並矯正體液電解質；評估並限制活動；評估自殺風險；依醫囑給抗憂鬱藥。"
+     "zh": "每日同時間、同一磅秤、排尿後、穿相同衣物測體重。監測並矯正體液電解質；評估並限制活動；評估自殺風險；依醫囑給抗憂鬱藥。",
+     "why": {
+      "en": "Weighing under identical conditions removes the many ways a client could otherwise manipulate the number - water-loading beforehand, hidden weights in clothing, or voiding timing - so the trend reflects a true change rather than a falsely reassuring reading.",
+      "zh": "在完全相同的條件下測量體重，排除了客戶可能用來操縱數字的各種方式——事先大量喝水、在衣物中藏重物，或排尿時間不同——因此體重趨勢反映的是真實變化，而非誤導人的假性安心數值。"
+     }
     }
    ],
    "pdf_pages": [
@@ -76,7 +108,11 @@
    "points": [
     {
      "en": "Dependence: repeated use leading to tolerance, withdrawal and compulsive use; larger amounts than intended; failed attempts to cut down.",
-     "zh": "依賴：反覆使用導致耐受、戒斷與強迫使用；用量超過預期；減量失敗。"
+     "zh": "依賴：反覆使用導致耐受、戒斷與強迫使用；用量超過預期；減量失敗。",
+     "why": {
+      "en": "Tolerance and withdrawal both arise from the same neuroadaptation: the brain recalibrates its own excitatory/inhibitory balance to offset the substance's constant presence, so more of it is needed for the original effect, and removing it suddenly exposes that recalibrated baseline, unopposed, as withdrawal.",
+      "zh": "耐受與戒斷其實源自同一種神經適應：大腦會重新調整其興奮/抑制平衡以抵銷物質持續存在的作用，因此需要更多劑量才能達到原本的效果；一旦突然停用，這個已被重新調整、失去抵銷的基準狀態便顯現為戒斷症狀。"
+     }
     },
     {
      "en": "Tolerance: needing more for the same effect. Withdrawal: symptoms when blood levels fall in a dependent person.",
@@ -84,15 +120,27 @@
     },
     {
      "en": "Screening tools: CAGE (Cut down, Annoyed, Guilty, Eye-opener), MAST, DAST.",
-     "zh": "篩檢工具：CAGE（減量、被煩擾、罪惡感、晨間飲酒）、MAST、DAST。"
+     "zh": "篩檢工具：CAGE（減量、被煩擾、罪惡感、晨間飲酒）、MAST、DAST。",
+     "why": {
+      "en": "These screens probe for loss of control and continued use despite consequences rather than quantity consumed, because what defines a substance use disorder clinically is behavioral and functional impairment, not the amount of the substance itself.",
+      "zh": "這些篩檢工具探查的是失控與明知有害仍持續使用，而非飲酒/用藥量本身，因為臨床上定義物質使用疾患的關鍵是行為與功能上的損害，而不是物質使用的量。"
+     }
     },
     {
      "en": "Dysfunctional behaviors: denial, rationalization, projection, manipulation, impulsiveness, anger, low self-esteem, depression.",
-     "zh": "失功能行為：否認、合理化、投射、操弄、衝動、憤怒、低自尊、憂鬱。"
+     "zh": "失功能行為：否認、合理化、投射、操弄、衝動、憤怒、低自尊、憂鬱。",
+     "why": {
+      "en": "Denial, rationalization, and projection are defense mechanisms that let the user - and often those around them - avoid confronting that the substance use itself, not some other factor, is causing the problems, which is why treatment must actively redirect focus back onto the substance use.",
+      "zh": "否認、合理化與投射都是防衛機轉，讓使用者本人、甚至身邊的人，得以避免面對問題的根源其實是物質使用本身，而非其他因素——這也是為什麼治療必須主動把焦點拉回物質使用上。"
+     }
     },
     {
      "en": "Codependency: the significant other enables use (paying bills, bailing out, calling in sick); address it with the family.",
-     "zh": "共依附：重要他人縱容使用（付帳單、保釋、代請病假）；需與家屬一起處理。"
+     "zh": "共依附：重要他人縱容使用（付帳單、保釋、代請病假）；需與家屬一起處理。",
+     "why": {
+      "en": "Enabling removes the natural negative consequences of substance use (unpaid bills, missed work, legal trouble), and without those consequences the person has little external pressure to change, which is why family involvement is essential for recovery.",
+      "zh": "縱容行為去除了物質使用本應帶來的自然後果（帳單未付、缺勤、法律問題），而少了這些後果，使用者就缺乏改變的外在壓力——這也是為什麼家屬參與對於復原至關重要。"
+     }
     }
    ],
    "pdf_pages": [
@@ -108,7 +156,11 @@
    "points": [
     {
      "en": "Alcohol is a CNS depressant. Signs: slurred speech, unsteady gait, confusion, blackouts, morning drinking, increased tolerance; intoxication BAC 0.1% (100 mg/dL) or more.",
-     "zh": "酒精為中樞神經抑制劑。表現：口齒不清、步態不穩、意識混亂、斷片、晨間飲酒、耐受性增加；中毒 BAC 達 0.1%（100 mg/dL）以上。"
+     "zh": "酒精為中樞神經抑制劑。表現：口齒不清、步態不穩、意識混亂、斷片、晨間飲酒、耐受性增加；中毒 BAC 達 0.1%（100 mg/dL）以上。",
+     "why": {
+      "en": "Alcohol enhances inhibitory GABA signaling and suppresses excitatory glutamate signaling, so its depressant signs (slurred speech, unsteady gait, confusion) track blood level; with chronic use the brain adapts by down-regulating GABA receptors and up-regulating glutamate activity to compensate, which is the same adaptation that later drives withdrawal's hyperexcitability.",
+      "zh": "酒精會增強抑制性 GABA 訊號並抑制興奮性的 glutamate（谷氨酸）訊號，因此其抑制表現（口齒不清、步態不穩、意識混亂）會隨血中濃度而變化；長期使用後，大腦會藉由減少 GABA 受體、增加 glutamate 活性來代償，而這正是日後戒斷時過度興奮的同一種適應機制。"
+     }
     },
     {
      "en": "Assess type, amount, duration and time of last drink.",
@@ -116,11 +168,19 @@
     },
     {
      "en": "Complications: thiamine deficiency (Wernicke encephalopathy, Korsakoff), B-vitamin neuropathy, hepatitis, cirrhosis, esophagitis, gastritis, pancreatitis, anemia, cardiac disease, brain damage.",
-     "zh": "併發症：硫胺素缺乏（Wernicke 腦病變、Korsakoff）、B 群缺乏神經病變、肝炎、肝硬化、食道炎、胃炎、胰臟炎、貧血、心臟疾病、腦損傷。"
+     "zh": "併發症：硫胺素缺乏（Wernicke 腦病變、Korsakoff）、B 群缺乏神經病變、肝炎、肝硬化、食道炎、胃炎、胰臟炎、貧血、心臟疾病、腦損傷。",
+     "why": {
+      "en": "Alcohol impairs intestinal thiamine absorption and heavy drinking often replaces balanced nutrition, causing thiamine deficiency; because thiamine is required for neuronal glucose metabolism, its lack selectively damages energy-hungry brain regions, producing Wernicke's confusion/ataxia/eye findings and, if untreated, the permanent memory loss of Korsakoff syndrome.",
+      "zh": "酒精會妨礙腸道對硫胺素的吸收，且長期大量飲酒常取代均衡飲食，導致硫胺素缺乏；由於硫胺素是神經元葡萄糖代謝所需，其缺乏會選擇性損傷耗能較高的腦區，造成 Wernicke 腦病變的意識混亂、步態不穩與眼球運動異常，若未治療則會演變為 Korsakoff 症候群的永久性記憶喪失。"
+     }
     },
     {
      "en": "Dealing with the client: direct focus on the substance use, firm consistent limits, hold accountable, motivational interviewing, group and support groups (Boxes 67.3, 67.4).",
-     "zh": "與客戶互動：將焦點放在物質使用、堅定一致的限制、要求負責、動機式晤談、團體與支持團體（方框 67.3、67.4）。"
+     "zh": "與客戶互動：將焦點放在物質使用、堅定一致的限制、要求負責、動機式晤談、團體與支持團體（方框 67.3、67.4）。",
+     "why": {
+      "en": "Direct confrontation alone tends to increase defensiveness and denial, whereas motivational interviewing explores the client's own ambivalence (strengths versus weaknesses), which can build internal motivation to change that outside pressure cannot create on its own.",
+      "zh": "單純的正面質問往往只會增加防衛與否認，而動機式晤談則是探索客戶自身的矛盾心理（優勢與弱點），能建立起外在壓力無法單獨創造出的內在改變動機。"
+     }
     }
    ],
    "pdf_pages": [
@@ -137,19 +197,35 @@
    "points": [
     {
      "en": "Onset within hours of stopping; peaks 24-48 hours; untreated can progress to seizures and delirium tremens (DTs). Use CIWA to assess.",
-     "zh": "停酒後數小時內開始；24–48 小時達高峰；未治療可進展為痙攣與震顫譫妄（DTs）。使用 CIWA 評估。"
+     "zh": "停酒後數小時內開始；24–48 小時達高峰；未治療可進展為痙攣與震顫譫妄（DTs）。使用 CIWA 評估。",
+     "why": {
+      "en": "Withdrawal is essentially the unmasking of the GABA-down, glutamate-up adaptation built up during chronic drinking, so once blood alcohol falls and that depressant 'brake' is removed, the brain's built-up compensatory hyperexcitability runs unopposed almost immediately.",
+      "zh": "戒斷其實是長期飲酒期間所形成的 GABA 下降、glutamate 上升適應狀態被揭露的結果，因此一旦血中酒精濃度下降、抑制性的「煞車」被移除，大腦早已累積的代償性過度興奮便幾乎立即不受約束地顯現出來。"
+     }
     },
     {
      "en": "Signs: hypertension, tachycardia, tremors, sweating, nausea/vomiting, anxiety, agitation, tactile/auditory/visual disturbances, headache, disorientation.",
-     "zh": "表現：高血壓、心搏過速、顫抖、流汗、噁心嘔吐、焦慮、躁動、觸覺/聽覺/視覺異常、頭痛、定向感障礙。"
+     "zh": "表現：高血壓、心搏過速、顫抖、流汗、噁心嘔吐、焦慮、躁動、觸覺/聽覺/視覺異常、頭痛、定向感障礙。",
+     "why": {
+      "en": "These are classic signs of autonomic and CNS hyperactivity - the mirror image of alcohol's depressant intoxication effects - reflecting unopposed excitatory (glutamate) activity and surging norepinephrine release once alcohol's inhibitory effect is suddenly gone.",
+      "zh": "這些是典型的自律神經與中樞神經過度活化表現——恰與酒精中毒時的抑制效果相反——反映出酒精的抑制作用突然消失後，興奮性（glutamate）活性不受抑制，加上正腎上腺素大量釋放。"
+     }
     },
     {
      "en": "DTs peak 48-72 hours, last 2-3 days; fever 100-103 F (37.8-39.4 C), hallucinations, fluctuating consciousness; a medical emergency (death from MI, collapse, electrolyte imbalance, aspiration, suicide).",
-     "zh": "DTs 於 48–72 小時達高峰，持續 2–3 天；發燒 100–103°F（37.8–39.4°C）、幻覺、意識波動；屬醫療急症（可因心肌梗塞、循環衰竭、電解質失衡、吸入性肺炎、自殺致死）。"
+     "zh": "DTs 於 48–72 小時達高峰，持續 2–3 天；發燒 100–103°F（37.8–39.4°C）、幻覺、意識波動；屬醫療急症（可因心肌梗塞、循環衰竭、電解質失衡、吸入性肺炎、自殺致死）。",
+     "why": {
+      "en": "DTs represent the most extreme form of this excitatory rebound combined with an autonomic storm, which is why death results from secondary events - myocardial infarction and arrhythmia from cardiac overload, aspiration from clouded consciousness, suicide from severe distress - rather than from the absence of alcohol itself.",
+      "zh": "DTs 是這種興奮性反彈與自律神經風暴最極端的表現，這也是為什麼死亡多來自其後續併發症——心臟負荷過重引發的心肌梗塞與心律不整、意識不清造成的吸入性肺炎、嚴重痛苦導致的自殺——而非單純酒精缺乏本身所致。"
+     }
     },
     {
      "en": "Care: medications as prescribed, VS and neuro checks (every 15 min in severe withdrawal), one-to-one supervision, seizure precautions, quiet low-stimulation room, frequent orientation, monitor glucose/magnesium/electrolytes, small frequent high-carbohydrate meals, I&O.",
-     "zh": "照護：依醫囑給藥、生命徵象與神經學檢查（嚴重戒斷每 15 分鐘）、一對一監視、癲癇預防、安靜低刺激環境、頻繁定向、監測血糖/鎂/電解質、少量多餐高碳水飲食、記錄輸入輸出。"
+     "zh": "照護：依醫囑給藥、生命徵象與神經學檢查（嚴重戒斷每 15 分鐘）、一對一監視、癲癇預防、安靜低刺激環境、頻繁定向、監測血糖/鎂/電解質、少量多餐高碳水飲食、記錄輸入輸出。",
+     "why": {
+      "en": "Benzodiazepines are the mainstay because they act on the same GABA receptors alcohol did, substituting for its inhibitory effect so the dose can be tapered gradually instead of removing all CNS inhibition at once; magnesium and glucose are monitored because deficiency raises seizure risk, and glucose should not be given without thiamine to avoid precipitating Wernicke's encephalopathy.",
+      "zh": "苯二氮平類是首選治療，因為它們作用於與酒精相同的 GABA 受體，替代酒精原本的抑制作用，讓劑量可以逐漸調整下降，而不是一次移除所有中樞神經抑制；監測鎂與血糖是因為缺乏會提高癲癇發作風險，且在未補充硫胺素前不可給予葡萄糖，以避免誘發 Wernicke 腦病變。"
+     }
     }
    ],
    "pdf_pages": [
@@ -165,19 +241,35 @@
    "points": [
     {
      "en": "CNS depressants (alcohol, benzodiazepines, barbiturates): overdose causes respiratory/cardiovascular depression, coma, seizures. Flumazenil reverses benzodiazepine overdose. Withdrawal is treated with a titrated similar drug; abrupt withdrawal can be fatal.",
-     "zh": "中樞神經抑制劑（酒精、苯二氮平類、巴比妥類）：過量造成呼吸/循環抑制、昏迷、痙攣。Flumazenil 可逆轉苯二氮平類過量。戒斷以逐漸調整的類似藥物治療；突然戒斷可能致命。"
+     "zh": "中樞神經抑制劑（酒精、苯二氮平類、巴比妥類）：過量造成呼吸/循環抑制、昏迷、痙攣。Flumazenil 可逆轉苯二氮平類過量。戒斷以逐漸調整的類似藥物治療；突然戒斷可能致命。",
+     "why": {
+      "en": "Because CNS depressants work by enhancing GABA inhibition, abruptly stopping them removes that inhibition all at once and lets the hyperexcitability built up during chronic use dominate unopposed, which is why cross-tapering with a similar depressant - not cold-stopping - is used; flumazenil works by competitively displacing benzodiazepines from that same GABA receptor site.",
+      "zh": "由於中樞神經抑制劑是透過增強 GABA 抑制作用發揮效果，突然停用會一次性移除這種抑制，使長期使用所累積的過度興奮性不受約束地主導，這也是為什麼要以類似的抑制劑逐漸調整劑量，而非直接停藥；flumazenil 的作用機制則是在同一個 GABA 受體位置上，以競爭方式取代苯二氮平類藥物。"
+     }
     },
     {
      "en": "Stimulants (amphetamines, cocaine, crack): euphoria, dilated pupils, hypertension, tachycardia, dysrhythmias, paranoia; overdose can cause hyperpyrexia, seizures, stroke, MI. Withdrawal: depression and suicidal ideation, fatigue, hypersomnia.",
-     "zh": "興奮劑（安非他命、古柯鹼、快克）：欣快、瞳孔放大、高血壓、心搏過速、心律不整、妄想；過量可致高熱、痙攣、中風、心肌梗塞。戒斷：憂鬱與自殺意念、疲倦、嗜睡。"
+     "zh": "興奮劑（安非他命、古柯鹼、快克）：欣快、瞳孔放大、高血壓、心搏過速、心律不整、妄想；過量可致高熱、痙攣、中風、心肌梗塞。戒斷：憂鬱與自殺意念、疲倦、嗜睡。",
+     "why": {
+      "en": "Stimulants flood synapses with dopamine and norepinephrine, so overdose toxicity (hyperthermia, seizures, cardiovascular events) reflects this catecholamine surge; once the drug clears, depleted dopamine stores and down-regulated receptors leave a neurochemical deficit, which is why withdrawal brings depression, fatigue, and suicidal ideation rather than physical danger.",
+      "zh": "興奮劑會使突觸中充滿大量多巴胺與正腎上腺素，因此過量的毒性表現（高體溫、痙攣、心血管事件）反映的正是這種兒茶酚胺大量釋放；一旦藥物代謝清除，耗竭的多巴胺儲存與下調的受體便造成神經化學上的缺乏狀態，這也是為什麼戒斷表現是憂鬱、疲倦與自殺意念，而非身體上的危險。"
+     }
     },
     {
      "en": "Opioids: intoxication has constricted pupils, bradypnea, hypotension, drowsiness. Overdose: respiratory depression, coma. Naloxone (e.g., nasal spray) is the antagonist. Withdrawal (COWS): dilated pupils, rhinorrhea, lacrimation, yawning, piloerection, diarrhea, body aches.",
-     "zh": "鴉片類：中毒時瞳孔縮小、呼吸過慢、低血壓、嗜睡。過量：呼吸抑制、昏迷。Naloxone（如鼻噴劑）為拮抗劑。戒斷（COWS）：瞳孔放大、流鼻水、流淚、打哈欠、起雞皮疙瘩、腹瀉、身體痠痛。"
+     "zh": "鴉片類：中毒時瞳孔縮小、呼吸過慢、低血壓、嗜睡。過量：呼吸抑制、昏迷。Naloxone（如鼻噴劑）為拮抗劑。戒斷（COWS）：瞳孔放大、流鼻水、流淚、打哈欠、起雞皮疙瘩、腹瀉、身體痠痛。",
+     "why": {
+      "en": "Opioids activate mu receptors in the brainstem, which depresses the medullary respiratory centers (causing bradypnea and sedation) and disinhibits the parasympathetic Edinger-Westphal nucleus (causing pinpoint pupils); naloxone works by competitively displacing opioids from those same mu receptors, while withdrawal shows the opposite 'wet and wide' picture because removing mu-receptor suppression unmasks a rebound surge of noradrenergic (locus coeruleus) activity.",
+      "zh": "鴉片類藥物活化腦幹的 mu 受體，一方面抑制延腦呼吸中樞（造成呼吸過慢與嗜睡），另一方面解除對副交感神經 Edinger-Westphal 核的抑制（造成針尖瞳孔）；naloxone 的作用是在同一個 mu 受體位置上以競爭方式取代鴉片類藥物，而戒斷則呈現相反的「濕而大」表現，因為移除 mu 受體的抑制作用後，會顯現出正腎上腺素（藍斑核）活動的反彈性激增。"
+     }
     },
     {
      "en": "Opioid overdose crisis (Box 67.5): risk factors include prior overdose, high doses, co-prescribed benzodiazepines, respiratory disease, alcohol use; use screening tools such as the Opioid Risk Tool.",
-     "zh": "鴉片類過量危機（方框 67.5）：風險因子包括曾過量、高劑量、併用苯二氮平類、呼吸疾病、飲酒；使用 Opioid Risk Tool 等篩檢工具。"
+     "zh": "鴉片類過量危機（方框 67.5）：風險因子包括曾過量、高劑量、併用苯二氮平類、呼吸疾病、飲酒；使用 Opioid Risk Tool 等篩檢工具。",
+     "why": {
+      "en": "Co-prescribed benzodiazepines and underlying respiratory disease compound opioid-induced respiratory depression because each acts on top of, or independently worsens, the same breathing drive that opioids already suppress, which is why these combinations sharply raise overdose risk even at doses an opioid-tolerant person might otherwise tolerate.",
+      "zh": "併用苯二氮平類藥物與潛在呼吸疾病會加重鴉片類藥物造成的呼吸抑制，因為它們各自作用於、或獨立惡化了鴉片類藥物已經在抑制的同一個呼吸驅動；這也是為什麼即使劑量是耐受鴉片類藥物的人原本能承受的，這類併用仍會大幅提高過量風險。"
+     }
     }
    ],
    "pdf_pages": [
@@ -194,19 +286,35 @@
    "points": [
     {
      "en": "Hallucinogens (LSD, mescaline, psilocybin, PCP): low stimulation, speak slowly and quietly, treat anxiety. PCP overdose: psychosis, hypertensive crisis, hyperthermia, seizures, respiratory arrest; acidify urine. Flashbacks can occur - safety is the priority.",
-     "zh": "迷幻劑（LSD、仙人掌毒鹼、裸蓋菇素、PCP）：低刺激、緩慢輕聲說話、處理焦慮。PCP 過量：精神病、高血壓危象、高體溫、痙攣、呼吸停止；酸化尿液。可能出現閃回——安全為先。"
+     "zh": "迷幻劑（LSD、仙人掌毒鹼、裸蓋菇素、PCP）：低刺激、緩慢輕聲說話、處理焦慮。PCP 過量：精神病、高血壓危象、高體溫、痙攣、呼吸停止；酸化尿液。可能出現閃回——安全為先。",
+     "why": {
+      "en": "Acidifying the urine increases the ionized fraction of PCP, a weak base, trapping it in the renal tubule and promoting its excretion; flashbacks are thought to reflect lasting neuroadaptive changes in serotonergic sensory-processing circuits rather than residual drug itself, so perceptual effects can resurface unpredictably long after the drug has fully cleared the blood.",
+      "zh": "酸化尿液會增加 PCP（屬弱鹼性物質）的離子化比例，使其滯留於腎小管中並促進排出；閃回現象目前被認為反映的是血清素相關感覺處理迴路中持久的神經適應性改變，而非體內殘留的藥物本身，因此即使藥物早已完全從血液中清除，知覺方面的效果仍可能在之後不可預期地重新出現。"
+     }
     },
     {
      "en": "Inhalants (butane, paint thinner, glue, nitrous oxide): euphoria then drowsiness; can damage the nervous system and cause death; supportive care.",
-     "zh": "吸入劑（丁烷、油漆稀釋劑、膠水、笑氣）：先欣快後嗜睡；可損傷神經系統並致死；支持性照護。"
+     "zh": "吸入劑（丁烷、油漆稀釋劑、膠水、笑氣）：先欣快後嗜睡；可損傷神經系統並致死；支持性照護。",
+     "why": {
+      "en": "Inhalants are highly lipid-soluble and rapidly cross into fatty neural tissue, which explains both their fast onset and why chronic use is especially neurotoxic; sudden death can occur from cardiac dysrhythmia triggered by hypoxia or catecholamine sensitization, not only from direct organ damage.",
+      "zh": "吸入劑具高脂溶性，能迅速進入富含脂質的神經組織，這解釋了其作用起始快，也說明了為何長期使用對神經特別具毒性；猝死可能是由缺氧或兒茶酚胺敏感化所誘發的心律不整所致，而不只是直接的器官損傷。"
+     }
     },
     {
      "en": "Marijuana: heightened sensations, red eyes, dry mouth, increased appetite, tachycardia; long-term amotivation, memory loss, respiratory problems.",
-     "zh": "大麻：感覺增強、眼睛紅、口乾、食慾增加、心搏過速；長期使用導致動機缺乏、記憶喪失、呼吸問題。"
+     "zh": "大麻：感覺增強、眼睛紅、口乾、食慾增加、心搏過速；長期使用導致動機缺乏、記憶喪失、呼吸問題。",
+     "why": {
+      "en": "THC acts on cannabinoid receptors concentrated in reward and memory circuits (including the hippocampus), which is why acute effects include heightened sensation and appetite while chronic use tends to impair memory and motivation; smoked use also exposes the lungs to the same combustion byproducts as tobacco smoke, accounting for the respiratory problems.",
+      "zh": "THC 作用於集中分布在酬賞與記憶迴路（包括海馬迴）中的大麻素受體，這說明了急性作用包括感覺與食慾增強，而長期使用則傾向損害記憶與動機；吸食方式也使肺部暴露於與吸菸相同的燃燒產物，這正是呼吸問題的原因。"
+     }
     },
     {
      "en": "Club drugs (MDMA, GHB, methamphetamine, ketamine): hyperthermia, rhabdomyolysis, kidney failure, hepatotoxicity, psychosis, cardiovascular collapse. Nicotine: patches, inhalers, bupropion.",
-     "zh": "俱樂部藥物（MDMA、GHB、甲基安非他命、氯胺酮）：高體溫、橫紋肌溶解、腎衰竭、肝毒性、精神病、心血管衰竭。尼古丁：貼片、吸入器、bupropion。"
+     "zh": "俱樂部藥物（MDMA、GHB、甲基安非他命、氯胺酮）：高體溫、橫紋肌溶解、腎衰竭、肝毒性、精神病、心血管衰竭。尼古丁：貼片、吸入器、bupropion。",
+     "why": {
+      "en": "These drugs raise core body temperature and often drive increased physical activity, causing muscle breakdown (rhabdomyolysis); the resulting myoglobin release overwhelms and damages the kidneys, which is why hyperthermia and rhabdomyolysis cascade into kidney failure rather than occurring as separate, unrelated complications.",
+      "zh": "這類藥物會提高核心體溫，並常驅使身體活動量增加，導致肌肉分解（橫紋肌溶解）；隨之釋出的肌紅蛋白會使腎臟負荷過重並受損，這也是為什麼高體溫與橫紋肌溶解會進一步引發腎衰竭，而不是各自獨立、不相關的併發症。"
+     }
     }
    ],
    "pdf_pages": [
@@ -222,19 +330,35 @@
    "points": [
     {
      "en": "Withdrawal care: seizure precautions, hydration, hourly vital signs with cardiac monitoring, I&O, orientation, minimal stimuli, remove hazards, one-to-one if needed, drug screens (Box 67.6).",
-     "zh": "戒斷照護：癲癇預防、補水、每小時生命徵象與心臟監測、輸入輸出、定向、最少刺激、移除危險物、必要時一對一、藥物篩檢（方框 67.6）。"
+     "zh": "戒斷照護：癲癇預防、補水、每小時生命徵象與心臟監測、輸入輸出、定向、最少刺激、移除危險物、必要時一對一、藥物篩檢（方框 67.6）。",
+     "why": {
+      "en": "Cardiac monitoring is emphasized because several withdrawal syndromes (alcohol, stimulants) place major strain on the cardiovascular system through autonomic hyperactivity, so cardiac complications - not only seizures - are a leading cause of death during withdrawal.",
+      "zh": "特別強調心臟監測，是因為多種戒斷症候群（酒精、興奮劑）會透過自律神經過度活化使心血管系統承受重大負荷，因此心臟相關併發症——而不只是癲癇發作——是戒斷期間死亡的主要原因之一。"
+     }
     },
     {
      "en": "Be accepting, hold client accountable, set limits on manipulation, teach assertiveness, encourage groups and 12-step programs (AA, NA, Al-Anon, Alateen, Nar-Anon, halfway houses).",
-     "zh": "接納、要求客戶負責、對操弄設限、教導自我肯定、鼓勵團體與 12 步驟計畫（AA、NA、Al-Anon、Alateen、Nar-Anon、中途之家）。"
+     "zh": "接納、要求客戶負責、對操弄設限、教導自我肯定、鼓勵團體與 12 步驟計畫（AA、NA、Al-Anon、Alateen、Nar-Anon、中途之家）。",
+     "why": {
+      "en": "Firm, consistent limits counter the manipulation that substance use disorders tend to breed as a way of avoiding consequences, while accountability - without the enabling that codependency previously provided - reintroduces the natural consequences needed to motivate change.",
+      "zh": "堅定且一致的設限，可以對抗物質使用疾患常見的、用來逃避後果的操弄行為；而要求負責——在不再有共依附式縱容的情況下——則重新帶回了促使改變所需的自然後果。"
+     }
     },
     {
      "en": "Dual diagnosis: substance use can mask or trigger psychiatric illness; true separation requires sustained abstinence.",
-     "zh": "雙重診斷：物質使用可能掩蓋或誘發精神疾病；需持續戒斷才能區分。"
+     "zh": "雙重診斷：物質使用可能掩蓋或誘發精神疾病；需持續戒斷才能區分。",
+     "why": {
+      "en": "Intoxication and withdrawal themselves can produce psychiatric-like symptoms (depression, anxiety, psychosis), so a sustained sober baseline is needed before those symptoms can be reliably attributed to an independent psychiatric disorder rather than to the substance itself.",
+      "zh": "中毒與戒斷本身就可能產生類似精神疾病的症狀（憂鬱、焦慮、精神病），因此需要持續戒斷一段時間建立清醒基準，才能可靠地判斷這些症狀是獨立的精神疾病，而不是物質本身造成的。"
+     }
     },
     {
      "en": "Impaired nurse red flags: frequent unwitnessed wastage, giving maximum doses, clients with poor pain relief, always volunteering for narcotic keys, seeking low-supervision shifts. Nurses must report; recovery programs through the Board of Nursing.",
-     "zh": "受損護理師警訊：常見未被見證的丟棄藥物、報告給予最大劑量、病人止痛效果差、總是主動拿管制藥鑰匙、選擇少監督的班別。護理師有義務通報；可透過護理委員會的復健方案返回工作。"
+     "zh": "受損護理師警訊：常見未被見證的丟棄藥物、報告給予最大劑量、病人止痛效果差、總是主動拿管制藥鑰匙、選擇少監督的班別。護理師有義務通報；可透過護理委員會的復健方案返回工作。",
+     "why": {
+      "en": "These patterns reflect the structural opportunity and reduced oversight that drug diversion requires - easy uncontrolled access to narcotic keys, shifts with less supervision, unverified wastage - rather than being direct symptoms of substance use, which is why they are used as behavioral red flags before overt impairment appears.",
+      "zh": "這些模式反映的是藥物轉用所需的結構性機會與較少的監督——容易且未受控制地取得管制藥鑰匙、選擇監督較少的班別、未經驗證的藥物丟棄——而不是物質使用本身的直接症狀，這也是為什麼它們被當作明顯受損出現之前的行為警訊。"
+     }
     }
    ],
    "pdf_pages": [
