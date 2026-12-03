@@ -17,7 +17,11 @@
    "points": [
     {
      "en": "Mild: heightened perception, motivates learning. Moderate: narrowed focus, selective inattention, can still learn; tachycardia, sweating, mild tremor.",
-     "zh": "輕度：感知增強，促進學習。中度：注意力縮窄、選擇性忽略，仍可學習；心跳加快、流汗、輕微顫抖。"
+     "zh": "輕度：感知增強，促進學習。中度：注意力縮窄、選擇性忽略，仍可學習；心跳加快、流汗、輕微顫抖。",
+     "why": {
+      "en": "The same sympathetic (fight-or-flight) arousal that sharpens the senses and motivates learning at mild levels begins, as it intensifies, to pull attention away from everything except the perceived threat — which is why moderate anxiety starts to narrow focus and cause selective inattention even though learning is still possible.",
+      "zh": "輕度焦慮時，交感神經（戰或逃）激發會讓感官更敏銳並促進學習；而當這股激發程度加重，就會開始把注意力從其他事物抽離、只聚焦於感知到的威脅——這正是為何中度焦慮會出現注意力縮窄與選擇性忽略，但仍保有學習能力。"
+     }
     },
     {
      "en": "Severe: very narrow field, scattered details, no learning or problem-solving; sympathetic symptoms, hyperventilation; needs direction.",
@@ -25,11 +29,19 @@
     },
     {
      "en": "Panic: terror, disorganization, distorted reality, cannot communicate; prolonged panic can cause exhaustion.",
-     "zh": "恐慌：恐懼、思緒紊亂、扭曲現實、無法溝通；持續太久可致衰竭。"
+     "zh": "恐慌：恐懼、思緒紊亂、扭曲現實、無法溝通；持續太久可致衰竭。",
+     "why": {
+      "en": "Panic floods the body with catecholamines and often triggers hyperventilation; if this extreme physiological surge is sustained rather than resolving quickly, the resulting cardiovascular strain and oxygen imbalance can exhaust the body's reserves.",
+      "zh": "恐慌會使體內大量釋放兒茶酚胺，並常引發換氣過度；若這種極端的生理激發持續未能緩解，隨之而來的心血管負荷與氧氣失衡會耗盡身體的儲備能力。"
+     }
     },
     {
      "en": "First action: decrease stimuli and provide a calm, quiet environment; recognize anxiety, establish trust, protect the client, do not criticize coping, do not force anxiety-provoking situations.",
-     "zh": "首要措施：減少刺激並提供平靜安靜環境；辨識焦慮、建立信任、保護客戶、不批評因應方式、不強迫面對引發焦慮的情境。"
+     "zh": "首要措施：減少刺激並提供平靜安靜環境；辨識焦慮、建立信任、保護客戶、不批評因應方式、不強迫面對引發焦慮的情境。",
+     "why": {
+      "en": "An anxious client's attention is already narrowed and overloaded, so removing competing sensory input frees up what limited cognitive capacity remains, making it possible for the client to reorient and for the nurse to begin building trust before attempting any teaching or problem-solving.",
+      "zh": "焦慮客戶的注意力已經縮窄且超載，因此減少額外的感官刺激能釋放出所剩有限的認知資源，讓客戶有機會重新定向，也讓護理師能在嘗試衛教或解決問題之前先建立信任。"
+     }
     },
     {
      "en": "Mild-moderate: identify source, talk, problem-solve, gross motor exercise. Severe-panic: stay with client, calm low-pitched voice, short simple statements, walk with the client, medications as prescribed.",
@@ -49,15 +61,27 @@
    "points": [
     {
      "en": "GAD: excessive worry on most days for 6 months or more with 3+ symptoms (restless, easily tired, poor concentration, irritable, muscle tension, sleep problems), not due to substances or medical cause (Box 66.1).",
-     "zh": "GAD：多數日子過度擔憂達 6 個月以上，並有 3 項以上症狀（坐立不安、易疲倦、注意力差、易怒、肌肉緊繃、睡眠問題），且非物質或醫療因素所致（方框 66.1）。"
+     "zh": "GAD：多數日子過度擔憂達 6 個月以上，並有 3 項以上症狀（坐立不安、易疲倦、注意力差、易怒、肌肉緊繃、睡眠問題），且非物質或醫療因素所致（方框 66.1）。",
+     "why": {
+      "en": "Because the worry in GAD is chronic and not tied to one specific trigger, the autonomic nervous system stays in a low-grade, sustained state of activation rather than brief spikes — this ongoing activation is what produces the physical symptoms of muscle tension, fatigue, and disrupted sleep.",
+      "zh": "由於 GAD 的擔憂是長期性的，並非針對單一特定誘因，自律神經系統因此持續處於低程度但持久的激發狀態，而非短暫的高峰——這種持續激發正是造成肌肉緊繃、疲倦與睡眠中斷等身體症狀的原因。"
+     }
     },
     {
      "en": "Panic attack: sudden intense dread lasting about 5-30 minutes with choking sensation, pounding heart, chest pain, dizziness, paresthesias, fear of dying.",
-     "zh": "恐慌發作：突發強烈恐懼約 5–30 分鐘，伴窒息感、心悸、胸痛、頭暈、麻木、瀕死恐懼。"
+     "zh": "恐慌發作：突發強烈恐懼約 5–30 分鐘，伴窒息感、心悸、胸痛、頭暈、麻木、瀕死恐懼。",
+     "why": {
+      "en": "Most of these symptoms trace back to the sympathetic surge and the hyperventilation it triggers: rapid, shallow breathing lowers blood carbon dioxide, which narrows blood vessels and alters blood pH enough to cause dizziness and tingling (paresthesias), while the pounding heart and chest tightness come directly from the adrenaline-driven fight-or-flight response — together convincing the person something catastrophic, like a heart attack, is happening.",
+      "zh": "這些症狀大多源自交感神經激發及其引發的換氣過度：快而淺的呼吸會降低血中二氧化碳，使血管收縮並改變血液酸鹼度，足以造成頭暈與麻木感（感覺異常）；而心悸與胸悶則直接來自腎上腺素驅動的戰或逃反應——兩者加起來讓人深信自己正遭遇如心臟病發般的重大危機。"
+     }
     },
     {
      "en": "Stay with the client, treat physical symptoms, use cognitive restructuring to replace distorted thoughts, give antianxiety drugs if prescribed.",
-     "zh": "陪伴客戶、處理身體症狀、用認知重建取代扭曲想法、依醫囑給抗焦慮藥。"
+     "zh": "陪伴客戶、處理身體症狀、用認知重建取代扭曲想法、依醫囑給抗焦慮藥。",
+     "why": {
+      "en": "Panic attacks are often maintained by catastrophically misinterpreting normal bodily sensations (e.g., mistaking a pounding heart for a heart attack), which escalates fear and intensifies the physical response; cognitive restructuring interrupts this cycle by replacing the catastrophic interpretation with a more realistic one.",
+      "zh": "恐慌發作常因對正常身體感覺的災難性誤解而持續惡化（例如把心悸誤認為心臟病發），這會加劇恐懼並使生理反應更強烈；認知重建透過以較符合現實的解讀取代災難性想法，來打斷這個惡性循環。"
+     }
     }
    ],
    "pdf_pages": [
@@ -73,11 +97,19 @@
    "points": [
     {
      "en": "PTSD follows trauma (disaster, combat, assault, abuse): re-experiencing (flashbacks, nightmares), avoidance, hyperarousal (startle, hypervigilance, irritability), guilt, detachment.",
-     "zh": "PTSD 發生於創傷後（災難、戰爭、暴力、虐待）：再經歷（閃回、夢魘）、迴避、過度警覺（驚嚇反應、警戒、易怒）、罪惡感、疏離。"
+     "zh": "PTSD 發生於創傷後（災難、戰爭、暴力、虐待）：再經歷（閃回、夢魘）、迴避、過度警覺（驚嚇反應、警戒、易怒）、罪惡感、疏離。",
+     "why": {
+      "en": "These symptom clusters are thought to reflect a nervous system that remains sensitized after trauma: intrusive flashbacks occur because the traumatic memory was never fully processed and gets triggered by reminders, hyperarousal reflects a fight-or-flight response left switched on, and avoidance develops as a learned way to prevent that re-triggering.",
+      "zh": "這些症狀群被認為反映創傷後持續處於敏感化狀態的神經系統：侵入性閃回的發生是因為創傷記憶未能完全被處理，一旦遇到提醒物就會被觸發；過度警覺反映戰或逃反應持續處於開啟狀態；而迴避行為則是為避免再次被觸發而學習到的應對方式。"
+     }
     },
     {
      "en": "During a flashback: ensure safety, stay calm, reassure that the client is safe, do not startle. Monitor suicide risk, teach stress management, include family and support groups.",
-     "zh": "閃回時：確保安全、保持冷靜、告知客戶安全、避免驚嚇。監測自殺風險、教導壓力管理、納入家屬與支持團體。"
+     "zh": "閃回時：確保安全、保持冷靜、告知客戶安全、避免驚嚇。監測自殺風險、教導壓力管理、納入家屬與支持團體。",
+     "why": {
+      "en": "During a flashback the client's nervous system is reacting as if the trauma were happening again in the present moment, so a sudden or startling approach can be processed as a new threat and intensify the hyperarousal response, whereas calm reassurance helps the nervous system register that the present is actually safe.",
+      "zh": "閃回發生時，客戶的神經系統反應就如同創傷正在當下重新發生，因此突然或令人驚嚇的接觸方式可能被解讀為新的威脅，加劇過度警覺反應；而平穩的安撫有助於讓神經系統辨識出當下其實是安全的。"
+     }
     },
     {
      "en": "Evidence-based treatments: medication, CBT, prolonged exposure, EMDR.",
@@ -85,11 +117,19 @@
     },
     {
      "en": "Trauma-informed care asks 'what happened to you?' rather than 'what is wrong with you?'; avoid restraints/coercion, collaborate, peer support, empowerment, cultural respect.",
-     "zh": "創傷知情照護問的是「你經歷了什麼？」而非「你哪裡不對勁？」；避免約束與強制，強調合作、同儕支持、賦權與文化尊重。"
+     "zh": "創傷知情照護問的是「你經歷了什麼？」而非「你哪裡不對勁？」；避免約束與強制，強調合作、同儕支持、賦權與文化尊重。",
+     "why": {
+      "en": "Framing symptoms as an understandable response to what happened, rather than as a personal defect, reduces the shame that often keeps trauma survivors from engaging in care, and avoiding restraints or coercive practices matters because those measures can recreate the powerlessness of the original trauma and retraumatize the client.",
+      "zh": "將症狀理解為對過去經歷的合理反應，而非個人的缺陷，能減少創傷倖存者常有的羞愧感，使其更願意接受照護；而避免約束或強制手段，是因為這類措施可能重現原始創傷中的無力感，造成二次創傷。"
+     }
     },
     {
      "en": "Moral injury: distress from acts that violate one's moral beliefs (guilt, shame, disgust, anger, inability to self-forgive); not currently a mental disorder; fear-based hyperarousal is not characteristic. Assess depression and self-harm first; use nonjudgmental approach, group therapy, cognitive processing therapy.",
-     "zh": "道德傷害：因違背自身道德信念的行為而痛苦（罪惡感、羞愧、厭惡、憤怒、無法自我原諒）；目前不屬精神疾病；恐懼性過度警覺不是其特徵。優先評估憂鬱與自傷；採不批判態度、團體治療、認知處理治療。"
+     "zh": "道德傷害：因違背自身道德信念的行為而痛苦（罪惡感、羞愧、厭惡、憤怒、無法自我原諒）；目前不屬精神疾病；恐懼性過度警覺不是其特徵。優先評估憂鬱與自傷；採不批判態度、團體治療、認知處理治療。",
+     "why": {
+      "en": "Because moral injury arises from a person's own actions or failures conflicting with their moral code, rather than from an external threat that triggers a fear response, its dominant emotions are guilt and shame rather than the fear-based hyperarousal seen in PTSD — which is why that hyperarousal pattern is not considered characteristic of moral injury.",
+      "zh": "由於道德傷害源自個人自身的行為或未能阻止某事，與自己的道德信念相衝突，而非來自引發恐懼反應的外在威脅，因此其主要情緒是罪惡感與羞愧，而非 PTSD 常見的恐懼性過度警覺——這正是為何該過度警覺型態不被視為道德傷害的特徵。"
+     }
     }
    ],
    "pdf_pages": [
@@ -105,11 +145,19 @@
    "points": [
     {
      "en": "Specific phobia: irrational fear with avoidance; stay with the client, never force contact; teach relaxation; gradual desensitization (Box 66.2).",
-     "zh": "特定畏懼症：非理性恐懼並迴避；陪伴、絕不強迫接觸；教導放鬆；漸進式減敏（方框 66.2）。"
+     "zh": "特定畏懼症：非理性恐懼並迴避；陪伴、絕不強迫接觸；教導放鬆；漸進式減敏（方框 66.2）。",
+     "why": {
+      "en": "Avoidance persists because it immediately relieves the anxiety the feared object triggers, which negatively reinforces avoiding it again next time; forcing contact spikes anxiety to overwhelming levels and can worsen the fear, whereas gradual desensitization pairs small, tolerable exposures with relaxation so the fear response extinguishes step by step.",
+      "zh": "迴避行為之所以持續存在，是因為它能立即緩解害怕對象引發的焦慮，形成負增強，使個案下次更傾向再次迴避；強迫接觸會讓焦慮瞬間飆升至難以承受，甚至使恐懼加重，而漸進式減敏則是將小而可承受的暴露與放鬆技巧配對，讓恐懼反應逐步消退。"
+     }
     },
     {
      "en": "OCD: obsessions (intrusive thoughts) and compulsions (rituals) that reduce anxiety. Do not interrupt rituals unless unsafe; allow time, set limits, schedule distractions, written contract, reinforce non-ritual behavior (Box 66.3).",
-     "zh": "強迫症：強迫思考（侵入性想法）與強迫行為（儀式）以降低焦慮。除非危險否則不打斷儀式；給予時間、設限、安排分散活動、書面契約、強化非儀式行為（方框 66.3）。"
+     "zh": "強迫症：強迫思考（侵入性想法）與強迫行為（儀式）以降低焦慮。除非危險否則不打斷儀式；給予時間、設限、安排分散活動、書面契約、強化非儀式行為（方框 66.3）。",
+     "why": {
+      "en": "Compulsive rituals persist because completing them briefly relieves the anxiety the obsession generates, which negatively reinforces the ritual each time it is performed; interrupting a ritual mid-performance removes that relief without resolving the underlying anxiety, which is why it can spike distress rather than calm it.",
+      "zh": "強迫儀式之所以持續存在，是因為完成儀式能短暫緩解強迫思考所引發的焦慮，形成負增強，使每次執行都更強化該儀式；若在儀式進行中打斷，會移除那份緩解卻未能解決根本焦慮，因此反而可能使痛苦加劇而非平息。"
+     }
     },
     {
      "en": "Related: hoarding, skin-picking, trichotillomania.",
@@ -117,15 +165,27 @@
     },
     {
      "en": "Somatic symptom disorder: physical complaints without findings, anxiety redirected into body, secondary gain. Allow a limited time to discuss complaints, do not reinforce them, assess any new complaint, explore anxiety.",
-     "zh": "身體症狀疾患：無器質證據的身體不適，焦慮轉移至身體，有次級獲益。限定時間討論不適、不強化症狀、評估任何新主訴、探索焦慮。"
+     "zh": "身體症狀疾患：無器質證據的身體不適，焦慮轉移至身體，有次級獲益。限定時間討論不適、不強化症狀、評估任何新主訴、探索焦慮。",
+     "why": {
+      "en": "Because the physical complaints serve an unconscious function of channeling anxiety into the body and may bring secondary gains like attention or relief from responsibilities, giving the complaints unlimited attention can unintentionally reinforce them, which is why nurses limit (rather than eliminate) time spent discussing them while still assessing any genuinely new symptom.",
+      "zh": "由於這些身體不適承擔著將焦慮轉移到身體上的潛意識功能，並可能帶來次級獲益（例如獲得關注或減少責任），若給予這些主訴無限的關注，可能在不自覺間強化症狀，這正是為何護理師要限制（而非完全禁止）討論這些不適的時間，同時仍須評估任何真正新出現的症狀。"
+     }
     },
     {
      "en": "Conversion disorder: sudden neurological deficit (blindness, paralysis, mutism) without organic cause, 'la belle indifference'; symptoms reduce anxiety; rule out physical causes first.",
-     "zh": "轉化症：突發神經功能缺損（失明、癱瘓、失語）但無器質原因，常有「泰然漠視」；症狀可減輕焦慮；須先排除生理原因。"
+     "zh": "轉化症：突發神經功能缺損（失明、癱瘓、失語）但無器質原因，常有「泰然漠視」；症狀可減輕焦慮；須先排除生理原因。",
+     "why": {
+      "en": "Because the symptom itself is what resolves the underlying psychological conflict, the client often shows little emotional concern about a deficit that would normally be distressing ('la belle indifference') — this striking lack of concern, paired with no organic findings, is also why genuine neurological disease must be ruled out first rather than assumed.",
+      "zh": "由於症狀本身正是用來緩解內在心理衝突的方式，個案常對原本該令人痛苦的功能缺損表現出異常的無所謂（「泰然漠視」）——這種明顯缺乏情緒反應、又查無器質性發現的情況，正是為何必須先排除真正的神經系統疾病，而非直接假定是轉化症。"
+     }
     },
     {
      "en": "Dissociative disorders: DID (host and alters, sudden switching), dissociative amnesia (localized, selective, generalized), depersonalization/derealization (reality testing intact). Orient, build trust, simple routines, let client set pace.",
-     "zh": "解離疾患：DID（主人格與次人格，突然轉換）、解離性失憶（局部、選擇性、廣泛性）、人格解體/現實解體（現實感仍完整）。給予定向、建立信任、簡單作息、依客戶步調進行。"
+     "zh": "解離疾患：DID（主人格與次人格，突然轉換）、解離性失憶（局部、選擇性、廣泛性）、人格解體/現實解體（現實感仍完整）。給予定向、建立信任、簡單作息、依客戶步調進行。",
+     "why": {
+      "en": "Dissociation is thought to function as a psychological escape from awareness of experience too overwhelming to process, which is why these disorders are so strongly linked to severe or prolonged trauma — the mind separates off the unbearable memories, identity states, or sense of self rather than integrating them, which also explains why reality testing can remain intact even though memory or identity is disrupted.",
+      "zh": "解離被認為是一種心理上逃避意識覺察的機制，用以應對難以承受、無法處理的經驗，這也是為何這類疾患與嚴重或長期創傷有強烈關聯——心智選擇將無法承受的記憶、身分狀態或自我感切割開來，而非加以整合，這也說明了為何即使記憶或身分受到干擾，現實感仍可能保持完整。"
+     }
     }
    ],
    "pdf_pages": [
@@ -142,23 +202,43 @@
    "points": [
     {
      "en": "Types: bipolar I (mania to depression), bipolar II (hypomania plus severe depression), cyclothymic, mixed features.",
-     "zh": "類型：雙相 I 型（躁症到憂鬱）、II 型（輕躁加重度憂鬱）、循環性情感疾患、混合特徵。"
+     "zh": "類型：雙相 I 型（躁症到憂鬱）、II 型（輕躁加重度憂鬱）、循環性情感疾患、混合特徵。",
+     "why": {
+      "en": "These subtypes are generally understood as points on a single spectrum of mood-regulation dysfunction rather than separate illnesses — what differs is the severity and duration of the mood swings, not the basic pattern; the underlying mechanism behind why mood cycles between poles at all is still not fully understood, though it is thought to involve dysregulation of the brain circuits and neurotransmitter systems (e.g., monoamines) that control mood and circadian rhythm.",
+      "zh": "這些亞型通常被理解為同一種情緒調節失調光譜上的不同程度，而非各自獨立的疾病——差異在於情緒波動的嚴重度與持續時間，而非基本型態；至於情緒為何會在兩極之間循環，其確切機制目前尚未完全明瞭，但被認為與調控情緒及生理時鐘的腦部迴路與神經傳導物質系統（如單胺類）失調有關。"
+     }
     },
     {
      "en": "Lithium: toxic, needs regular serum level monitoring; keep sodium intake steady and fluids 2-3 L/day. Atypical antipsychotics also used; avoid antianxiety agents if substance abuse history.",
-     "zh": "鋰鹽：有毒性，需定期監測血中濃度；維持穩定鈉攝取與每日 2–3 公升水分。亦使用非典型抗精神病藥；有物質濫用史者避免抗焦慮藥。"
+     "zh": "鋰鹽：有毒性，需定期監測血中濃度；維持穩定鈉攝取與每日 2–3 公升水分。亦使用非典型抗精神病藥；有物質濫用史者避免抗焦慮藥。",
+     "why": {
+      "en": "Lithium has a narrow therapeutic index, so toxic levels sit only slightly above effective ones; because the kidney handles lithium much like sodium, dehydration or low sodium intake causes the kidney to reabsorb more lithium along with sodium, concentrating it to toxic levels — which is why steady sodium and adequate daily fluid intake are essential safeguards.",
+      "zh": "鋰鹽的治療安全範圍很窄，中毒劑量只比有效劑量高出一點；由於腎臟處理鋰鹽的方式與處理鈉相近，脫水或鈉攝取不足會使腎臟連同鈉一起重吸收更多鋰，使血中濃度濃縮至中毒程度——這正是為何穩定的鈉攝取與每日足夠水分攝取是必要的防護措施。"
+     }
     },
     {
      "en": "Mania signs: flight of ideas, pressured speech, grandiosity, little sleep, excessive spending, distractibility, euphoria/irritability (Box 66.5).",
-     "zh": "躁症表現：意念飛躍、言語急迫、誇大、睡眠極少、過度消費、分心、欣快或易怒（方框 66.5）。"
+     "zh": "躁症表現：意念飛躍、言語急迫、誇大、睡眠極少、過度消費、分心、欣快或易怒（方框 66.5）。",
+     "why": {
+      "en": "Mania is thought to involve dysregulated dopamine and norepinephrine activity that drives excessive goal-directed energy and reward-seeking; this same surge is what produces racing thoughts, pressured speech, and grandiosity, while also suppressing the normal fatigue and hunger signals that would otherwise force the person to sleep or eat.",
+      "zh": "躁症被認為與多巴胺及正腎上腺素活性失調有關，這會驅動過度的目標導向活動與尋求獎賞的行為；同樣的這股激發正是造成意念飛躍、言語急迫與誇大想法的原因，同時也壓抑了原本會促使人去睡眠或進食的疲倦與飢餓訊號。"
+     }
     },
     {
      "en": "Interventions: safety first, low stimulation, private room, short calm interactions, do not argue, redirect grandiosity, high-calorie finger foods, rest, solitary or gross-motor non-competitive activities, set limits.",
-     "zh": "處置：安全為先、低刺激、單人房、簡短平穩互動、不爭辯、轉移誇大想法、高熱量手指食物、休息、獨自或非競爭性大肌肉活動、設限。"
+     "zh": "處置：安全為先、低刺激、單人房、簡短平穩互動、不爭辯、轉移誇大想法、高熱量手指食物、休息、獨自或非競爭性大肌肉活動、設限。",
+     "why": {
+      "en": "Because a manic client's attention is already pulled toward every available stimulus, adding more input (noise, competing activities, group settings) feeds rather than calms the hyperactive state, which is why low-stimulation, brief, solitary activities are preferred — and high-calorie finger foods address the fact that the client is often too agitated and distractible to sit through a full meal.",
+      "zh": "由於躁症客戶的注意力已被各種可得的刺激牽引，增加更多刺激（噪音、競爭性活動、團體場合）只會助長而非安撫其過度活躍狀態，這正是為何偏好低刺激、簡短且獨自進行的活動——而高熱量手指食物則是因應客戶常因躁動與易分心而無法安坐完成一整份餐點。"
+     }
     },
     {
      "en": "Manipulation: clear consistent limits, nonpunitive follow-through, avoid power struggles. Aggression: de-escalation, respect space, calm assertive tone (Box 66.6).",
-     "zh": "操弄行為：清楚一致的限制、非懲罰性執行、避免權力鬥爭。攻擊行為：降級技巧、尊重個人空間、平穩而果斷的語氣（方框 66.6）。"
+     "zh": "操弄行為：清楚一致的限制、非懲罰性執行、避免權力鬥爭。攻擊行為：降級技巧、尊重個人空間、平穩而果斷的語氣（方框 66.6）。",
+     "why": {
+      "en": "Manic clients typically test limits impulsively rather than through calculated manipulation, so clear, predictable, nonpunitive limits remove the inconsistency that would otherwise invite testing and escalation, while engaging in a power struggle only gives the behavior the reaction it is seeking and intensifies it.",
+      "zh": "躁症客戶通常是出於衝動而試探界限，而非經過算計的操弄，因此清楚、可預期且非懲罰性的限制能消除原本會引發試探與升級的不一致性；而陷入權力鬥爭只會給予該行為所尋求的回應，使其更加惡化。"
+     }
     }
    ],
    "pdf_pages": [
@@ -175,23 +255,43 @@
    "points": [
     {
      "en": "Major depression: depressed mood or anhedonia plus changes in appetite/weight, sleep, energy, concentration, worthlessness/guilt, thoughts of death for most days; rule out hypothyroidism and substances.",
-     "zh": "重度憂鬱：多數日子出現情緒低落或失去興趣，加上食慾/體重、睡眠、精力、專注力改變、無價值感/罪惡感、死亡念頭；須排除甲狀腺低下與物質。"
+     "zh": "重度憂鬱：多數日子出現情緒低落或失去興趣，加上食慾/體重、睡眠、精力、專注力改變、無價值感/罪惡感、死亡念頭；須排除甲狀腺低下與物質。",
+     "why": {
+      "en": "Hypothyroidism and certain substances must be ruled out because low thyroid hormone slows metabolism and neurotransmission throughout the body and brain, producing fatigue, low mood, and poor concentration that can closely mimic major depression — treating the underlying medical cause, rather than the mood symptoms alone, resolves a presentation that looks psychiatric but is physiological.",
+      "zh": "必須先排除甲狀腺低下與特定物質的影響，因為甲狀腺素不足會使全身與腦部的代謝及神經傳導變慢，產生疲倦、情緒低落與專注力下降等表現，與重度憂鬱極為相似——若能找出並治療這個生理上的根本原因，而非只處理情緒症狀，就能解決這種看似精神疾病、實為生理問題的表現。"
+     }
     },
     {
      "en": "Ask directly about self-harm. Suicide plan: one-to-one supervision, remove harmful objects. If an antidepressant begins to lift energy, watch closely - the client may now have energy to act.",
-     "zh": "直接詢問自傷念頭。有自殺計畫：一對一監視、移除危險物品。抗憂鬱藥開始增加精力時要密切觀察——客戶可能有力氣執行自殺。"
+     "zh": "直接詢問自傷念頭。有自殺計畫：一對一監視、移除危險物品。抗憂鬱藥開始增加精力時要密切觀察——客戶可能有力氣執行自殺。",
+     "why": {
+      "en": "Antidepressants often restore energy and motivation before mood fully improves, so a client who was previously too lethargic to act on suicidal thoughts may, early in treatment, gain just enough drive to carry out a plan they still hold — this mismatch between rising energy and still-low mood is exactly why increased energy is treated as a warning sign rather than reassurance.",
+      "zh": "抗憂鬱藥常在情緒完全改善之前就先恢復精力與動機，因此原本因過於無力而無法採取行動的客戶，在治療初期可能剛好獲得足以執行自殺計畫的體力——這種精力回升卻情緒仍低落之間的落差，正是為何精力增加被視為警訊，而非好轉的徵兆。"
+     }
     },
     {
      "en": "Depression care: structured, achievable, simple activities, begin one-to-one then small groups, stay with client at meals, monitor hygiene, sleep, nutrition (Box 66.7).",
-     "zh": "憂鬱症照護：結構化、可達成的簡單活動，先一對一再進入小團體，用餐陪伴，監測衛生、睡眠與營養（方框 66.7）。"
+     "zh": "憂鬱症照護：結構化、可達成的簡單活動，先一對一再進入小團體，用餐陪伴，監測衛生、睡眠與營養（方框 66.7）。",
+     "why": {
+      "en": "Starting with simple, achievable tasks and one-to-one contact before small groups builds small successes without the risk of failure or overstimulation that a depressed client's low energy and self-esteem could not yet tolerate, gradually rebuilding confidence before asking the client to manage more complex social demands.",
+      "zh": "從簡單、可達成的任務與一對一接觸開始，再逐步進入小團體，能在不造成失敗或過度刺激的風險下累積小小的成功經驗——這類風險是憂鬱客戶目前低落的精力與自我價值感尚無法承受的，待信心逐步重建後，才要求客戶應付更複雜的社交需求。"
+     }
     },
     {
      "en": "ECT: for severe/psychotic depression, suicidal, catatonia, treatment-resistant mania; course of 6-12 treatments every 2-5 days. Needs informed consent, NPO (after midnight or at least 4 h), void, remove dentures/hairpins/lenses.",
-     "zh": "ECT：用於重度/精神病性憂鬱、自殺、僵直症、難治性躁症；療程 6–12 次、每 2–5 天一次。需知情同意、禁食（午夜後或至少 4 小時）、排尿、取下假牙/髮夾/隱形眼鏡。"
+     "zh": "ECT：用於重度/精神病性憂鬱、自殺、僵直症、難治性躁症；療程 6–12 次、每 2–5 天一次。需知情同意、禁食（午夜後或至少 4 小時）、排尿、取下假牙/髮夾/隱形眼鏡。",
+     "why": {
+      "en": "ECT's exact mechanism is not fully understood, but the induced seizure is thought to rapidly increase neurotransmitter availability and trigger neuroplastic changes, producing improvement much faster than the weeks typically needed for standard antidepressants to take effect — which is why it is reserved for situations too severe or urgent to wait, such as active suicidality, catatonia, psychotic depression, or mania resistant to medication. NPO status and removal of dentures/hairpins/lenses are precautions against aspiration and injury during the brief general anesthesia and seizure.",
+      "zh": "ECT 確切的作用機制尚未完全明瞭，但誘發的痙攣被認為能迅速提升神經傳導物質的可利用量並促發神經可塑性改變，其改善速度遠快於傳統抗憂鬱藥通常需要數週才能見效——這正是為何它保留給過於嚴重或緊急、無法等待的情況，例如正處於自殺風險、僵直症、精神病性憂鬱，或對藥物治療無效的躁症。禁食與移除假牙、髮夾、隱形眼鏡，則是為預防短暫全身麻醉與痙攣期間發生吸入或受傷。"
+     }
     },
     {
      "en": "During ECT: anesthetic and muscle relaxant, oxygen, bite guard, seizure 15-70 seconds. After: recovery area with suction/O2, orient the client, expect confusion and short-term memory loss. Risk clients: recent MI, stroke, intracranial mass.",
-     "zh": "ECT 進行中：麻醉與肌肉鬆弛劑、給氧、咬合器、痙攣 15–70 秒。術後：於備有抽吸與氧氣的恢復區，持續定向，預期意識混亂與短期記憶喪失。高風險：近期心肌梗塞、中風、顱內腫塊。"
+     "zh": "ECT 進行中：麻醉與肌肉鬆弛劑、給氧、咬合器、痙攣 15–70 秒。術後：於備有抽吸與氧氣的恢復區，持續定向，預期意識混亂與短期記憶喪失。高風險：近期心肌梗塞、中風、顱內腫塊。",
+     "why": {
+      "en": "The muscle relaxant prevents the seizure's motor activity from causing fractures or dislocations, while the bite guard protects against tongue or jaw injury; the transient confusion and short-term memory loss afterward reflect temporary disruption of hippocampal and cortical activity by the seizure and anesthesia, which typically resolves as the brain recovers. Recent MI, stroke, or an intracranial mass make ECT riskier because the procedure transiently raises heart rate, blood pressure, and intracranial pressure during the induced seizure.",
+      "zh": "肌肉鬆弛劑可防止痙攣期間的動作活動造成骨折或脫位，咬合器則用於保護舌頭或下顎避免受傷；術後出現的暫時性意識混亂與短期記憶喪失，反映痙攣與麻醉對海馬迴及皮質功能造成的暫時性干擾，通常會隨腦部恢復而改善。近期心肌梗塞、中風或顱內腫塊會使 ECT 風險增加，是因為該療程在誘發痙攣時會暫時升高心率、血壓與顱內壓。"
+     }
     }
    ],
    "pdf_pages": [
@@ -208,7 +308,11 @@
    "points": [
     {
      "en": "Symptom domains: positive (hallucinations, delusions, disorganized speech, bizarre behavior), negative (blunted affect, anhedonia, avolition, alogia), cognitive, mood (Fig. 66.1).",
-     "zh": "症狀向度：陽性（幻覺、妄想、語言紊亂、怪異行為）、陰性（情感鈍化、失樂症、動機缺乏、言語貧乏）、認知、情緒（圖 66.1）。"
+     "zh": "症狀向度：陽性（幻覺、妄想、語言紊亂、怪異行為）、陰性（情感鈍化、失樂症、動機缺乏、言語貧乏）、認知、情緒（圖 66.1）。",
+     "why": {
+      "en": "Positive symptoms are thought to reflect excess or dysregulated dopamine activity in pathways that generate experience, which is why they 'add' something not normally present (hallucinations, delusions); negative symptoms are thought to reflect underactivity in pathways supporting motivation, affect, and speech, which is why they instead represent a 'loss' of normal function.",
+      "zh": "陽性症狀被認為反映負責產生經驗的腦部路徑中多巴胺活性過高或失調，因此會「多出」原本不該存在的東西（幻覺、妄想）；陰性症狀則被認為反映支持動機、情感與言語表現的路徑活性低下，因此表現為正常功能的「喪失」。"
+     }
     },
     {
      "en": "Motor: catatonic posturing/excitement, waxy flexibility, echopraxia. Thought: loose associations, thought blocking, neologisms, word salad, echolalia, clang association (Boxes 66.9, 66.10, 66.13).",
@@ -216,15 +320,27 @@
     },
     {
      "en": "Delusions: reference, persecution, grandeur, somatic. Do not argue or try to convince; express feelings; reality-based topics; validate real parts (Box 66.11).",
-     "zh": "妄想：關係、被害、誇大、身體妄想。不爭辯或說服；表達感受；談現實話題；肯定真實部分（方框 66.11）。"
+     "zh": "妄想：關係、被害、誇大、身體妄想。不爭辯或說服；表達感受；談現實話題；肯定真實部分（方框 66.11）。",
+     "why": {
+      "en": "Delusions are fixed false beliefs the client's mind has already accepted as reality, so they are not responsive to logical argument the way an ordinary mistaken idea would be; directly confronting a delusion tends to increase distrust and can make the client cling to it more firmly, whereas acknowledging the client's underlying feelings keeps the relationship intact without agreeing with the false content.",
+      "zh": "妄想是個案心智已經接受為真的固定錯誤信念，因此不像一般的誤解那樣會被邏輯論證所動搖；直接與妄想爭辯往往會增加不信任感，甚至使個案更加堅信不疑，而肯定個案背後真實的感受，則能維持治療關係，同時不需認同其錯誤的內容。"
+     }
     },
     {
      "en": "Hallucinations: ask directly, do not treat as real or deny the experience, reduce stimuli, concrete activity, avoid touch; safety first - check for command hallucinations (Box 66.12).",
-     "zh": "幻覺：直接詢問、不當作真實也不否定經驗、降低刺激、安排具體活動、避免碰觸；安全為先——確認是否有命令式幻覺（方框 66.12）。"
+     "zh": "幻覺：直接詢問、不當作真實也不否定經驗、降低刺激、安排具體活動、避免碰觸；安全為先——確認是否有命令式幻覺（方框 66.12）。",
+     "why": {
+      "en": "Because a hallucination is the brain generating a full sensory experience without any external stimulus, it feels completely real to the client, so flatly denying it can damage trust; checking specifically for command hallucinations matters because, unlike simple perceptual hallucinations, these directly instruct the client to harm self or others and therefore carry an immediate safety risk.",
+      "zh": "由於幻覺是大腦在沒有外界刺激的情況下產生的完整感官體驗，對個案而言感覺完全真實，因此直接否定其經驗可能破壞信任；特別確認是否有命令式幻覺，是因為與單純的知覺性幻覺不同，命令式幻覺會直接指示個案傷害自己或他人，因而帶有立即的安全風險。"
+     }
     },
     {
      "en": "Care: safe, simple, structured routine; brief frequent contact; do not whisper; tell client when leaving; initially no choices; monitor suicide risk; withdrawn/catatonic clients: sit quietly with open-ended questions (Box 66.14).",
-     "zh": "照護：安全、簡單、有結構的作息；簡短頻繁接觸；不要耳語；離開時告知；初期不提供選擇；監測自殺風險；退縮/僵直者：安靜陪坐並使用開放式問句（方框 66.14）。"
+     "zh": "照護：安全、簡單、有結構的作息；簡短頻繁接觸；不要耳語；離開時告知；初期不提供選擇；監測自殺風險；退縮/僵直者：安靜陪坐並使用開放式問句（方框 66.14）。",
+     "why": {
+      "en": "Telling the client before leaving, and avoiding whispering, matter because a client with impaired reality testing and trust can easily interpret an unexplained absence or an unheard conversation as confirmation of a threat or conspiracy, so predictability and transparency reduce the raw material available for delusional or paranoid interpretation.",
+      "zh": "離開前先告知個案、並避免耳語，是因為現實感與信任感受損的個案，很容易將未說明的離開或聽不清的對話解讀為威脅或陰謀的證據，因此可預期性與透明度能減少被妄想或猜疑解讀的素材。"
+     }
     }
    ],
    "pdf_pages": [
@@ -242,15 +358,27 @@
    "points": [
     {
      "en": "Inflexible maladaptive patterns, reality testing usually intact but poor insight; impulsivity, acting out, impaired judgment and relationships.",
-     "zh": "僵化不適應的模式，現實感通常完整但缺乏病識感；衝動、行動化、判斷與人際受損。"
+     "zh": "僵化不適應的模式，現實感通常完整但缺乏病識感；衝動、行動化、判斷與人際受損。",
+     "why": {
+      "en": "Because reality testing stays intact, the core problem in personality disorders is not a break from reality (as in psychosis) but deeply ingrained, early-formed patterns of relating to others and regulating emotion — these patterns feel normal and necessary to the person, which is why insight into how maladaptive they are is typically poor.",
+      "zh": "由於現實感仍保持完整，人格疾患的核心問題並非如精神病那樣脫離現實，而是早年形成、根深蒂固的人際相處與情緒調節模式——這些模式對個案而言感覺正常且必要，這正是為何他們通常對自身模式的不適應程度缺乏病識感。"
+     }
     },
     {
      "en": "Cluster A (odd): schizoid, schizotypal, paranoid. Paranoid: do not whisper or laugh in front of client; be honest, brief frequent contact, keep commitments (Box 66.15).",
-     "zh": "A 群（怪異）：類分裂型、思覺失調型、猜疑型。猜疑型：勿在客戶面前耳語或笑；誠實、簡短頻繁接觸、遵守承諾（方框 66.15）。"
+     "zh": "A 群（怪異）：類分裂型、思覺失調型、猜疑型。猜疑型：勿在客戶面前耳語或笑；誠實、簡短頻繁接觸、遵守承諾（方框 66.15）。",
+     "why": {
+      "en": "Because the core deficit in paranoid personality disorder is a pervasive, generalized distrust of others, even neutral or ambiguous behavior like whispering or laughing nearby gets filtered through that suspicious lens and interpreted as confirmation that others are talking about or scheming against them.",
+      "zh": "由於猜疑型人格疾患的核心缺陷是對他人普遍而廣泛的不信任，即使是中性或模糊的行為，例如在旁耳語或發笑，也會被這種猜疑心態過濾，並被解讀為他人正在議論或密謀對付自己的證據。"
+     }
     },
     {
      "en": "Cluster B (dramatic): histrionic, narcissistic, antisocial (no remorse, manipulative), borderline (unstable relationships, self-harm, splitting, fear of abandonment).",
-     "zh": "B 群（戲劇化）：做作型、自戀型、反社會型（無悔意、操弄）、邊緣型（關係不穩、自傷、分裂、害怕被遺棄）。"
+     "zh": "B 群（戲劇化）：做作型、自戀型、反社會型（無悔意、操弄）、邊緣型（關係不穩、自傷、分裂、害怕被遺棄）。",
+     "why": {
+      "en": "Splitting is thought to arise from an inability to hold both positive and negative feelings about the same person at the same time, so instead of forming an integrated, nuanced view of someone, the borderline client's perception swings between idealizing them as 'all good' and devaluing them as 'all bad' — a pattern closely tied to the intense fear of abandonment, since any perceived flaw can feel like proof the person will leave.",
+      "zh": "分裂機轉被認為源自無法同時容納對同一人的正面與負面感受，因此邊緣型個案無法對他人形成整合且細緻的看法，而是在將對方理想化為「全好」與貶抑為「全壞」之間擺盪——這種模式與強烈的被遺棄恐懼密切相關，因為任何察覺到的缺點都可能感覺像是對方即將離去的證據。"
+     }
     },
     {
      "en": "Cluster C (anxious): obsessive-compulsive personality, avoidant (fear of rejection, social isolation), dependent.",
@@ -258,7 +386,11 @@
     },
     {
      "en": "Care: safety, consistent team response, limits, written behavioral contract, identify splitting, encourage talking not acting out, praise nonmanipulative behavior.",
-     "zh": "照護：安全、團隊一致回應、設限、書面行為契約、辨識分裂、鼓勵說出而非行動化、讚美非操弄行為。"
+     "zh": "照護：安全、團隊一致回應、設限、書面行為契約、辨識分裂、鼓勵說出而非行動化、讚美非操弄行為。",
+     "why": {
+      "en": "A single, consistent response across the whole care team matters because a client prone to splitting or manipulation can otherwise find and exploit the gap between staff members who respond differently — consistency removes that opening and keeps limits meaningful instead of negotiable.",
+      "zh": "整個照護團隊維持一致的回應方式很重要，因為容易出現分裂或操弄行為的個案，可能會找出並利用不同工作人員反應不一致的空隙——維持一致能消除這個破綻，讓所設的限制確實有效，而非可被討價還價。"
+     }
     }
    ],
    "pdf_pages": [
@@ -275,7 +407,11 @@
    "points": [
     {
      "en": "Dementia: progressive intellectual decline with memory loss, poor judgment, self-care deficit; rule out reversible physiological causes first. Alzheimer is the most common type, irreversible.",
-     "zh": "失智症：進行性智能退化，記憶喪失、判斷力差、自我照顧缺損；須先排除可逆的生理原因。阿茲海默症最常見且不可逆。"
+     "zh": "失智症：進行性智能退化，記憶喪失、判斷力差、自我照顧缺損；須先排除可逆的生理原因。阿茲海默症最常見且不可逆。",
+     "why": {
+      "en": "Alzheimer disease is irreversible because it involves ongoing loss of neurons and synaptic connections in the brain, which the body cannot regenerate — this is different from reversible causes of cognitive decline, such as a medication effect, a metabolic or thyroid problem, or depression, which is why those must be ruled out first rather than assuming dementia is permanent from the start.",
+      "zh": "阿茲海默症是不可逆的，因為它涉及腦部神經元與突觸連結的持續喪失，而這是身體無法再生恢復的——這與可逆性認知功能下降的原因不同，例如藥物作用、代謝或甲狀腺問題，或憂鬱症，因此必須先排除這些可逆原因，而非一開始就假定失智是永久性的。"
+     }
     },
     {
      "en": "Stages: mild (forgetfulness), moderate (confusion), moderate-severe (ambulatory dementia), late (end stage). Aphasia, agnosia, apraxia, amnesia (Box 66.16).",
@@ -283,15 +419,27 @@
     },
     {
      "en": "Safety is the priority: clutter-free environment, close supervision, secured doors, ID bracelet, lower water-heater temperature, remove throw rugs.",
-     "zh": "安全為首要：整潔無雜物、密切監督、鎖好門、識別手環、調低熱水溫度、移除地毯。"
+     "zh": "安全為首要：整潔無雜物、密切監督、鎖好門、識別手環、調低熱水溫度、移除地毯。",
+     "why": {
+      "en": "Because impaired judgment and memory mean the client can no longer reliably recognize or avoid everyday hazards they once managed automatically, the responsibility for safety shifts from the client's own judgment to the environment itself — which is why hazards are removed or modified in advance rather than relying on the client to avoid them.",
+      "zh": "由於判斷力與記憶受損，個案已無法再可靠地辨識或避開原本能自動應付的日常危險，因此確保安全的責任便從個案自身的判斷轉移到環境本身——這正是為何要事先移除或調整環境中的危險因子，而非仰賴個案自行避開。"
+     }
     },
     {
      "en": "Sundowning: evening worsening. Use indirect light, consistent routine, afternoon rest, avoid hypnotics, allow safe wandering.",
-     "zh": "日落症候群：傍晚症狀加重。使用間接光源、固定作息、午後休息、避免安眠藥、允許在安全處走動。"
+     "zh": "日落症候群：傍晚症狀加重。使用間接光源、固定作息、午後休息、避免安眠藥、允許在安全處走動。",
+     "why": {
+      "en": "Sundowning is thought to result from accumulated fatigue over the day combined with fading light creating more shadows and fewer visual cues, both of which make an already-impaired brain's task of interpreting the environment harder by evening — which is why indirect lighting and a consistent routine help, and why hypnotics make things worse by further impairing the cognition the client is already struggling to use.",
+      "zh": "日落症候群被認為是一整天累積的疲勞，加上光線漸弱使陰影增多、視覺線索減少，兩者共同使原本就功能受損的大腦到了傍晚更難以理解周遭環境——這正是為何間接光源與固定作息有幫助，而安眠藥則會進一步損害個案本已吃力運作的認知功能，使情況更加惡化。"
+     }
     },
     {
      "en": "Communication: face the client, short simple sentences, one question or direction at a time, repeat without rephrasing, allow time, don't argue; support caregivers.",
-     "zh": "溝通：面對客戶、短而簡單的句子、一次一個問題或指令、重複但不改述、給時間、不爭辯；支持照顧者。"
+     "zh": "溝通：面對客戶、短而簡單的句子、一次一個問題或指令、重複但不改述、給時間、不爭辯；支持照顧者。",
+     "why": {
+      "en": "Repeating a question in the exact same words lets the client use whatever processing they already attempted, whereas rephrasing presents an entirely new sentence the client's impaired language processing must start decoding from scratch — which is why repetition, not rephrasing, is recommended.",
+      "zh": "以完全相同的字句重複問題，能讓個案延續原本已嘗試進行的理解過程；而改述則會呈現一句全新的句子，使個案受損的語言處理能力必須從頭重新解讀——這正是為何建議重複而非改述。"
+     }
     },
     {
      "en": "Neurodevelopmental disorders (autism, ADHD) are covered in Chapter 39.",
