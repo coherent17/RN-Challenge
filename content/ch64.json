@@ -21,15 +21,18 @@
     },
     {
      "en": "NRTIs and NNRTIs block reverse transcriptase; PIs block the enzyme protease; fusion inhibitors block HIV binding/entry into cells; maraviroc binds CCR5 and blocks viral entry; integrase inhibitors stop viral replication.",
-     "zh": "NRTI 與 NNRTI 抑制逆轉錄酶；PI 抑制蛋白酶；融合抑制劑阻止 HIV 與細胞結合；maraviroc 結合 CCR5 阻斷病毒進入；整合酶抑制劑阻止病毒複製。"
+     "zh": "NRTI 與 NNRTI 抑制逆轉錄酶；PI 抑制蛋白酶；融合抑制劑阻止 HIV 與細胞結合；maraviroc 結合 CCR5 阻斷病毒進入；整合酶抑制劑阻止病毒複製。",
+     "why": {"en": "Reverse transcriptase converts viral RNA into DNA that must integrate into the host genome before HIV can replicate, and protease cleaves immature viral polyproteins into functional pieces — blocking either step leaves the virus unable to complete its life cycle or produces defective, noninfectious virions.", "zh": "逆轉錄酶負責將病毒 RNA 轉錄成 DNA，而這段 DNA 必須整合進宿主基因體後 HIV 才能複製；蛋白酶則負責將病毒未成熟的多蛋白切割成具功能的片段。阻斷其中任一步驟，病毒便無法完成生命週期，或只能產生缺陷、不具感染力的病毒顆粒。"}
     },
     {
      "en": "Standard therapy is 3-4 drugs together (HAART). It is not a cure, but it delays or reverses immune loss and prolongs life.",
-     "zh": "標準治療是同時使用 3–4 種藥物（HAART）。它不能治癒，但可延緩或逆轉免疫功能喪失並延長壽命。"
+     "zh": "標準治療是同時使用 3–4 種藥物（HAART）。它不能治癒，但可延緩或逆轉免疫功能喪失並延長壽命。",
+     "why": {"en": "HIV replicates and mutates rapidly, so a single drug quickly selects out resistant strains; combining drugs that each target a different step of the viral life cycle makes it statistically very unlikely that one virus carries resistance mutations to all of them at once.", "zh": "HIV 複製與突變速度極快，單一藥物很快就會篩選出抗藥性病毒株；同時使用作用於病毒生命週期不同步驟的藥物，使單一病毒同時具備對所有藥物抗藥性突變的機率大幅降低。"}
     },
     {
      "en": "Other drugs treat complications and opportunistic infections; the client with HIV/AIDS is at high risk of opportunistic infection.",
-     "zh": "其他藥物用於治療併發症與伺機性感染；HIV/AIDS 客戶有高度伺機性感染風險。"
+     "zh": "其他藥物用於治療併發症與伺機性感染；HIV/AIDS 客戶有高度伺機性感染風險。",
+     "why": {"en": "HIV preferentially infects and destroys CD4+ helper T cells, which coordinate the immune response, so as the CD4 count falls the client loses the cell-mediated immunity needed to control organisms that rarely cause disease in people with an intact immune system.", "zh": "HIV 會優先感染並破壞負責協調免疫反應的 CD4+ 輔助性T細胞，當 CD4 數目下降，客戶便失去細胞媒介免疫力，無法控制那些在免疫功能正常者身上很少致病的微生物。"}
     }
    ],
    "pdf_pages": [
@@ -46,19 +49,23 @@
    "points": [
     {
      "en": "Abacavir: nausea; watch for hypersensitivity (fever, rash, N/V/D, malaise, sore throat, cough, dyspnea).",
-     "zh": "Abacavir：噁心；監測過敏反應（發燒、皮疹、噁心嘔吐腹瀉、倦怠、喉痛、咳嗽、呼吸困難）。"
+     "zh": "Abacavir：噁心；監測過敏反應（發燒、皮疹、噁心嘔吐腹瀉、倦怠、喉痛、咳嗽、呼吸困難）。",
+     "why": {"en": "The abacavir hypersensitivity reaction is immune-mediated and strongly linked to the HLA-B*5701 gene, so once it occurs the drug must be stopped permanently — rechallenge can trigger a rapid, severe, and potentially fatal reaction.", "zh": "Abacavir 的過敏反應屬免疫媒介反應，與 HLA-B*5701 基因型密切相關；一旦發生即須永久停藥——再次使用可能引發快速、嚴重甚至致命的反應。"}
     },
     {
      "en": "Didanosine: peripheral neuropathy, hepatotoxicity, pancreatitis (rising serum amylase may mean drug must be stopped).",
-     "zh": "Didanosine：周邊神經病變、肝毒性、胰臟炎（血清澱粉酶上升可能需停藥）。"
+     "zh": "Didanosine：周邊神經病變、肝毒性、胰臟炎（血清澱粉酶上升可能需停藥）。",
+     "why": {"en": "Many NRTIs, didanosine included, can inhibit the host's own mitochondrial DNA polymerase, impairing mitochondrial function in nerves, the liver, and the pancreas — this underlies the characteristic neuropathy, hepatotoxicity, and pancreatitis.", "zh": "Didanosine 等多種 NRTI 可抑制宿主本身的粒線體 DNA 聚合酶，損害神經、肝臟與胰臟的粒線體功能，這正是其典型神經病變、肝毒性與胰臟炎的成因。"}
     },
     {
      "en": "Stavudine: peripheral neuropathy and pancreatitis; check gait and paresthesias.",
-     "zh": "Stavudine：周邊神經病變與胰臟炎；評估步態與感覺異常。"
+     "zh": "Stavudine：周邊神經病變與胰臟炎；評估步態與感覺異常。",
+     "why": {"en": "Stavudine shares the same mitochondrial-toxicity mechanism as didanosine, and using the two together markedly increases the risk of neuropathy and pancreatitis, which is why that combination is now avoided.", "zh": "Stavudine 與 didanosine 具有相同的粒線體毒性機轉，兩者併用會大幅增加神經病變與胰臟炎風險，因此目前已避免此併用組合。"}
     },
     {
      "en": "Zidovudine and lamivudine/zidovudine: anemia, neutropenia/leukopenia, myopathy; combinations may add lactic acidosis with severe hepatomegaly.",
-     "zh": "Zidovudine 及 lamivudine/zidovudine：貧血、嗜中性球/白血球減少、肌病變；複方可能併有乳酸中毒與嚴重肝腫大。"
+     "zh": "Zidovudine 及 lamivudine/zidovudine：貧血、嗜中性球/白血球減少、肌病變；複方可能併有乳酸中毒與嚴重肝腫大。",
+     "why": {"en": "Zidovudine suppresses bone marrow precursor cells by the same mitochondrial-toxicity mechanism, producing anemia and neutropenia, while impaired mitochondrial fatty-acid oxidation in the liver allows fat and lactate to accumulate, producing the hepatomegaly and lactic acidosis seen with NRTI combinations.", "zh": "Zidovudine 透過相同的粒線體毒性機轉抑制骨髓前驅細胞，造成貧血與嗜中性球減少；肝臟粒線體脂肪酸氧化受損則使脂肪與乳酸堆積，形成 NRTI 複方常見的肝腫大與乳酸中毒。"}
     },
     {
      "en": "Emtricitabine: headache, diarrhea, nausea, rash, palm/sole hyperpigmentation, lactic acidosis. Lamivudine: nausea, nasal congestion. Tenofovir: nausea and vomiting.",
@@ -78,23 +85,28 @@
    "points": [
     {
      "en": "NNRTIs: rash is the common theme; nevirapine can cause Stevens-Johnson syndrome and hepatitis; efavirenz causes dizziness, confusion, abnormal dreams; etravirine adds hypertension and neuropathy.",
-     "zh": "NNRTI：共通特徵是皮疹；nevirapine 可致 Stevens-Johnson 症候群與肝炎；efavirenz 造成頭暈、意識混亂、怪夢；etravirine 另有高血壓與神經病變。"
+     "zh": "NNRTI：共通特徵是皮疹；nevirapine 可致 Stevens-Johnson 症候群與肝炎；efavirenz 造成頭暈、意識混亂、怪夢；etravirine 另有高血壓與神經病變。",
+     "why": {"en": "NNRTIs bind directly to reverse transcriptase and are structurally unrelated to NRTIs, and the rash they produce is a drug hypersensitivity reaction; in nevirapine this reaction can progress from a simple rash to severe, immune-mediated skin and liver injury (Stevens-Johnson syndrome and hepatitis).", "zh": "NNRTI 直接結合逆轉錄酶，其結構與 NRTI 不同，所引起的皮疹屬藥物過敏反應；在 nevirapine，這種反應可能從單純皮疹進展為嚴重的免疫媒介皮膚與肝臟損傷（Stevens-Johnson 症候群與肝炎）。"}
     },
     {
      "en": "Protease inhibitors (-navir): GI upset, altered taste, circumoral paresthesia, hyperglycemia, hyperlipidemia, fat redistribution, liver effects.",
-     "zh": "蛋白酶抑制劑（-navir）：腸胃不適、味覺改變、口周感覺異常、高血糖、高血脂、脂肪重新分佈、肝功能異常。"
+     "zh": "蛋白酶抑制劑（-navir）：腸胃不適、味覺改變、口周感覺異常、高血糖、高血脂、脂肪重新分佈、肝功能異常。",
+     "why": {"en": "Protease inhibitors can interfere with proteins that regulate glucose transport and fat-cell metabolism, producing insulin resistance and abnormal fat redistribution, which is why hyperglycemia, hyperlipidemia, and lipodystrophy are shared class effects rather than drug-specific quirks.", "zh": "蛋白酶抑制劑會干擾調控葡萄糖運輸與脂肪細胞代謝的蛋白質，造成胰島素阻抗與脂肪異常重新分佈，這也是為何高血糖、高血脂與脂肪重新分佈是整個 PI 類別的共同效應，而非個別藥物的特殊反應。"}
     },
     {
      "en": "Specific PIs: indinavir causes kidney stones/nephritis and hyperbilirubinemia; tipranavir is hepatotoxic; saquinavir causes photosensitivity; atazanavir raises bleeding risk in hemophilia.",
-     "zh": "特定 PI：indinavir 造成腎結石/腎炎與高膽紅素血症；tipranavir 有肝毒性；saquinavir 造成光敏感；atazanavir 使血友病患出血風險增加。"
+     "zh": "特定 PI：indinavir 造成腎結石/腎炎與高膽紅素血症；tipranavir 有肝毒性；saquinavir 造成光敏感；atazanavir 使血友病患出血風險增加。",
+     "why": {"en": "Indinavir is poorly soluble in urine and can crystallize in the renal tubules, which is why adequate hydration — not just monitoring — is the key nursing measure to prevent stone formation.", "zh": "Indinavir 在尿液中溶解度低，容易在腎小管中結晶，因此充足補水而非僅是監測，才是預防結石形成的關鍵護理措施。"}
     },
     {
      "en": "Integrase inhibitors (-gravir): nausea, diarrhea, headache, fatigue; dolutegravir: hypersensitivity and liver problems.",
-     "zh": "整合酶抑制劑（-gravir）：噁心、腹瀉、頭痛、疲倦；dolutegravir 可致過敏與肝問題。"
+     "zh": "整合酶抑制劑（-gravir）：噁心、腹瀉、頭痛、疲倦；dolutegravir 可致過敏與肝問題。",
+     "why": {"en": "Integrase is the enzyme that inserts the reverse-transcribed viral DNA into the host cell's chromosome; without that step HIV cannot establish a permanent, replicating infection in the cell, which is why integrase inhibitors are now a backbone of many first-line regimens.", "zh": "整合酶是負責將逆轉錄後的病毒 DNA 插入宿主細胞染色體的酵素；缺少這一步，HIV 便無法在細胞中建立永久且持續複製的感染，這也是整合酶抑制劑成為許多第一線治療方案主幹藥物的原因。"}
     },
     {
      "en": "Enfuvirtide (fusion inhibitor, injected): injection-site reactions, fatigue, insomnia, peripheral neuropathy. Maraviroc: cough, fever, rash, upper respiratory infection, liver injury, cardiovascular events.",
-     "zh": "Enfuvirtide（注射）：注射部位反應、疲倦、失眠、周邊神經病變。Maraviroc：咳嗽、發燒、皮疹、上呼吸道感染、肝損傷、心血管事件。"
+     "zh": "Enfuvirtide（注射）：注射部位反應、疲倦、失眠、周邊神經病變。Maraviroc：咳嗽、發燒、皮疹、上呼吸道感染、肝損傷、心血管事件。",
+     "why": {"en": "Enfuvirtide is a large peptide that would be digested if taken by mouth, so it must be given by subcutaneous injection, which is why injection-site reactions are its signature adverse effect.", "zh": "Enfuvirtide 是大分子胜肽，口服會被消化分解，因此須以皮下注射給藥，這也是其注射部位反應成為代表性不良反應的原因。"}
     }
    ],
    "pdf_pages": [
@@ -110,15 +122,18 @@
    "points": [
     {
      "en": "Pneumocystis jirovecii pneumonia and toxoplasma encephalitis: sulfamethoxazole/trimethoprim (also pentamidine, atovaquone).",
-     "zh": "肺囊蟲肺炎與弓形蟲腦炎：sulfamethoxazole/trimethoprim（亦可用 pentamidine、atovaquone）。"
+     "zh": "肺囊蟲肺炎與弓形蟲腦炎：sulfamethoxazole/trimethoprim（亦可用 pentamidine、atovaquone）。",
+     "why": {"en": "Sulfamethoxazole and trimethoprim block two sequential steps of the folate-synthesis pathway that bacteria, Pneumocystis, and Toxoplasma must build for themselves, so the combination is far more effective than either drug alone, while human cells are spared because they absorb folate from the diet instead of synthesizing it.", "zh": "Sulfamethoxazole 與 trimethoprim 分別阻斷葉酸合成路徑中前後相連的兩個步驟，而細菌、肺囊蟲與弓形蟲都必須自行合成葉酸，因此兩藥併用效果遠勝單獨使用；人體細胞則因葉酸來自飲食攝取而非自行合成，故不受影響。"}
     },
     {
      "en": "Antifungals (amphotericin B, fluconazole, itraconazole, ketoconazole, voriconazole): candidiasis and cryptococcal meningitis.",
-     "zh": "抗黴菌藥（amphotericin B、fluconazole、itraconazole、ketoconazole、voriconazole）：念珠菌感染與隱球菌腦膜炎。"
+     "zh": "抗黴菌藥（amphotericin B、fluconazole、itraconazole、ketoconazole、voriconazole）：念珠菌感染與隱球菌腦膜炎。",
+     "why": {"en": "Azole antifungals block the fungal enzyme that makes ergosterol, the sterol fungal (but not human) cell membranes depend on, while amphotericin B binds ergosterol directly to punch holes in the fungal membrane — both strategies exploit a target that human cells, which use cholesterol instead, do not share.", "zh": "Azole 類抗黴菌藥會阻斷黴菌合成麥角固醇（真菌細胞膜所依賴、而人體細胞沒有的固醇）的酵素；amphotericin B 則直接與麥角固醇結合，在真菌細胞膜上形成孔洞。兩者皆利用人體細胞（使用的是膽固醇而非麥角固醇）所沒有的目標發揮作用。"}
     },
     {
      "en": "Antivirals (acyclovir, ganciclovir, foscarnet, valacyclovir): CMV retinitis, herpes simplex, varicella-zoster.",
-     "zh": "抗病毒藥（acyclovir、ganciclovir、foscarnet、valacyclovir）：CMV 視網膜炎、單純疱疹、水痘帶狀疱疹。"
+     "zh": "抗病毒藥（acyclovir、ganciclovir、foscarnet、valacyclovir）：CMV 視網膜炎、單純疱疹、水痘帶狀疱疹。",
+     "why": {"en": "Acyclovir and ganciclovir are inactive prodrugs until a virus-encoded enzyme adds the first phosphate — thymidine kinase for acyclovir (made by HSV/VZV) and the related UL97 kinase for ganciclovir (made by CMV) — so the active drug accumulates mainly inside virus-infected cells, which gives these agents selective toxicity against the virus while largely sparing uninfected host cells.", "zh": "Acyclovir 與 ganciclovir 本身為無活性的前驅藥，須先經病毒自身的酵素加上第一個磷酸基才會活化——acyclovir 由 HSV/VZV 的胸苷激酶催化，ganciclovir 則由 CMV 的相關酵素 UL97 激酶催化——因此活性藥物主要累積在受病毒感染的細胞中，使這些藥物能選擇性毒殺病毒而相對不傷害未受感染的宿主細胞。"}
     },
     {
      "en": "Fever during pentamidine therapy in AIDS suggests a new infection because the drug can cause leukopenia, thrombocytopenia, and anemia.",
@@ -139,27 +154,33 @@
    "points": [
     {
      "en": "Uses: prevent organ/tissue rejection after transplant and treat autoimmune disease (e.g., lupus). Classes: calcineurin inhibitors, cytotoxic drugs, antibodies, mTOR/other drugs, glucocorticoids.",
-     "zh": "用途：預防移植排斥並治療自體免疫疾病（如狼瘡）。類別：calcineurin 抑制劑、細胞毒性藥、抗體、mTOR/其他、糖皮質激素。"
+     "zh": "用途：預防移植排斥並治療自體免疫疾病（如狼瘡）。類別：calcineurin 抑制劑、細胞毒性藥、抗體、mTOR/其他、糖皮質激素。",
+     "why": {"en": "A transplant recipient's T cells recognize the donor organ's surface antigens (HLA) as foreign and mount a rejection response, so every immunosuppressant class in this chapter works, directly or indirectly, by blunting T-cell activation or proliferation.", "zh": "器官移植受贈者的 T 細胞會將捐贈器官表面的抗原（HLA）視為外來物並發動排斥反應，因此本章所列每一類免疫抑制劑，都是直接或間接地透過抑制 T 細胞活化或增生來發揮作用。"}
     },
     {
      "en": "Cyclosporine: nephrotoxicity, infection, hypertension, hirsutism. Tacrolimus: nephrotoxicity, neurotoxicity, hyperkalemia, hyperglycemia, hypertension, gum hyperplasia.",
-     "zh": "Cyclosporine：腎毒性、感染、高血壓、多毛。Tacrolimus：腎毒性、神經毒性、高血鉀、高血糖、高血壓、牙齦增生。"
+     "zh": "Cyclosporine：腎毒性、感染、高血壓、多毛。Tacrolimus：腎毒性、神經毒性、高血鉀、高血糖、高血壓、牙齦增生。",
+     "why": {"en": "Both drugs block calcineurin, an enzyme T cells need to switch on the IL-2 gene and proliferate, which is how they prevent rejection; their nephrotoxicity and hypertension come from the same drugs also constricting the kidney's afferent arterioles, reducing renal blood flow.", "zh": "兩者皆抑制 calcineurin，這是 T 細胞活化 IL-2 基因並增生所需的酵素，藉此預防排斥反應；其腎毒性與高血壓則源自這類藥物同時會收縮腎臟的入球小動脈，減少腎血流量。"}
     },
     {
      "en": "Azathioprine: neutropenia, thrombocytopenia (renal transplant). Cyclophosphamide: neutropenia, hemorrhagic cystitis. Methotrexate: hepatic fibrosis/cirrhosis, bone marrow suppression, stomatitis, renal damage.",
-     "zh": "Azathioprine：嗜中性球與血小板減少（腎移植）。Cyclophosphamide：嗜中性球減少、出血性膀胱炎。Methotrexate：肝纖維化/肝硬化、骨髓抑制、口腔潰瘍、腎損傷。"
+     "zh": "Azathioprine：嗜中性球與血小板減少（腎移植）。Cyclophosphamide：嗜中性球減少、出血性膀胱炎。Methotrexate：肝纖維化/肝硬化、骨髓抑制、口腔潰瘍、腎損傷。",
+     "why": {"en": "These drugs interfere with DNA synthesis in rapidly dividing cells, which suppresses immune cell proliferation but also injures other fast-turnover tissues such as bone marrow (neutropenia, thrombocytopenia); cyclophosphamide's toxic metabolite acrolein is concentrated in urine and directly irritates the bladder wall, which is why it causes hemorrhagic cystitis and why hydration is protective.", "zh": "這類藥物會干擾快速分裂細胞的 DNA 合成，藉此抑制免疫細胞增生，但也會傷害骨髓等其他高週轉組織（造成嗜中性球與血小板減少）；Cyclophosphamide 的毒性代謝物 acrolein 會濃縮於尿液中並直接刺激膀胱壁，這就是為何它會造成出血性膀胱炎，也是補水具保護作用的原因。"}
     },
     {
      "en": "Mycophenolate: diarrhea, vomiting, neutropenia, sepsis, lymphoma risk. Basiliximab: severe acute hypersensitivity, including anaphylaxis. Antithymocyte/lymphocyte immune globulin and muromonab-CD3: fever, chills, leukopenia, skin reactions, and anaphylactoid reactions.",
-     "zh": "Mycophenolate：腹瀉、嘔吐、嗜中性球減少、敗血症、淋巴瘤風險。Basiliximab：嚴重急性過敏反應，包括過敏性休克。抗胸腺細胞/淋巴細胞球蛋白與 muromonab-CD3：發燒、畏寒、白血球減少、皮膚反應，以及類過敏反應。"
+     "zh": "Mycophenolate：腹瀉、嘔吐、嗜中性球減少、敗血症、淋巴瘤風險。Basiliximab：嚴重急性過敏反應，包括過敏性休克。抗胸腺細胞/淋巴細胞球蛋白與 muromonab-CD3：發燒、畏寒、白血球減少、皮膚反應，以及類過敏反應。",
+     "why": {"en": "Mycophenolate blocks an enzyme lymphocytes depend on for purine synthesis, so it suppresses lymphocytes relatively selectively; basiliximab blocks the IL-2 receptor on already-activated T cells to stop their proliferation; the lymphocyte immune globulin, antithymocyte globulin, and muromonab-CD3 products instead directly bind and destroy circulating lymphocytes, and that rapid cell destruction triggers the fever, chills, and anaphylactoid reactions seen with infusion.", "zh": "Mycophenolate 會阻斷淋巴細胞合成嘌呤所依賴的酵素，因而能較選擇性地抑制淋巴細胞；basiliximab 則阻斷已活化 T 細胞上的 IL-2 受體，阻止其增生；淋巴細胞免疫球蛋白、抗胸腺細胞球蛋白與 muromonab-CD3 則是直接與循環中的淋巴細胞結合並摧毀之，這種快速的細胞破壞正是輸注時出現發燒、畏寒與類過敏反應的原因。"}
     },
     {
      "en": "Sirolimus: infection, elevated cholesterol/triglycerides, renal injury, rash, anemia, thrombocytopenia, hypokalemia. Everolimus: mouth sores, edema, infection.",
-     "zh": "Sirolimus：感染、膽固醇與三酸甘油酯上升、腎損傷、皮疹、貧血、血小板減少、低血鉀。Everolimus：口腔潰瘍、水腫、感染。"
+     "zh": "Sirolimus：感染、膽固醇與三酸甘油酯上升、腎損傷、皮疹、貧血、血小板減少、低血鉀。Everolimus：口腔潰瘍、水腫、感染。",
+     "why": {"en": "mTOR inhibitors block the cell-cycle signal that acts one step downstream of the IL-2 receptor, so they stop lymphocyte proliferation through a different pathway than calcineurin inhibitors, which is why the two classes are often combined; the same mTOR pathway also regulates lipid metabolism, which is why these drugs raise cholesterol and triglycerides.", "zh": "mTOR 抑制劑阻斷的是 IL-2 受體訊號下游一步的細胞週期訊號，因此是以不同於 calcineurin 抑制劑的途徑阻止淋巴細胞增生，這也是兩類藥物常被併用的原因；同一 mTOR 路徑也調控脂質代謝，因此這類藥物會使膽固醇與三酸甘油酯上升。"}
     },
     {
      "en": "Monitor all immunosuppressed clients closely for signs of infection.",
-     "zh": "所有免疫抑制客戶都要密切監測感染徵象。"
+     "zh": "所有免疫抑制客戶都要密切監測感染徵象。",
+     "why": {"en": "Because these drugs blunt the immune response itself, the usual signs of infection such as fever and localized inflammation may be blunted or absent, so a client can have a serious infection without the classic warning signs — vigilance has to substitute for symptoms that may not appear.", "zh": "因為這些藥物本身抑制了免疫反應，發燒與局部發炎等常見感染徵象可能變得輕微或完全缺乏，客戶即使已有嚴重感染也可能缺乏典型警訊，因此必須以高度警覺取代等待症狀出現。"}
     }
    ],
    "pdf_pages": [
@@ -174,27 +195,33 @@
    "points": [
     {
      "en": "Aminoglycosides (-mycin/-micin, e.g., gentamicin, amikacin): ototoxicity, nephrotoxicity, confusion, GI irritation, palpitations, BP changes, hypersensitivity. Report hearing loss at once.",
-     "zh": "胺基糖苷類（如 gentamicin、amikacin）：耳毒性、腎毒性、意識混亂、腸胃刺激、心悸、血壓變化、過敏。聽力減退須立即通報。"
+     "zh": "胺基糖苷類（如 gentamicin、amikacin）：耳毒性、腎毒性、意識混亂、腸胃刺激、心悸、血壓變化、過敏。聽力減退須立即通報。",
+     "why": {"en": "Aminoglycosides are actively taken up and concentrated in the inner ear's hair cells and the kidney's proximal tubule cells, where they accumulate and injure those cells — this is dose- and duration-related, and the ototoxicity can be permanent, which is why hearing changes must be reported immediately rather than monitored over time.", "zh": "胺基糖苷類會被主動攝取並濃縮於內耳毛細胞與腎臟近曲小管細胞內，蓄積後造成細胞損傷；這與劑量及療程長短有關，且耳毒性可能不可逆，因此聽力變化必須立即通報，而非留待觀察。"}
     },
     {
      "en": "Cephalosporins (cef-/ceph-): GI upset, pseudomembranous colitis, nephrotoxicity, superinfection. Fluoroquinolones (-floxacin): CNS effects, photosensitivity, tendinopathy, GI effects.",
-     "zh": "頭孢菌素類：腸胃不適、偽膜性結腸炎、腎毒性、二重感染。氟喹諾酮類（-floxacin）：中樞神經效應、光敏感、肌腱病變、腸胃效應。"
+     "zh": "頭孢菌素類：腸胃不適、偽膜性結腸炎、腎毒性、二重感染。氟喹諾酮類（-floxacin）：中樞神經效應、光敏感、肌腱病變、腸胃效應。",
+     "why": {"en": "Cephalosporins, like other beta-lactams, kill bacteria by blocking cell-wall synthesis, and because this wipes out normal gut flora along with the pathogen, it opens the door for C. difficile overgrowth (pseudomembranous colitis) and other superinfections; fluoroquinolones instead block bacterial DNA-replication enzymes, and their tendon toxicity is thought to come from the same drugs weakening collagen in tendon tissue.", "zh": "頭孢菌素與其他 beta-內醯胺類相同，透過阻斷細胞壁合成來殺菌；由於這同時也會消滅正常腸道菌叢，使 C. difficile 有機會過度增生（偽膜性結腸炎）並引發其他二重感染。氟喹諾酮類則是阻斷細菌的 DNA 複製酵素，其肌腱毒性則被認為與同類藥物會削弱肌腱組織中的膠原蛋白有關。"}
     },
     {
      "en": "Macrolides (-thromycin) and lincosamides (clindamycin): GI effects, pseudomembranous colitis, superinfection.",
-     "zh": "大環內酯類（-thromycin）與林可醯胺類（clindamycin）：腸胃效應、偽膜性結腸炎、二重感染。"
+     "zh": "大環內酯類（-thromycin）與林可醯胺類（clindamycin）：腸胃效應、偽膜性結腸炎、二重感染。",
+     "why": {"en": "Macrolides and lincosamides work by blocking bacterial protein synthesis at the ribosome, and like other broad-spectrum antibiotics they disrupt normal gut flora, which is why they too carry a risk of pseudomembranous colitis and superinfection.", "zh": "大環內酯類與林可醯胺類是透過阻斷細菌核糖體上的蛋白質合成來發揮作用；與其他廣效抗生素相同，它們也會破壞正常腸道菌叢，因此同樣有偽膜性結腸炎與二重感染的風險。"}
     },
     {
      "en": "Penicillins: hypersensitivity/anaphylaxis, GI effects, sore mouth, furry tongue, superinfection. Sulfonamides: nephrotoxicity, hepatotoxicity, bone marrow suppression, rash/photosensitivity, neurologic symptoms.",
-     "zh": "青黴素類：過敏/過敏性休克、腸胃效應、口腔痛、毛舌、二重感染。磺胺類：腎毒性、肝毒性、骨髓抑制、皮疹/光敏感、神經症狀。"
+     "zh": "青黴素類：過敏/過敏性休克、腸胃效應、口腔痛、毛舌、二重感染。磺胺類：腎毒性、肝毒性、骨髓抑制、皮疹/光敏感、神經症狀。",
+     "why": {"en": "All penicillins share the same beta-lactam ring, so a true allergic reaction to one often means cross-reactivity with the whole class, which is why anaphylaxis risk is assessed for the class rather than one drug at a time; sulfonamides block a folate-synthesis enzyme that bacteria have but human cells lack, so their broader toxicity — including bone marrow suppression, rash, and hepatotoxicity — instead mainly reflects idiosyncratic hypersensitivity to the drug's reactive metabolites, not that folate-blocking mechanism.", "zh": "所有青黴素類藥物都含有相同的 beta-內醯胺環，因此對其中一種藥物產生真正過敏反應，往往意味著對整個類別都有交叉過敏反應，這也是為何過敏性休克風險是以整個類別來評估，而非逐一藥物判斷；磺胺類阻斷的是細菌具有、但人體細胞沒有的葉酸合成酵素，因此其較廣泛的不良反應（包括骨髓抑制、皮疹與肝毒性）主要反映的是對藥物反應性代謝物的特異性過敏反應，而非該葉酸阻斷機轉本身。"}
     },
     {
      "en": "Tetracyclines (-cycline): tooth staining and bone damage, photosensitivity, hepatotoxicity, GI effects. Aztreonam: GI, hepatotoxicity, allergy.",
-     "zh": "四環黴素類（-cycline）：牙齒染色與骨骼傷害、光敏感、肝毒性、腸胃效應。Aztreonam：腸胃、肝毒性、過敏。"
+     "zh": "四環黴素類（-cycline）：牙齒染色與骨骼傷害、光敏感、肝毒性、腸胃效應。Aztreonam：腸胃、肝毒性、過敏。",
+     "why": {"en": "Tetracyclines chelate calcium and are deposited in calcifying tissue such as developing teeth and bone, which is why they stain children's teeth and are avoided in pregnancy and young children; the photosensitivity reflects drug accumulated in skin reacting abnormally to ultraviolet light.", "zh": "四環黴素類會與鈣離子結合並沉積於牙齒、骨骼等正在鈣化的組織中，這就是為何它會造成兒童牙齒染色，也是孕婦與幼童須避免使用的原因；光敏感則是因藥物蓄積於皮膚後，對紫外線產生異常反應所致。"}
     },
     {
      "en": "Antifungals: GI effects, headache, rash, anemia, hepatotoxicity, hearing loss, peripheral neuritis. Ketoconazole: give with food, avoid alcohol, antacids 2 h apart, avoid sun, monitor liver function.",
-     "zh": "抗黴菌藥：腸胃效應、頭痛、皮疹、貧血、肝毒性、聽力喪失、周邊神經炎。Ketoconazole：隨餐服用、避免酒精、制酸劑間隔 2 小時、避免日曬、監測肝功能。"
+     "zh": "抗黴菌藥：腸胃效應、頭痛、皮疹、貧血、肝毒性、聽力喪失、周邊神經炎。Ketoconazole：隨餐服用、避免酒精、制酸劑間隔 2 小時、避免日曬、監測肝功能。",
+     "why": {"en": "Ketoconazole needs an acidic stomach environment to dissolve and be absorbed, so giving it with food (which stimulates gastric acid) improves absorption, while antacids raise gastric pH and block that absorption unless the doses are separated by about two hours.", "zh": "Ketoconazole 需要胃內酸性環境才能溶解並被吸收，因此隨餐服用（可刺激胃酸分泌）有助吸收；而制酸劑會提高胃內 pH 值（降低酸性），進而阻礙吸收，除非與服藥間隔約 2 小時。"}
     }
    ],
    "pdf_pages": [
@@ -218,11 +245,13 @@
     },
     {
      "en": "Institute safety precautions for CNS effects; teach how to take the drug and to finish the full course.",
-     "zh": "因可能有中樞神經效應，採取安全措施；教導用藥方式並強調完成整個療程。"
+     "zh": "因可能有中樞神經效應，採取安全措施；教導用藥方式並強調完成整個療程。",
+     "why": {"en": "Stopping an antimicrobial course early, once symptoms improve, can leave behind the less-susceptible bacteria that survived the partial course, which can then regrow and develop into a resistant strain — this is why completing the full prescribed course matters even after the client feels better.", "zh": "若症狀改善後提前停用抗微生物藥物，可能留下療程中存活、較不易被殺死的細菌，這些細菌日後可能再增生並發展為具抗藥性的菌株——這正是即使客戶自覺好轉，仍須完成整個處方療程的原因。"}
     },
     {
      "en": "Severe diarrhea on a cephalosporin: contact precautions, monitor fluid/electrolytes, oral fluids (avoid caffeine, sugar, fatty/spicy food), ask the provider about probiotics and antidiarrheals.",
-     "zh": "使用頭孢菌素後嚴重腹瀉：接觸隔離、監測體液電解質、口服補液（避免咖啡因、高糖、油膩辛辣）、詢問醫師是否使用益生菌與止瀉藥。"
+     "zh": "使用頭孢菌素後嚴重腹瀉：接觸隔離、監測體液電解質、口服補液（避免咖啡因、高糖、油膩辛辣）、詢問醫師是否使用益生菌與止瀉藥。",
+     "why": {"en": "Caffeine and sugar stimulate intestinal motility and secretion, while fatty and spicy foods irritate an already-inflamed bowel lining, so avoiding them reduces further fluid loss while the gut recovers.", "zh": "咖啡因與糖會刺激腸道蠕動與分泌，油膩與辛辣食物則會刺激已發炎的腸道黏膜，避免這些食物可減少進一步的體液流失，讓腸道有機會恢復。"}
     },
     {
      "en": "Immunizations are covered in Chapter 19.",
